@@ -1,0 +1,8 @@
+{
+  "pass": true,
+  "dist_files": 339,
+  "dist_bytes": 20128259,
+  "hits": [],
+  "restricted_body_leaks": [],
+  "note": "Dist scan checks filenames/content for full local research index, raw snapshots, absolute Atlas paths and source-map files. It also re-checks public record rights."
+}

@@ -1,0 +1,443 @@
+{
+  "protocol_version": "1.0.0",
+  "session": {
+    "session_id": "reading-20261129",
+    "created_at": "2026-11-28T18:26:00.357Z",
+    "schema_version": "1.0.0",
+    "deck_id": "rws-1909",
+    "tradition_id": "rider-waite-smith",
+    "spread_id": "celtic",
+    "spread_version": "1.0.0",
+    "user_question": "我应当如何理解这次工作变化？",
+    "question_category": "career",
+    "draw_mode": "random",
+    "reversal_enabled": true,
+    "session_status": "revealed",
+    "draw_order": [
+      "RWS-55",
+      "RWS-63",
+      "RWS-46",
+      "RWS-76",
+      "RWS-19",
+      "RWS-02",
+      "RWS-26",
+      "RWS-56",
+      "RWS-73",
+      "RWS-34"
+    ],
+    "selected_cards": [
+      "RWS-55",
+      "RWS-63",
+      "RWS-46",
+      "RWS-76",
+      "RWS-19",
+      "RWS-02",
+      "RWS-26",
+      "RWS-56",
+      "RWS-73",
+      "RWS-34"
+    ],
+    "position_mapping": [
+      {
+        "position_id": "covers",
+        "name_zh": "覆盖他",
+        "card_id": "RWS-55",
+        "draw_order": 1
+      },
+      {
+        "position_id": "crosses",
+        "name_zh": "横阻他",
+        "card_id": "RWS-63",
+        "draw_order": 2
+      },
+      {
+        "position_id": "crowns",
+        "name_zh": "加冕他",
+        "card_id": "RWS-46",
+        "draw_order": 3
+      },
+      {
+        "position_id": "beneath",
+        "name_zh": "在他下面",
+        "card_id": "RWS-76",
+        "draw_order": 4
+      },
+      {
+        "position_id": "behind",
+        "name_zh": "在他后面",
+        "card_id": "RWS-19",
+        "draw_order": 5
+      },
+      {
+        "position_id": "before",
+        "name_zh": "在他前面",
+        "card_id": "RWS-02",
+        "draw_order": 6
+      },
+      {
+        "position_id": "self",
+        "name_zh": "他自己",
+        "card_id": "RWS-26",
+        "draw_order": 7
+      },
+      {
+        "position_id": "house",
+        "name_zh": "他的家",
+        "card_id": "RWS-56",
+        "draw_order": 8
+      },
+      {
+        "position_id": "hopes_fears",
+        "name_zh": "希望或恐惧",
+        "card_id": "RWS-73",
+        "draw_order": 9
+      },
+      {
+        "position_id": "outcome",
+        "name_zh": "将要来者",
+        "card_id": "RWS-34",
+        "draw_order": 10
+      }
+    ],
+    "orientation": {
+      "RWS-55": "upright",
+      "RWS-63": "upright",
+      "RWS-46": "upright",
+      "RWS-76": "reversed",
+      "RWS-19": "reversed",
+      "RWS-02": "upright",
+      "RWS-26": "upright",
+      "RWS-56": "reversed",
+      "RWS-73": "reversed",
+      "RWS-34": "reversed"
+    },
+    "knowledge_snapshot_id": "011a0a8",
+    "rule_engine_version": "m2.0.0",
+    "is_specimen": false,
+    "completed_at": null
+  },
+  "deck": {
+    "deck_id": "rws-1909",
+    "tradition_id": "rider-waite-smith",
+    "card_count": 78
+  },
+  "spread": {
+    "spread_id": "celtic",
+    "name_zh": "凯尔特十字·韦特十位版",
+    "count": 10,
+    "use_case": "一个包含多个运动部分的复杂问题：中心、阻碍、根基、过去、目标、近势、自我、环境、希望/恐惧与趋向。",
+    "source_type": "historical_adaptation",
+    "positions": [
+      {
+        "position_id": "covers",
+        "name_zh": "覆盖他",
+        "function_zh": "影响所问之人/事的总体氛围",
+        "order": 1
+      },
+      {
+        "position_id": "crosses",
+        "name_zh": "横阻他",
+        "function_zh": "障碍或反向作用",
+        "order": 2
+      },
+      {
+        "position_id": "crowns",
+        "name_zh": "加冕他",
+        "function_zh": "目标、理想，或条件下最好的可能",
+        "order": 3
+      },
+      {
+        "position_id": "beneath",
+        "name_zh": "在他下面",
+        "function_zh": "已经进入现实的基础",
+        "order": 4
+      },
+      {
+        "position_id": "behind",
+        "name_zh": "在他后面",
+        "function_zh": "刚过去、正在退去的影响",
+        "order": 5
+      },
+      {
+        "position_id": "before",
+        "name_zh": "在他前面",
+        "function_zh": "正在进入作用、近期的趋向",
+        "order": 6
+      },
+      {
+        "position_id": "self",
+        "name_zh": "他自己",
+        "function_zh": "问卜者/所问之物的位置与态度",
+        "order": 7
+      },
+      {
+        "position_id": "house",
+        "name_zh": "他的家",
+        "function_zh": "环境、近亲与生活条件",
+        "order": 8
+      },
+      {
+        "position_id": "hopes_fears",
+        "name_zh": "希望或恐惧",
+        "function_zh": "期待与畏惧的双面",
+        "order": 9
+      },
+      {
+        "position_id": "outcome",
+        "name_zh": "将要来者",
+        "function_zh": "其他牌共同形成的趋向，不是事件保证",
+        "order": 10
+      }
+    ],
+    "relations": [
+      {
+        "id": "ce1",
+        "from": "covers",
+        "to": "crosses",
+        "kind": "tension",
+        "description_zh": "覆盖与横阻。"
+      },
+      {
+        "id": "ce2",
+        "from": "beneath",
+        "to": "crowns",
+        "kind": "opposition",
+        "description_zh": "根基与目标。"
+      },
+      {
+        "id": "ce3",
+        "from": "behind",
+        "to": "before",
+        "kind": "temporal",
+        "description_zh": "退去与将临。"
+      },
+      {
+        "id": "ce4",
+        "from": "self",
+        "to": "house",
+        "kind": "center",
+        "description_zh": "自我与环境。"
+      },
+      {
+        "id": "ce5",
+        "from": "hopes_fears",
+        "to": "outcome",
+        "kind": "sequence",
+        "description_zh": "希望/恐惧进入趋向。"
+      }
+    ]
+  },
+  "draw_facts": [
+    {
+      "order": 1,
+      "position_id": "covers",
+      "position_name_zh": "覆盖他",
+      "position_function_zh": "影响所问之人/事的总体氛围",
+      "card_id": "RWS-55",
+      "name_zh": "宝剑六",
+      "name_original": "Six of Swords",
+      "orientation": "upright",
+      "arcana_type": "minor",
+      "knowledge_refs": [],
+      "knowledge_status": "L2_PRIMARY_EXTRACT"
+    },
+    {
+      "order": 2,
+      "position_id": "crosses",
+      "position_name_zh": "横阻他",
+      "position_function_zh": "障碍或反向作用",
+      "card_id": "RWS-63",
+      "name_zh": "宝剑国王",
+      "name_original": "King of Swords",
+      "orientation": "upright",
+      "arcana_type": "minor",
+      "knowledge_refs": [],
+      "knowledge_status": "L2_PRIMARY_EXTRACT"
+    },
+    {
+      "order": 3,
+      "position_id": "crowns",
+      "position_name_zh": "加冕他",
+      "position_function_zh": "目标、理想，或条件下最好的可能",
+      "card_id": "RWS-46",
+      "name_zh": "圣杯侍从",
+      "name_original": "Page of Cups",
+      "orientation": "upright",
+      "arcana_type": "minor",
+      "knowledge_refs": [],
+      "knowledge_status": "L2_PRIMARY_EXTRACT"
+    },
+    {
+      "order": 4,
+      "position_id": "beneath",
+      "position_name_zh": "在他下面",
+      "position_function_zh": "已经进入现实的基础",
+      "card_id": "RWS-76",
+      "name_zh": "星币王后",
+      "name_original": "Queen of Pentacles",
+      "orientation": "reversed",
+      "arcana_type": "minor",
+      "knowledge_refs": [],
+      "knowledge_status": "L2_PRIMARY_EXTRACT"
+    },
+    {
+      "order": 5,
+      "position_id": "behind",
+      "position_name_zh": "在他后面",
+      "position_function_zh": "刚过去、正在退去的影响",
+      "card_id": "RWS-19",
+      "name_zh": "太阳",
+      "name_original": "The Sun",
+      "orientation": "reversed",
+      "arcana_type": "major",
+      "knowledge_refs": [],
+      "knowledge_status": "L2_PRIMARY_EXTRACT"
+    },
+    {
+      "order": 6,
+      "position_id": "before",
+      "position_name_zh": "在他前面",
+      "position_function_zh": "正在进入作用、近期的趋向",
+      "card_id": "RWS-02",
+      "name_zh": "女祭司",
+      "name_original": "The High Priestess",
+      "orientation": "upright",
+      "arcana_type": "major",
+      "knowledge_refs": [],
+      "knowledge_status": "L2_PRIMARY_EXTRACT"
+    },
+    {
+      "order": 7,
+      "position_id": "self",
+      "position_name_zh": "他自己",
+      "position_function_zh": "问卜者/所问之物的位置与态度",
+      "card_id": "RWS-26",
+      "name_zh": "权杖五",
+      "name_original": "Five of Wands",
+      "orientation": "upright",
+      "arcana_type": "minor",
+      "knowledge_refs": [],
+      "knowledge_status": "L2_PRIMARY_EXTRACT"
+    },
+    {
+      "order": 8,
+      "position_id": "house",
+      "position_name_zh": "他的家",
+      "position_function_zh": "环境、近亲与生活条件",
+      "card_id": "RWS-56",
+      "name_zh": "宝剑七",
+      "name_original": "Seven of Swords",
+      "orientation": "reversed",
+      "arcana_type": "minor",
+      "knowledge_refs": [],
+      "knowledge_status": "L2_PRIMARY_EXTRACT"
+    },
+    {
+      "order": 9,
+      "position_id": "hopes_fears",
+      "position_name_zh": "希望或恐惧",
+      "position_function_zh": "期待与畏惧的双面",
+      "card_id": "RWS-73",
+      "name_zh": "星币十",
+      "name_original": "Ten of Pentacles",
+      "orientation": "reversed",
+      "arcana_type": "minor",
+      "knowledge_refs": [],
+      "knowledge_status": "L2_PRIMARY_EXTRACT"
+    },
+    {
+      "order": 10,
+      "position_id": "outcome",
+      "position_name_zh": "将要来者",
+      "position_function_zh": "其他牌共同形成的趋向，不是事件保证",
+      "card_id": "RWS-34",
+      "name_zh": "权杖王后",
+      "name_original": "Queen of Wands",
+      "orientation": "reversed",
+      "arcana_type": "minor",
+      "knowledge_refs": [],
+      "knowledge_status": "L2_PRIMARY_EXTRACT"
+    }
+  ],
+  "knowledge": {
+    "RWS-55": {
+      "snapshot_id": "011a0a8",
+      "refs": [],
+      "maturity": "L2_PRIMARY_EXTRACT",
+      "has_zh": false
+    },
+    "RWS-63": {
+      "snapshot_id": "011a0a8",
+      "refs": [],
+      "maturity": "L2_PRIMARY_EXTRACT",
+      "has_zh": false
+    },
+    "RWS-46": {
+      "snapshot_id": "011a0a8",
+      "refs": [],
+      "maturity": "L2_PRIMARY_EXTRACT",
+      "has_zh": false
+    },
+    "RWS-76": {
+      "snapshot_id": "011a0a8",
+      "refs": [],
+      "maturity": "L2_PRIMARY_EXTRACT",
+      "has_zh": false
+    },
+    "RWS-19": {
+      "snapshot_id": "011a0a8",
+      "refs": [],
+      "maturity": "L2_PRIMARY_EXTRACT",
+      "has_zh": true
+    },
+    "RWS-02": {
+      "snapshot_id": "011a0a8",
+      "refs": [],
+      "maturity": "L2_PRIMARY_EXTRACT",
+      "has_zh": true
+    },
+    "RWS-26": {
+      "snapshot_id": "011a0a8",
+      "refs": [],
+      "maturity": "L2_PRIMARY_EXTRACT",
+      "has_zh": false
+    },
+    "RWS-56": {
+      "snapshot_id": "011a0a8",
+      "refs": [],
+      "maturity": "L2_PRIMARY_EXTRACT",
+      "has_zh": false
+    },
+    "RWS-73": {
+      "snapshot_id": "011a0a8",
+      "refs": [],
+      "maturity": "L2_PRIMARY_EXTRACT",
+      "has_zh": false
+    },
+    "RWS-34": {
+      "snapshot_id": "011a0a8",
+      "refs": [],
+      "maturity": "L2_PRIMARY_EXTRACT",
+      "has_zh": false
+    }
+  },
+  "gaps": [
+    "RWS-55: 缺少完整中文译文",
+    "RWS-63: 缺少完整中文译文",
+    "RWS-46: 缺少完整中文译文",
+    "RWS-76: 缺少完整中文译文",
+    "RWS-19: 非深度档案 / 待审校",
+    "RWS-02: 非深度档案 / 待审校",
+    "RWS-26: 缺少完整中文译文",
+    "RWS-56: 缺少完整中文译文",
+    "RWS-73: 缺少完整中文译文",
+    "RWS-34: 缺少完整中文译文"
+  ],
+  "boundaries": {
+    "draw_facts": "确定的抽牌事实：牌、位置、朝向、顺序。",
+    "spread_structure": "牌阵结构：位置功能与关系，由牌阵数据决定。",
+    "historical_knowledge": "历史知识：只能引用 Atlas 记录与来源；不得补写。",
+    "ai_interpretation": "M2 不生成；M4 的 AI 综合阐释必须与上述事实分层。",
+    "human_review": "人工审校状态随卡片保留；不得把 machine_draft 说成人工审校。"
+  }
+}

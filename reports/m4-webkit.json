@@ -1,0 +1,16 @@
+{
+  "oracle": {
+    "sw": 1280,
+    "iw": 1280,
+    "ai": true,
+    "reading": false,
+    "errors": []
+  },
+  "lab": {
+    "sw": 1280,
+    "iw": 1280,
+    "ai": false,
+    "reading": true,
+    "errors": []
+  }
+}

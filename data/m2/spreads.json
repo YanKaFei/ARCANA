@@ -1,0 +1,2079 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-11-29",
+  "spreads": [
+    {
+      "spread_id": "single",
+      "name_zh": "单牌之镜",
+      "name_original": "Single Card",
+      "category": "basic",
+      "count": 1,
+      "use_case": "把一个清晰的问题压缩为一张图像，适合每日、当下或需要克制时。",
+      "recommended_questions": [
+        "自我探索",
+        "当下处境"
+      ],
+      "positions": [
+        {
+          "position_id": "threshold",
+          "name_zh": "门槛",
+          "name_original": null,
+          "function_zh": "与问题相遇的那一张图像",
+          "order": 1
+        }
+      ],
+      "layout": {
+        "desktop": [
+          {
+            "x": "50%",
+            "y": "55%",
+            "w": 260
+          }
+        ],
+        "mobile": [
+          {
+            "x": "50%",
+            "y": "54%",
+            "w": 230
+          }
+        ],
+        "autoDesktop": [
+          {
+            "x": "50%",
+            "y": "55%",
+            "w": 280
+          }
+        ]
+      },
+      "relations": [],
+      "source_type": "modern_common",
+      "source_refs": [
+        "ARCANA-M1",
+        "M2-DESIGN"
+      ],
+      "research_status": "legacy",
+      "version": "1.0.0",
+      "notes": "单牌实践没有单一历史源头；名称与说明为 ARCANA 设计，不宣称古代来源。",
+      "complexity": "simple"
+    },
+    {
+      "spread_id": "three",
+      "name_zh": "三牌阵",
+      "name_original": "Three Cards",
+      "category": "basic",
+      "count": 3,
+      "use_case": "保留 M1 的三牌阅读：来临、所问、未显。适合一个已成形的问题。",
+      "recommended_questions": [
+        "当下处境",
+        "自我探索"
+      ],
+      "positions": [
+        {
+          "position_id": "arriving",
+          "name_zh": "来临",
+          "name_original": null,
+          "function_zh": "正在形成、靠近问题的条件",
+          "order": 1
+        },
+        {
+          "position_id": "asked",
+          "name_zh": "所问",
+          "name_original": null,
+          "function_zh": "情境对提问者的要求",
+          "order": 2
+        },
+        {
+          "position_id": "withheld",
+          "name_zh": "未显",
+          "name_original": null,
+          "function_zh": "尚未被纳入、被避开或尚未说出的部分",
+          "order": 3
+        }
+      ],
+      "layout": {
+        "desktop": [
+          {
+            "x": "21%",
+            "y": "52%",
+            "w": 220
+          },
+          {
+            "x": "50%",
+            "y": "52%",
+            "w": 220
+          },
+          {
+            "x": "79%",
+            "y": "52%",
+            "w": 220
+          }
+        ],
+        "mobile": [
+          {
+            "x": "50%",
+            "y": "28%",
+            "w": 104
+          },
+          {
+            "x": "50%",
+            "y": "52%",
+            "w": 104
+          },
+          {
+            "x": "50%",
+            "y": "76%",
+            "w": 104
+          }
+        ],
+        "autoDesktop": [
+          {
+            "x": "21%",
+            "y": "52%",
+            "w": 220
+          },
+          {
+            "x": "50%",
+            "y": "52%",
+            "w": 220
+          },
+          {
+            "x": "79%",
+            "y": "52%",
+            "w": 220
+          }
+        ]
+      },
+      "relations": [
+        {
+          "id": "r1",
+          "from": "arriving",
+          "to": "asked",
+          "kind": "tension",
+          "description_zh": "来临的条件与问题要求之间的张力。"
+        },
+        {
+          "id": "r2",
+          "from": "asked",
+          "to": "withheld",
+          "kind": "sequence",
+          "description_zh": "所问之后，尚未被纳入的部分。"
+        }
+      ],
+      "source_type": "legacy",
+      "source_refs": [
+        "ARCANA-M1",
+        "M2-DESIGN"
+      ],
+      "research_status": "legacy",
+      "version": "1.0.0",
+      "notes": "M1 保留三牌阵；作为 legacy 为正式 12 牌阵之外保留，不改变 M1 的来临/所问/未显语义。",
+      "complexity": "simple"
+    },
+    {
+      "spread_id": "time",
+      "name_zh": "时间之流",
+      "name_original": "Past · Present · Future",
+      "category": "basic",
+      "count": 3,
+      "use_case": "把问题放入时间轴：过去如何留下条件，现在如何回应，未来如何作为倾向而非预言。",
+      "recommended_questions": [
+        "当下处境",
+        "长周期探索"
+      ],
+      "positions": [
+        {
+          "position_id": "past",
+          "name_zh": "过去",
+          "name_original": null,
+          "function_zh": "已经发生、仍在影响现在的条件",
+          "order": 1
+        },
+        {
+          "position_id": "present",
+          "name_zh": "现在",
+          "name_original": null,
+          "function_zh": "此刻最需要被看见的回应",
+          "order": 2
+        },
+        {
+          "position_id": "future",
+          "name_zh": "未来",
+          "name_original": null,
+          "function_zh": "若条件延续，正在形成的倾向",
+          "order": 3
+        }
+      ],
+      "layout": {
+        "desktop": [
+          {
+            "x": "21%",
+            "y": "52%",
+            "w": 210
+          },
+          {
+            "x": "50%",
+            "y": "52%",
+            "w": 210
+          },
+          {
+            "x": "79%",
+            "y": "52%",
+            "w": 210
+          }
+        ],
+        "mobile": [
+          {
+            "x": "50%",
+            "y": "28%",
+            "w": 104
+          },
+          {
+            "x": "50%",
+            "y": "52%",
+            "w": 104
+          },
+          {
+            "x": "50%",
+            "y": "76%",
+            "w": 104
+          }
+        ]
+      },
+      "relations": [
+        {
+          "id": "t1",
+          "from": "past",
+          "to": "present",
+          "kind": "temporal",
+          "description_zh": "过去如何进入现在的条件。"
+        },
+        {
+          "id": "t2",
+          "from": "present",
+          "to": "future",
+          "kind": "temporal",
+          "description_zh": "现在的回应如何改变趋向。"
+        }
+      ],
+      "source_type": "modern_common",
+      "source_refs": [
+        "M2-DESIGN",
+        "PUBLIC-TAROT-PRACTICE"
+      ],
+      "research_status": "partial",
+      "version": "1.0.0",
+      "notes": "现代常见时间三牌；没有单一历史作者。未来被标记为倾向，不是事件预测。",
+      "complexity": "simple"
+    },
+    {
+      "spread_id": "situation",
+      "name_zh": "处境之钥",
+      "name_original": "Situation · Obstacle · Direction",
+      "category": "situation",
+      "count": 3,
+      "use_case": "当问题卡住、需要分清洗什么、挡什么、下一步往哪里。",
+      "recommended_questions": [
+        "当下处境",
+        "事业发展",
+        "人生选择"
+      ],
+      "positions": [
+        {
+          "position_id": "situation",
+          "name_zh": "处境",
+          "name_original": null,
+          "function_zh": "问题实际所处的场",
+          "order": 1
+        },
+        {
+          "position_id": "obstacle",
+          "name_zh": "阻碍",
+          "name_original": null,
+          "function_zh": "阻碍或需要被承重的力量",
+          "order": 2
+        },
+        {
+          "position_id": "direction",
+          "name_zh": "方向",
+          "name_original": null,
+          "function_zh": "可行动的象征方向，不是命令",
+          "order": 3
+        }
+      ],
+      "layout": {
+        "desktop": [
+          {
+            "x": "24%",
+            "y": "50%",
+            "w": 220
+          },
+          {
+            "x": "50%",
+            "y": "50%",
+            "w": 220
+          },
+          {
+            "x": "76%",
+            "y": "50%",
+            "w": 220
+          }
+        ],
+        "mobile": [
+          {
+            "x": "50%",
+            "y": "25%",
+            "w": 108
+          },
+          {
+            "x": "50%",
+            "y": "50%",
+            "w": 108
+          },
+          {
+            "x": "50%",
+            "y": "75%",
+            "w": 108
+          }
+        ]
+      },
+      "relations": [
+        {
+          "id": "s1",
+          "from": "situation",
+          "to": "obstacle",
+          "kind": "tension",
+          "description_zh": "处境与阻碍相互定义。"
+        },
+        {
+          "id": "s2",
+          "from": "obstacle",
+          "to": "direction",
+          "kind": "support",
+          "description_zh": "方向不是绕过阻碍，而是与阻碍一起工作。"
+        }
+      ],
+      "source_type": "arcana_original",
+      "source_refs": [
+        "M2-DESIGN"
+      ],
+      "research_status": "original",
+      "version": "1.0.0",
+      "notes": "ARCANA 原创三牌构图；不是历史牌阵。",
+      "complexity": "simple"
+    },
+    {
+      "spread_id": "relationship",
+      "name_zh": "关系之镜",
+      "name_original": "Relationship Mirror",
+      "category": "relationship",
+      "count": 5,
+      "use_case": "观看两个人之间的场，而不是替对方做心理判定。",
+      "recommended_questions": [
+        "情感关系",
+        "自我探索"
+      ],
+      "positions": [
+        {
+          "position_id": "self",
+          "name_zh": "己位",
+          "name_original": null,
+          "function_zh": "提问者此刻的姿态",
+          "order": 1
+        },
+        {
+          "position_id": "other",
+          "name_zh": "彼位",
+          "name_original": null,
+          "function_zh": "对方或关系场呈现出的姿态",
+          "order": 2
+        },
+        {
+          "position_id": "between",
+          "name_zh": "之间",
+          "name_original": null,
+          "function_zh": "两人之间正在流动的东西",
+          "order": 3
+        },
+        {
+          "position_id": "unseen",
+          "name_zh": "暗流",
+          "name_original": null,
+          "function_zh": "未被说出、未被承认的条件",
+          "order": 4
+        },
+        {
+          "position_id": "opening",
+          "name_zh": "转机",
+          "name_original": null,
+          "function_zh": "可能出现的移动，不是保证",
+          "order": 5
+        }
+      ],
+      "layout": {
+        "desktop": [
+          {
+            "x": "50%",
+            "y": "18%",
+            "w": 150
+          },
+          {
+            "x": "50%",
+            "y": "82%",
+            "w": 150
+          },
+          {
+            "x": "22%",
+            "y": "50%",
+            "w": 140
+          },
+          {
+            "x": "78%",
+            "y": "50%",
+            "w": 140
+          },
+          {
+            "x": "50%",
+            "y": "50%",
+            "w": 160
+          }
+        ],
+        "mobile": [
+          {
+            "x": "22%",
+            "y": "18%",
+            "w": 88
+          },
+          {
+            "x": "78%",
+            "y": "18%",
+            "w": 88
+          },
+          {
+            "x": "50%",
+            "y": "18%",
+            "w": 88
+          },
+          {
+            "x": "35%",
+            "y": "62%",
+            "w": 88
+          },
+          {
+            "x": "65%",
+            "y": "62%",
+            "w": 88
+          }
+        ]
+      },
+      "relations": [
+        {
+          "id": "rel1",
+          "from": "self",
+          "to": "other",
+          "kind": "opposition",
+          "description_zh": "两种姿态的对照，不互相取代。"
+        },
+        {
+          "id": "rel2",
+          "from": "between",
+          "to": "unseen",
+          "kind": "tension",
+          "description_zh": "可见的交换与未说出的暗流。"
+        },
+        {
+          "id": "rel3",
+          "from": "opening",
+          "to": "between",
+          "kind": "support",
+          "description_zh": "转机从之间长出来。"
+        }
+      ],
+      "source_type": "arcana_original",
+      "source_refs": [
+        "M1-DECK",
+        "M2-DESIGN"
+      ],
+      "research_status": "original",
+      "version": "1.0.0",
+      "notes": "沿用 M1 的 relationship 位置；中心为转机，桌面布局为 ARCANA 原创十字。",
+      "complexity": "medium"
+    },
+    {
+      "spread_id": "choice",
+      "name_zh": "双重选择",
+      "name_original": "The Double Choice",
+      "category": "choice",
+      "count": 6,
+      "use_case": "当选择不是 A 对 B，而是两条路各自要求什么、各自收取什么。",
+      "recommended_questions": [
+        "人生选择",
+        "事业发展",
+        "情感关系"
+      ],
+      "positions": [
+        {
+          "position_id": "crossroads",
+          "name_zh": "歧路",
+          "name_original": null,
+          "function_zh": "选择本身的结构",
+          "order": 1
+        },
+        {
+          "position_id": "path_a",
+          "name_zh": "甲路",
+          "name_original": null,
+          "function_zh": "路径 A 的邀请",
+          "order": 2
+        },
+        {
+          "position_id": "path_b",
+          "name_zh": "乙路",
+          "name_original": null,
+          "function_zh": "路径 B 的邀请",
+          "order": 3
+        },
+        {
+          "position_id": "cost_a",
+          "name_zh": "甲之代价",
+          "name_original": null,
+          "function_zh": "路径 A 可能要求的代价",
+          "order": 4
+        },
+        {
+          "position_id": "cost_b",
+          "name_zh": "乙之代价",
+          "name_original": null,
+          "function_zh": "路径 B 可能要求的代价",
+          "order": 5
+        },
+        {
+          "position_id": "counsel",
+          "name_zh": "劝言",
+          "name_original": null,
+          "function_zh": "不被命令化的象征性方向",
+          "order": 6
+        }
+      ],
+      "layout": {
+        "desktop": [
+          {
+            "x": "50%",
+            "y": "47%",
+            "w": 130
+          },
+          {
+            "x": "22%",
+            "y": "28%",
+            "w": 120
+          },
+          {
+            "x": "78%",
+            "y": "28%",
+            "w": 120
+          },
+          {
+            "x": "22%",
+            "y": "70%",
+            "w": 120
+          },
+          {
+            "x": "78%",
+            "y": "70%",
+            "w": 120
+          },
+          {
+            "x": "50%",
+            "y": "84%",
+            "w": 130
+          }
+        ],
+        "mobile": [
+          {
+            "x": "50%",
+            "y": "12%",
+            "w": 84
+          },
+          {
+            "x": "25%",
+            "y": "34%",
+            "w": 82
+          },
+          {
+            "x": "75%",
+            "y": "34%",
+            "w": 82
+          },
+          {
+            "x": "25%",
+            "y": "58%",
+            "w": 82
+          },
+          {
+            "x": "75%",
+            "y": "58%",
+            "w": 82
+          },
+          {
+            "x": "50%",
+            "y": "82%",
+            "w": 84
+          }
+        ]
+      },
+      "relations": [
+        {
+          "id": "c1",
+          "from": "path_a",
+          "to": "cost_a",
+          "kind": "sequence",
+          "description_zh": "路径 A 的邀请与它要求的代价。"
+        },
+        {
+          "id": "c2",
+          "from": "path_b",
+          "to": "cost_b",
+          "kind": "sequence",
+          "description_zh": "路径 B 的邀请与它要求的代价。"
+        },
+        {
+          "id": "c3",
+          "from": "crossroads",
+          "to": "counsel",
+          "kind": "center",
+          "description_zh": "选择的核心与劝言。"
+        }
+      ],
+      "source_type": "arcana_original",
+      "source_refs": [
+        "M1-DECK",
+        "M2-DESIGN"
+      ],
+      "research_status": "original",
+      "version": "1.0.0",
+      "notes": "M1 choice 扩为 6 张：两个分支各自带代价；不伪造历史来源。",
+      "complexity": "medium"
+    },
+    {
+      "spread_id": "star",
+      "name_zh": "五芒之星",
+      "name_original": "Five-Pointed Star",
+      "category": "symbolic",
+      "count": 5,
+      "use_case": "从五个方向看同一件事：中心、意志、情感、思想、根基。",
+      "recommended_questions": [
+        "自我探索",
+        "当下处境",
+        "艺术创作"
+      ],
+      "positions": [
+        {
+          "position_id": "center",
+          "name_zh": "中心",
+          "name_original": null,
+          "function_zh": "事情的核心图像",
+          "order": 1
+        },
+        {
+          "position_id": "will",
+          "name_zh": "意志",
+          "name_original": null,
+          "function_zh": "想推动什么",
+          "order": 2
+        },
+        {
+          "position_id": "feeling",
+          "name_zh": "情感",
+          "name_original": null,
+          "function_zh": "身体与情绪的反应",
+          "order": 3
+        },
+        {
+          "position_id": "thought",
+          "name_zh": "思想",
+          "name_original": null,
+          "function_zh": "正在使用的叙述与观念",
+          "order": 4
+        },
+        {
+          "position_id": "foundation",
+          "name_zh": "根基",
+          "name_original": null,
+          "function_zh": "支撑这一切的底层条件",
+          "order": 5
+        }
+      ],
+      "layout": {
+        "desktop": [
+          {
+            "x": "50%",
+            "y": "17%",
+            "w": 118
+          },
+          {
+            "x": "17%",
+            "y": "42%",
+            "w": 110
+          },
+          {
+            "x": "83%",
+            "y": "42%",
+            "w": 110
+          },
+          {
+            "x": "33%",
+            "y": "80%",
+            "w": 110
+          },
+          {
+            "x": "67%",
+            "y": "80%",
+            "w": 110
+          }
+        ],
+        "mobile": [
+          {
+            "x": "50%",
+            "y": "14%",
+            "w": 88
+          },
+          {
+            "x": "24%",
+            "y": "39%",
+            "w": 86
+          },
+          {
+            "x": "76%",
+            "y": "39%",
+            "w": 86
+          },
+          {
+            "x": "34%",
+            "y": "68%",
+            "w": 86
+          },
+          {
+            "x": "66%",
+            "y": "68%",
+            "w": 86
+          }
+        ]
+      },
+      "relations": [
+        {
+          "id": "st1",
+          "from": "center",
+          "to": "will",
+          "kind": "center",
+          "description_zh": "中心与意志的方向。"
+        },
+        {
+          "id": "st2",
+          "from": "feeling",
+          "to": "thought",
+          "kind": "tension",
+          "description_zh": "情感与思想之间的落差。"
+        },
+        {
+          "id": "st3",
+          "from": "foundation",
+          "to": "center",
+          "kind": "support",
+          "description_zh": "根基如何承托中心。"
+        }
+      ],
+      "source_type": "arcana_original",
+      "source_refs": [
+        "M2-DESIGN"
+      ],
+      "research_status": "original",
+      "version": "1.0.0",
+      "notes": "五芒星在这里是 ARCANA 的阅读构图，不宣称金色黎明或某个历史牌阵的原始布局。",
+      "complexity": "medium"
+    },
+    {
+      "spread_id": "shadow",
+      "name_zh": "内在阴影",
+      "name_original": "Inner Shadow",
+      "category": "symbolic",
+      "count": 5,
+      "use_case": "不把阴影当作坏东西：看被隐藏、被否认、被支付和被整合的部分。",
+      "recommended_questions": [
+        "内在反思",
+        "自我探索"
+      ],
+      "positions": [
+        {
+          "position_id": "center",
+          "name_zh": "中心",
+          "name_original": null,
+          "function_zh": "此刻的自我图像",
+          "order": 1
+        },
+        {
+          "position_id": "hidden",
+          "name_zh": "被隐藏",
+          "name_original": null,
+          "function_zh": "不在前台、却在起作用的部分",
+          "order": 2
+        },
+        {
+          "position_id": "denied",
+          "name_zh": "被否认",
+          "name_original": null,
+          "function_zh": "不愿承认的需要或限制",
+          "order": 3
+        },
+        {
+          "position_id": "cost",
+          "name_zh": "代价",
+          "name_original": null,
+          "function_zh": "维持隐藏所支付的成本",
+          "order": 4
+        },
+        {
+          "position_id": "integration",
+          "name_zh": "整合",
+          "name_original": null,
+          "function_zh": "可以带回关系中的一小步",
+          "order": 5
+        }
+      ],
+      "layout": {
+        "desktop": [
+          {
+            "x": "50%",
+            "y": "50%",
+            "w": 150
+          },
+          {
+            "x": "50%",
+            "y": "16%",
+            "w": 120
+          },
+          {
+            "x": "50%",
+            "y": "84%",
+            "w": 120
+          },
+          {
+            "x": "18%",
+            "y": "50%",
+            "w": 120
+          },
+          {
+            "x": "82%",
+            "y": "50%",
+            "w": 120
+          }
+        ],
+        "mobile": [
+          {
+            "x": "20%",
+            "y": "18%",
+            "w": 84
+          },
+          {
+            "x": "50%",
+            "y": "18%",
+            "w": 84
+          },
+          {
+            "x": "80%",
+            "y": "18%",
+            "w": 84
+          },
+          {
+            "x": "35%",
+            "y": "62%",
+            "w": 84
+          },
+          {
+            "x": "65%",
+            "y": "62%",
+            "w": 84
+          }
+        ]
+      },
+      "relations": [
+        {
+          "id": "sh1",
+          "from": "hidden",
+          "to": "center",
+          "kind": "tension",
+          "description_zh": "隐藏部分与自我图像之间的张力。"
+        },
+        {
+          "id": "sh2",
+          "from": "denied",
+          "to": "cost",
+          "kind": "sequence",
+          "description_zh": "否认带来代价。"
+        },
+        {
+          "id": "sh3",
+          "from": "cost",
+          "to": "integration",
+          "kind": "support",
+          "description_zh": "代价可以被带回整合。"
+        }
+      ],
+      "source_type": "arcana_original",
+      "source_refs": [
+        "M2-DESIGN"
+      ],
+      "research_status": "original",
+      "version": "1.0.0",
+      "notes": "ARCANA 原创；阴影不是临床诊断，也不替代心理治疗。",
+      "complexity": "medium"
+    },
+    {
+      "spread_id": "creative",
+      "name_zh": "创造之路",
+      "name_original": "The Creative Path",
+      "category": "symbolic",
+      "count": 6,
+      "use_case": "从种子到显现，观看创作过程里的材料、阻力、工艺与守护。",
+      "recommended_questions": [
+        "艺术创作",
+        "事业发展"
+      ],
+      "positions": [
+        {
+          "position_id": "seed",
+          "name_zh": "种子",
+          "name_original": null,
+          "function_zh": "还没有形状的冲动",
+          "order": 1
+        },
+        {
+          "position_id": "material",
+          "name_zh": "材料",
+          "name_original": null,
+          "function_zh": "可用的素材、限制与条件",
+          "order": 2
+        },
+        {
+          "position_id": "obstacle",
+          "name_zh": "阻力",
+          "name_original": null,
+          "function_zh": "让创作停滞的东西",
+          "order": 3
+        },
+        {
+          "position_id": "craft",
+          "name_zh": "工艺",
+          "name_original": null,
+          "function_zh": "需要练习、修改或等待的动作",
+          "order": 4
+        },
+        {
+          "position_id": "emergence",
+          "name_zh": "显现",
+          "name_original": null,
+          "function_zh": "作品开始成为它自己",
+          "order": 5
+        },
+        {
+          "position_id": "protector",
+          "name_zh": "守护",
+          "name_original": null,
+          "function_zh": "让过程继续的边界或支持",
+          "order": 6
+        }
+      ],
+      "layout": {
+        "desktop": [
+          {
+            "x": "20%",
+            "y": "32%",
+            "w": 140
+          },
+          {
+            "x": "50%",
+            "y": "32%",
+            "w": 140
+          },
+          {
+            "x": "80%",
+            "y": "32%",
+            "w": 140
+          },
+          {
+            "x": "20%",
+            "y": "70%",
+            "w": 140
+          },
+          {
+            "x": "50%",
+            "y": "70%",
+            "w": 140
+          },
+          {
+            "x": "80%",
+            "y": "70%",
+            "w": 140
+          }
+        ],
+        "mobile": [
+          {
+            "x": "28%",
+            "y": "16%",
+            "w": 86
+          },
+          {
+            "x": "72%",
+            "y": "16%",
+            "w": 86
+          },
+          {
+            "x": "28%",
+            "y": "40%",
+            "w": 86
+          },
+          {
+            "x": "72%",
+            "y": "40%",
+            "w": 86
+          },
+          {
+            "x": "28%",
+            "y": "64%",
+            "w": 86
+          },
+          {
+            "x": "72%",
+            "y": "64%",
+            "w": 86
+          }
+        ]
+      },
+      "relations": [
+        {
+          "id": "cr1",
+          "from": "seed",
+          "to": "material",
+          "kind": "support",
+          "description_zh": "种子需要材料。"
+        },
+        {
+          "id": "cr2",
+          "from": "obstacle",
+          "to": "craft",
+          "kind": "tension",
+          "description_zh": "阻力要求工艺。"
+        },
+        {
+          "id": "cr3",
+          "from": "emergence",
+          "to": "protector",
+          "kind": "support",
+          "description_zh": "显现需要守护。"
+        }
+      ],
+      "source_type": "arcana_original",
+      "source_refs": [
+        "M2-DESIGN"
+      ],
+      "research_status": "original",
+      "version": "1.0.0",
+      "notes": "ARCANA 原创创作牌阵，不是传统牌阵。",
+      "complexity": "medium"
+    },
+    {
+      "spread_id": "celtic",
+      "name_zh": "凯尔特十字·韦特十位版",
+      "name_original": "An Ancient Celtic Method of Divination (Waite, 1910/1922)",
+      "category": "complex",
+      "count": 10,
+      "use_case": "一个包含多个运动部分的复杂问题：中心、阻碍、根基、过去、目标、近势、自我、环境、希望/恐惧与趋向。",
+      "recommended_questions": [
+        "当下处境",
+        "人生选择",
+        "长周期探索"
+      ],
+      "positions": [
+        {
+          "position_id": "covers",
+          "name_zh": "覆盖他",
+          "name_original": null,
+          "function_zh": "影响所问之人/事的总体氛围",
+          "order": 1
+        },
+        {
+          "position_id": "crosses",
+          "name_zh": "横阻他",
+          "name_original": null,
+          "function_zh": "障碍或反向作用",
+          "order": 2,
+          "relation_ids": [
+            "crosses"
+          ]
+        },
+        {
+          "position_id": "crowns",
+          "name_zh": "加冕他",
+          "name_original": null,
+          "function_zh": "目标、理想，或条件下最好的可能",
+          "order": 3
+        },
+        {
+          "position_id": "beneath",
+          "name_zh": "在他下面",
+          "name_original": null,
+          "function_zh": "已经进入现实的基础",
+          "order": 4
+        },
+        {
+          "position_id": "behind",
+          "name_zh": "在他后面",
+          "name_original": null,
+          "function_zh": "刚过去、正在退去的影响",
+          "order": 5
+        },
+        {
+          "position_id": "before",
+          "name_zh": "在他前面",
+          "name_original": null,
+          "function_zh": "正在进入作用、近期的趋向",
+          "order": 6
+        },
+        {
+          "position_id": "self",
+          "name_zh": "他自己",
+          "name_original": null,
+          "function_zh": "问卜者/所问之物的位置与态度",
+          "order": 7
+        },
+        {
+          "position_id": "house",
+          "name_zh": "他的家",
+          "name_original": null,
+          "function_zh": "环境、近亲与生活条件",
+          "order": 8
+        },
+        {
+          "position_id": "hopes_fears",
+          "name_zh": "希望或恐惧",
+          "name_original": null,
+          "function_zh": "期待与畏惧的双面",
+          "order": 9
+        },
+        {
+          "position_id": "outcome",
+          "name_zh": "将要来者",
+          "name_original": null,
+          "function_zh": "其他牌共同形成的趋向，不是事件保证",
+          "order": 10
+        }
+      ],
+      "layout": {
+        "desktop": [
+          {
+            "x": "50%",
+            "y": "40%",
+            "w": 116
+          },
+          {
+            "x": "50%",
+            "y": "40%",
+            "w": 116,
+            "rotate": 90,
+            "zIndex": 5
+          },
+          {
+            "x": "50%",
+            "y": "13%",
+            "w": 110
+          },
+          {
+            "x": "50%",
+            "y": "67%",
+            "w": 110
+          },
+          {
+            "x": "24%",
+            "y": "40%",
+            "w": 112
+          },
+          {
+            "x": "76%",
+            "y": "40%",
+            "w": 112
+          },
+          {
+            "x": "93%",
+            "y": "10%",
+            "w": 88
+          },
+          {
+            "x": "93%",
+            "y": "33%",
+            "w": 88
+          },
+          {
+            "x": "93%",
+            "y": "56%",
+            "w": 88
+          },
+          {
+            "x": "93%",
+            "y": "79%",
+            "w": 88
+          }
+        ],
+        "mobile": [
+          {
+            "x": "15%",
+            "y": "12%",
+            "w": 70
+          },
+          {
+            "x": "38%",
+            "y": "12%",
+            "w": 70
+          },
+          {
+            "x": "62%",
+            "y": "12%",
+            "w": 70
+          },
+          {
+            "x": "85%",
+            "y": "12%",
+            "w": 70
+          },
+          {
+            "x": "20%",
+            "y": "38%",
+            "w": 70
+          },
+          {
+            "x": "50%",
+            "y": "38%",
+            "w": 70
+          },
+          {
+            "x": "80%",
+            "y": "38%",
+            "w": 70
+          },
+          {
+            "x": "20%",
+            "y": "64%",
+            "w": 70
+          },
+          {
+            "x": "50%",
+            "y": "64%",
+            "w": 70
+          },
+          {
+            "x": "80%",
+            "y": "64%",
+            "w": 70
+          }
+        ]
+      },
+      "relations": [
+        {
+          "id": "ce1",
+          "from": "covers",
+          "to": "crosses",
+          "kind": "tension",
+          "description_zh": "覆盖与横阻。"
+        },
+        {
+          "id": "ce2",
+          "from": "beneath",
+          "to": "crowns",
+          "kind": "opposition",
+          "description_zh": "根基与目标。"
+        },
+        {
+          "id": "ce3",
+          "from": "behind",
+          "to": "before",
+          "kind": "temporal",
+          "description_zh": "退去与将临。"
+        },
+        {
+          "id": "ce4",
+          "from": "self",
+          "to": "house",
+          "kind": "center",
+          "description_zh": "自我与环境。"
+        },
+        {
+          "id": "ce5",
+          "from": "hopes_fears",
+          "to": "outcome",
+          "kind": "sequence",
+          "description_zh": "希望/恐惧进入趋向。"
+        }
+      ],
+      "source_type": "historical_adaptation",
+      "source_refs": [
+        "SRC-0108",
+        "RSCH-0120"
+      ],
+      "research_status": "partial",
+      "version": "1.0.0",
+      "notes": "采用 Waite 1910/1922《The Pictorial Key to the Tarot》Part III §7 的十位读法；Waite 另以一张 Significator 作为中心，本实现不另抽 Significator，以第一张覆盖中心，作为明确的十牌改编。横置牌位只旋转图像，不改变正逆位。历史起源有争议，标题中的“古代”是 Waite 的措辞，不是本项目的史料结论。",
+      "complexity": "complex"
+    },
+    {
+      "spread_id": "seven",
+      "name_zh": "七星之阵",
+      "name_original": "Seven Stars",
+      "category": "symbolic",
+      "count": 7,
+      "use_case": "把问题放在中心与六个方向之间：来源、支持、阻力、内在、外在、趋向。",
+      "recommended_questions": [
+        "自我探索",
+        "长周期探索"
+      ],
+      "positions": [
+        {
+          "position_id": "center",
+          "name_zh": "中心",
+          "name_original": null,
+          "function_zh": "事情的核心",
+          "order": 1
+        },
+        {
+          "position_id": "origin",
+          "name_zh": "来源",
+          "name_original": null,
+          "function_zh": "已经形成此事的起点",
+          "order": 2
+        },
+        {
+          "position_id": "support",
+          "name_zh": "支持",
+          "name_original": null,
+          "function_zh": "可依靠的条件",
+          "order": 3
+        },
+        {
+          "position_id": "resistance",
+          "name_zh": "阻力",
+          "name_original": null,
+          "function_zh": "需要承重的反对力量",
+          "order": 4
+        },
+        {
+          "position_id": "inner",
+          "name_zh": "内在",
+          "name_original": null,
+          "function_zh": "未被说出的内在状态",
+          "order": 5
+        },
+        {
+          "position_id": "outer",
+          "name_zh": "外在",
+          "name_original": null,
+          "function_zh": "外部环境与关系",
+          "order": 6
+        },
+        {
+          "position_id": "direction",
+          "name_zh": "趋向",
+          "name_original": null,
+          "function_zh": "条件延续时的方向",
+          "order": 7
+        }
+      ],
+      "layout": {
+        "desktop": [
+          {
+            "x": "50%",
+            "y": "50%",
+            "w": 100
+          },
+          {
+            "x": "50%",
+            "y": "10%",
+            "w": 90
+          },
+          {
+            "x": "88%",
+            "y": "28%",
+            "w": 90
+          },
+          {
+            "x": "88%",
+            "y": "66%",
+            "w": 90
+          },
+          {
+            "x": "50%",
+            "y": "80%",
+            "w": 90
+          },
+          {
+            "x": "12%",
+            "y": "66%",
+            "w": 90
+          },
+          {
+            "x": "12%",
+            "y": "28%",
+            "w": 90
+          }
+        ],
+        "mobile": [
+          {
+            "x": "50%",
+            "y": "12%",
+            "w": 72
+          },
+          {
+            "x": "20%",
+            "y": "34%",
+            "w": 70
+          },
+          {
+            "x": "80%",
+            "y": "34%",
+            "w": 70
+          },
+          {
+            "x": "20%",
+            "y": "58%",
+            "w": 70
+          },
+          {
+            "x": "80%",
+            "y": "58%",
+            "w": 70
+          },
+          {
+            "x": "35%",
+            "y": "82%",
+            "w": 70
+          },
+          {
+            "x": "65%",
+            "y": "82%",
+            "w": 70
+          }
+        ]
+      },
+      "relations": [
+        {
+          "id": "sv1",
+          "from": "origin",
+          "to": "center",
+          "kind": "temporal",
+          "description_zh": "来源进入中心。"
+        },
+        {
+          "id": "sv2",
+          "from": "support",
+          "to": "resistance",
+          "kind": "tension",
+          "description_zh": "支持与阻力。"
+        },
+        {
+          "id": "sv3",
+          "from": "inner",
+          "to": "outer",
+          "kind": "opposition",
+          "description_zh": "内外条件。"
+        },
+        {
+          "id": "sv4",
+          "from": "direction",
+          "to": "center",
+          "kind": "sequence",
+          "description_zh": "趋向回看中心。"
+        }
+      ],
+      "source_type": "arcana_original",
+      "source_refs": [
+        "M2-DESIGN"
+      ],
+      "research_status": "original",
+      "version": "1.0.0",
+      "notes": "ARCANA 原创七位构图；不是历史七星牌阵。",
+      "complexity": "complex"
+    },
+    {
+      "spread_id": "lunar",
+      "name_zh": "月相之轮",
+      "name_original": "Lunar Wheel",
+      "category": "complex",
+      "count": 8,
+      "use_case": "观看一个周期的八个相位：从初生到满，再到消退与回收。",
+      "recommended_questions": [
+        "长周期探索",
+        "内在反思"
+      ],
+      "positions": [
+        {
+          "position_id": "new",
+          "name_zh": "新月",
+          "name_original": null,
+          "function_zh": "尚未显形的种子",
+          "order": 1
+        },
+        {
+          "position_id": "waxing_crescent",
+          "name_zh": "眉月",
+          "name_original": null,
+          "function_zh": "第一次试探",
+          "order": 2
+        },
+        {
+          "position_id": "first_quarter",
+          "name_zh": "上弦",
+          "name_original": null,
+          "function_zh": "需要作出的行动",
+          "order": 3
+        },
+        {
+          "position_id": "waxing_gibbous",
+          "name_zh": "盈凸",
+          "name_original": null,
+          "function_zh": "接近成熟但仍有缺口",
+          "order": 4
+        },
+        {
+          "position_id": "full",
+          "name_zh": "满月",
+          "name_original": null,
+          "function_zh": "被看见的顶点",
+          "order": 5
+        },
+        {
+          "position_id": "waning_gibbous",
+          "name_zh": "亏凸",
+          "name_original": null,
+          "function_zh": "开始分享与回落",
+          "order": 6
+        },
+        {
+          "position_id": "last_quarter",
+          "name_zh": "下弦",
+          "name_original": null,
+          "function_zh": "需要释放的东西",
+          "order": 7
+        },
+        {
+          "position_id": "waning_crescent",
+          "name_zh": "残月",
+          "name_original": null,
+          "function_zh": "回到沉默与前夜",
+          "order": 8
+        }
+      ],
+      "layout": {
+        "desktop": [
+          {
+            "x": "50%",
+            "y": "10%",
+            "w": 88
+          },
+          {
+            "x": "74%",
+            "y": "18%",
+            "w": 88
+          },
+          {
+            "x": "86%",
+            "y": "42%",
+            "w": 88
+          },
+          {
+            "x": "74%",
+            "y": "68%",
+            "w": 88
+          },
+          {
+            "x": "50%",
+            "y": "78%",
+            "w": 88
+          },
+          {
+            "x": "26%",
+            "y": "68%",
+            "w": 88
+          },
+          {
+            "x": "14%",
+            "y": "42%",
+            "w": 88
+          },
+          {
+            "x": "26%",
+            "y": "18%",
+            "w": 88
+          }
+        ],
+        "mobile": [
+          {
+            "x": "25%",
+            "y": "15%",
+            "w": 76
+          },
+          {
+            "x": "75%",
+            "y": "15%",
+            "w": 76
+          },
+          {
+            "x": "25%",
+            "y": "37%",
+            "w": 76
+          },
+          {
+            "x": "75%",
+            "y": "37%",
+            "w": 76
+          },
+          {
+            "x": "25%",
+            "y": "59%",
+            "w": 76
+          },
+          {
+            "x": "75%",
+            "y": "59%",
+            "w": 76
+          },
+          {
+            "x": "25%",
+            "y": "81%",
+            "w": 76
+          },
+          {
+            "x": "75%",
+            "y": "81%",
+            "w": 76
+          }
+        ]
+      },
+      "relations": [
+        {
+          "id": "l1",
+          "from": "new",
+          "to": "full",
+          "kind": "sequence",
+          "description_zh": "初生到盈满。"
+        },
+        {
+          "id": "l2",
+          "from": "full",
+          "to": "new",
+          "kind": "sequence",
+          "description_zh": "满后回到初生。"
+        },
+        {
+          "id": "l3",
+          "from": "first_quarter",
+          "to": "last_quarter",
+          "kind": "opposition",
+          "description_zh": "行动与释放。"
+        }
+      ],
+      "source_type": "arcana_original",
+      "source_refs": [
+        "M2-DESIGN",
+        "M1-MOON-SYMBOLISM"
+      ],
+      "research_status": "original",
+      "version": "1.0.0",
+      "notes": "月相是 ARCANA 的周期构图；不宣称这是一个历史塔罗牌阵。",
+      "complexity": "complex"
+    },
+    {
+      "spread_id": "year",
+      "name_zh": "年度之轮",
+      "name_original": "Year Wheel",
+      "category": "complex",
+      "count": 12,
+      "use_case": "把一年十二个月作为十二个位置；用于长周期探索，不预测具体事件。",
+      "recommended_questions": [
+        "长周期探索",
+        "事业发展"
+      ],
+      "positions": [
+        {
+          "position_id": "m01",
+          "name_zh": "1 月",
+          "name_original": null,
+          "function_zh": "第 1 个月的条件、任务或问题",
+          "order": 1
+        },
+        {
+          "position_id": "m02",
+          "name_zh": "2 月",
+          "name_original": null,
+          "function_zh": "第 2 个月的条件、任务或问题",
+          "order": 2
+        },
+        {
+          "position_id": "m03",
+          "name_zh": "3 月",
+          "name_original": null,
+          "function_zh": "第 3 个月的条件、任务或问题",
+          "order": 3
+        },
+        {
+          "position_id": "m04",
+          "name_zh": "4 月",
+          "name_original": null,
+          "function_zh": "第 4 个月的条件、任务或问题",
+          "order": 4
+        },
+        {
+          "position_id": "m05",
+          "name_zh": "5 月",
+          "name_original": null,
+          "function_zh": "第 5 个月的条件、任务或问题",
+          "order": 5
+        },
+        {
+          "position_id": "m06",
+          "name_zh": "6 月",
+          "name_original": null,
+          "function_zh": "第 6 个月的条件、任务或问题",
+          "order": 6
+        },
+        {
+          "position_id": "m07",
+          "name_zh": "7 月",
+          "name_original": null,
+          "function_zh": "第 7 个月的条件、任务或问题",
+          "order": 7
+        },
+        {
+          "position_id": "m08",
+          "name_zh": "8 月",
+          "name_original": null,
+          "function_zh": "第 8 个月的条件、任务或问题",
+          "order": 8
+        },
+        {
+          "position_id": "m09",
+          "name_zh": "9 月",
+          "name_original": null,
+          "function_zh": "第 9 个月的条件、任务或问题",
+          "order": 9
+        },
+        {
+          "position_id": "m10",
+          "name_zh": "10 月",
+          "name_original": null,
+          "function_zh": "第 10 个月的条件、任务或问题",
+          "order": 10
+        },
+        {
+          "position_id": "m11",
+          "name_zh": "11 月",
+          "name_original": null,
+          "function_zh": "第 11 个月的条件、任务或问题",
+          "order": 11
+        },
+        {
+          "position_id": "m12",
+          "name_zh": "12 月",
+          "name_original": null,
+          "function_zh": "第 12 个月的条件、任务或问题",
+          "order": 12
+        }
+      ],
+      "layout": {
+        "desktop": [
+          {
+            "x": "50%",
+            "y": "8%",
+            "w": 68
+          },
+          {
+            "x": "68%",
+            "y": "12%",
+            "w": 68
+          },
+          {
+            "x": "82%",
+            "y": "26%",
+            "w": 68
+          },
+          {
+            "x": "86%",
+            "y": "48%",
+            "w": 68
+          },
+          {
+            "x": "82%",
+            "y": "68%",
+            "w": 68
+          },
+          {
+            "x": "68%",
+            "y": "80%",
+            "w": 68
+          },
+          {
+            "x": "50%",
+            "y": "84%",
+            "w": 68
+          },
+          {
+            "x": "32%",
+            "y": "80%",
+            "w": 68
+          },
+          {
+            "x": "18%",
+            "y": "68%",
+            "w": 68
+          },
+          {
+            "x": "14%",
+            "y": "48%",
+            "w": 68
+          },
+          {
+            "x": "18%",
+            "y": "26%",
+            "w": 68
+          },
+          {
+            "x": "32%",
+            "y": "12%",
+            "w": 68
+          }
+        ],
+        "mobile": [
+          {
+            "x": "20%",
+            "y": "12%",
+            "w": 74
+          },
+          {
+            "x": "50%",
+            "y": "12%",
+            "w": 74
+          },
+          {
+            "x": "80%",
+            "y": "12%",
+            "w": 74
+          },
+          {
+            "x": "20%",
+            "y": "37%",
+            "w": 74
+          },
+          {
+            "x": "50%",
+            "y": "37%",
+            "w": 74
+          },
+          {
+            "x": "80%",
+            "y": "37%",
+            "w": 74
+          },
+          {
+            "x": "20%",
+            "y": "62%",
+            "w": 74
+          },
+          {
+            "x": "50%",
+            "y": "62%",
+            "w": 74
+          },
+          {
+            "x": "80%",
+            "y": "62%",
+            "w": 74
+          },
+          {
+            "x": "20%",
+            "y": "87%",
+            "w": 74
+          },
+          {
+            "x": "50%",
+            "y": "87%",
+            "w": 74
+          },
+          {
+            "x": "80%",
+            "y": "87%",
+            "w": 74
+          }
+        ]
+      },
+      "relations": [
+        {
+          "id": "y1",
+          "from": "m01",
+          "to": "m12",
+          "kind": "sequence",
+          "description_zh": "一年从一月到十二月，再回到起点。"
+        },
+        {
+          "id": "y2",
+          "from": "m06",
+          "to": "m07",
+          "kind": "sequence",
+          "description_zh": "年中转折。"
+        }
+      ],
+      "source_type": "arcana_original",
+      "source_refs": [
+        "M2-DESIGN"
+      ],
+      "research_status": "original",
+      "version": "1.0.0",
+      "notes": "ARCANA 原创 12 月轮；月份是阅读位置，不是占星宫位。",
+      "complexity": "complex"
+    },
+    {
+      "spread_id": "five",
+      "name_zh": "五牌阵（M1 基础）",
+      "name_original": "Five Cards (M1 legacy)",
+      "category": "basic",
+      "count": 5,
+      "use_case": "保留 M1 的五牌线：退去、根基、中心、显意识、将临。",
+      "recommended_questions": [
+        "当下处境",
+        "自我探索"
+      ],
+      "positions": [
+        {
+          "position_id": "behind",
+          "name_zh": "退去",
+          "name_original": null,
+          "function_zh": "正在退出的部分",
+          "order": 1
+        },
+        {
+          "position_id": "below",
+          "name_zh": "根基",
+          "name_original": null,
+          "function_zh": "被埋没的前提",
+          "order": 2
+        },
+        {
+          "position_id": "centre",
+          "name_zh": "中心",
+          "name_original": null,
+          "function_zh": "事情的核心",
+          "order": 3
+        },
+        {
+          "position_id": "above",
+          "name_zh": "显意识",
+          "name_original": null,
+          "function_zh": "已知且被承认的部分",
+          "order": 4
+        },
+        {
+          "position_id": "before",
+          "name_zh": "将临",
+          "name_original": null,
+          "function_zh": "正在出现的可能",
+          "order": 5
+        }
+      ],
+      "layout": {
+        "desktop": [
+          {
+            "x": "12%",
+            "y": "52%",
+            "w": 112
+          },
+          {
+            "x": "31%",
+            "y": "52%",
+            "w": 112
+          },
+          {
+            "x": "50%",
+            "y": "52%",
+            "w": 120
+          },
+          {
+            "x": "69%",
+            "y": "52%",
+            "w": 112
+          },
+          {
+            "x": "88%",
+            "y": "52%",
+            "w": 112
+          }
+        ],
+        "mobile": [
+          {
+            "x": "20%",
+            "y": "30%",
+            "w": 70
+          },
+          {
+            "x": "50%",
+            "y": "30%",
+            "w": 70
+          },
+          {
+            "x": "80%",
+            "y": "30%",
+            "w": 70
+          },
+          {
+            "x": "35%",
+            "y": "60%",
+            "w": 70
+          },
+          {
+            "x": "65%",
+            "y": "60%",
+            "w": 70
+          }
+        ],
+        "autoDesktop": [
+          {
+            "x": "12%",
+            "y": "52%",
+            "w": 150
+          },
+          {
+            "x": "31%",
+            "y": "52%",
+            "w": 150
+          },
+          {
+            "x": "50%",
+            "y": "52%",
+            "w": 158
+          },
+          {
+            "x": "69%",
+            "y": "52%",
+            "w": 150
+          },
+          {
+            "x": "88%",
+            "y": "52%",
+            "w": 150
+          }
+        ]
+      },
+      "relations": [],
+      "source_type": "legacy",
+      "source_refs": [
+        "ARCANA-M1"
+      ],
+      "research_status": "legacy",
+      "version": "1.0.0",
+      "notes": "M1 保留牌阵；不是 12 个正式 M2 牌阵之一。",
+      "complexity": "medium"
+    }
+  ]
+}

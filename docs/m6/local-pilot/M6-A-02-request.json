@@ -1,0 +1,433 @@
+{
+  "authorized": true,
+  "provider": "ollama",
+  "model": "qwen2.5:14b-instruct-q4_K_M",
+  "methodology_id": "traditional-tarot",
+  "max_calls": 1,
+  "packet": {
+    "packet_id": "REP-M6A02-PILOT",
+    "session_id": "M6-P0-TEST",
+    "knowledge_snapshot_id": "7c4fc15",
+    "snapshot_commit": "7c4fc15",
+    "retrieval_engine_version": "m6-a3",
+    "schema_version": "1.0.0",
+    "deck_id": "rws-1909",
+    "tradition_id": "rider-waite-smith",
+    "spread_id": "three",
+    "spread_version": "1.0.0",
+    "question": "一个正在变化的工作方向。",
+    "draw_mode": "fixed-test-case",
+    "reversal_enabled": true,
+    "card_evidence": [
+      {
+        "card_id": "RWS-09",
+        "name_zh": "隐者",
+        "position_id": "past",
+        "orientation": "upright",
+        "record_id": "RSCH-0042",
+        "record_status": "review_pending",
+        "research_maturity": "L2_PRIMARY_EXTRACT",
+        "rights_status": "public_domain_verified",
+        "source_ids": [
+          "SRC-0108"
+        ],
+        "coverage": {
+          "identity": true,
+          "image_asset": true,
+          "waite_part_ii": true,
+          "waite_part_iii": true,
+          "chinese_part_iii": true,
+          "chinese_part_ii": true,
+          "image_analysis": false,
+          "book_t": true,
+          "court_structure": false,
+          "human_reviewed": false,
+          "deep_dossier": false
+        },
+        "evidence_status": "PARTIAL",
+        "waite_part_iii": {
+          "locator": "9. The Hermit / 隐士",
+          "quote": "Prudence, circumspection; also and especially treason, dissimulation, roguery, corruption. Reversed: Concealment, disguise, policy, fear, unreasoned caution.",
+          "translation": "审慎、谨慎；也尤其指叛变、伪装、欺诈、腐败。逆位：隐瞒、伪装、权谋、恐惧、无理由的谨慎。",
+          "translation_status": "machine_draft"
+        },
+        "waite_part_ii": {
+          "locator": "IX The Hermit / 隐士",
+          "quote": "IX The Hermit The variation from the conventional models in this card is only that the lamp is not enveloped partially in the mantle of its bearer, who blends the idea of the Ancient of Days with the Light of the World. It is a star which shines in the lantern. I have said that this is a card of attainment, and to extend this conception the figure is seen holding up his beacon on an eminence. Therefore the Hermit is not, as Court de Gebelin explained, a wise man in search of truth and justice; nor is he, as a later explanation proposes, an especial example of experience. His beacon intimates that \"where I am, you also may be.\" It is further a card which is understood quite incorrectly when it is connected with the idea of occult isolation, as the protection of personal magnetism against admixture. This is one of the frivolous renderings which we owe to Éliphas Lévi. It has been adopted by the French Order of Martinism and some ​ ​ of us have heard a great deal of the Silent and Unknown Philosophy enveloped by his mantle from the knowledge of the profane. In true Martinism, the significance of the term Philosophe inconnu was of another order. It did not refer to the intended concealment of the Instituted Mysteries, much less of their substitutes, but—like the card itself—to the truth that the Divine Mysteries secure their own protection from those who are unprepared. ​",
+          "translation": "这张牌与传统图像的不同只在于：灯并没有被持灯者的斗篷部分遮住；他把“亘古常在者”的观念与“世界之光”混合起来。灯里闪耀的是一颗星。我已说过，这是一张“达成”的牌；为扩展这一观念，人物站在高处举起他的灯塔。因此，隐士并不是 Court de Gebelin 所解释的“寻找真理与正义的智者”；也不是后来解释所说的“经验的特别范例”。他的灯塔暗示：“我在哪里，你们也可以在那里。”此外，若把这张牌与“隐秘的隔离”观念相连——即保护个人磁力不受混杂——那就是完全错误的理解。这是我们从 Éliphas Lévi 那里继承来的轻率解释之一。它被法国马丁主义修会采用；我们中有些人听过大量关于“沉默而未知的哲学”被其斗篷遮蔽、不为俗人所知的说法。在真正的马丁主义中，Philosophe inconnu（未知哲学家）一词的意义属于另一层级。它并不是指有意隐藏“建制秘仪”，更不是指隐藏其替代物，而是——像这张牌本身一样——指一个真理：神圣秘仪自己保护自己，使未准备好的人不能接近。",
+          "translation_status": "machine_draft"
+        },
+        "image": {
+          "status": "UNVERIFIED",
+          "text": "- 本地文件 `sources/images/tarot/rws_full/RWS_Tarot_09_Hermit.jpg`；SHA256 `c7ed39b33ad648695dc7e9b2052bd6b22dd84a85288eaa3082a38ea5a30e059e`。\n- 本轮未逐张目验；`VISUAL_ANALYSIS_NOT_RUN`。"
+        },
+        "book_t": {
+          "present": true,
+          "text": "- 22 Keys: The Hermit The Magus of the Voice of Power,the Prophet of the Eternal y Virgo",
+          "scope": "Book T 1912 witness; not RWS identity"
+        },
+        "boundary": "Waite/Book T 文本不是现代心理学结论，也不是事件预测。"
+      },
+      {
+        "card_id": "RWS-13",
+        "name_zh": "死神",
+        "position_id": "present",
+        "orientation": "reversed",
+        "record_id": "RSCH-0045",
+        "record_status": "review_pending",
+        "research_maturity": "L2_PRIMARY_EXTRACT",
+        "rights_status": "public_domain_verified",
+        "source_ids": [
+          "SRC-0108"
+        ],
+        "coverage": {
+          "identity": true,
+          "image_asset": true,
+          "waite_part_ii": true,
+          "waite_part_iii": true,
+          "chinese_part_iii": true,
+          "chinese_part_ii": true,
+          "image_analysis": false,
+          "book_t": true,
+          "court_structure": false,
+          "human_reviewed": false,
+          "deep_dossier": false
+        },
+        "evidence_status": "PARTIAL",
+        "waite_part_iii": {
+          "locator": "13. Death / 死神",
+          "quote": "End, mortality, destruction, corruption; also, for a man, the loss of a benefactor; for a woman, many contrarieties; for a maid, failure of marriage projects. Reversed: Inertia, sleep, lethargy, petrifaction, somnambulism; hope destroyed.",
+          "translation": "终结、死亡、毁灭、腐坏；对男性也指失去恩主；对女性指诸多对立；对少女指婚姻计划失败。逆位：惰性、睡眠、昏睡、僵化、梦游；希望破灭。",
+          "translation_status": "machine_draft"
+        },
+        "waite_part_ii": {
+          "locator": "XIII Death / 死神",
+          "quote": "XIII Death The veil or mask of life is perpetuated in change, transformation and passage from lower to higher, and this is more fitly represented in the rectified Tarot by one of the apocalyptic visions than by the crude notion of the reaping skeleton. Behind it lies the whole world of ascent in the spirit. The mysterious horseman moves slowly, bearing a black banner emblazoned with the Mystic Rose, which signifies life. Between two pillars on the verge of the horizon there shines the sun of immortality. The horseman carries no visible weapon, but king and child and maiden fall before him, while a prelate with clasped hands awaits his end. There should be no need to point out that the suggestion of death which I have made in connection with the previous card is, of course, to be understood mystically, but this is not the case in the present instance. The natural transit of man to the next stage of his ​ ​ being either is or may be one form of his progress, but the exotic and almost unknown entrance, while still in this life, into the state of mystical death is a change in the form of consciousness and the passage into a state to which ordinary death is neither the path nor gate. The existing occult explanations of the 13th card are, on the whole, better than usual, rebirth, creation, destination, renewal, and the rest. ​",
+          "translation": "生命的“面纱”或“面具”在变化、转化以及由低向高的过渡中延续；在修正后的塔罗中，这更适合用一幅启示录式的异象来表现，而不是用“持镰骷髅”的粗糙观念。其背后是整个“在灵中上升”的世界。神秘骑者缓缓前行，持一面黑旗，旗上绘着象征生命的“神秘玫瑰”。在地平线边缘的两根柱子之间，闪耀着不朽的太阳。骑者没有可见的武器，但国王、孩童与少女在他面前倒下，而一位双手合十的主教等待自己的终局。无须指出：我在上一张牌中所说的“死亡”暗示当然应作神秘理解；但本牌并非如此。人向下一存在阶段的自然过渡，或许是、也可能成为其进展的一种形式；但那种奇异的、几乎未知的“仍在今生”进入神秘死亡状态的入口，是意识形式的变化，是进入一种普通死亡既非道路也非门径的状态。关于第 13 牌现有的神秘学解释，总体比通常更好：重生、创造、归宿、更新等等。",
+          "translation_status": "machine_draft"
+        },
+        "image": {
+          "status": "UNVERIFIED",
+          "text": "- 本地文件 `sources/images/tarot/rws_full/RWS_Tarot_13_Death.jpg`；SHA256 `b02ab6c881efb5b2181056f22160583d363e61fee4e5a409747daf2b3cb3fc45`。\n- 本轮未逐张目验；`VISUAL_ANALYSIS_NOT_RUN`。"
+        },
+        "book_t": {
+          "present": true,
+          "text": "- 22 Keys: Death The Child of the Great Transformers: the Lord of the Gates of Death n Scorpio",
+          "scope": "Book T 1912 witness; not RWS identity"
+        },
+        "boundary": "Waite/Book T 文本不是现代心理学结论，也不是事件预测。"
+      },
+      {
+        "card_id": "RWS-17",
+        "name_zh": "星星",
+        "position_id": "future",
+        "orientation": "upright",
+        "record_id": "RSCH-0049",
+        "record_status": "review_pending",
+        "research_maturity": "L2_PRIMARY_EXTRACT",
+        "rights_status": "public_domain_verified",
+        "source_ids": [
+          "SRC-0108"
+        ],
+        "coverage": {
+          "identity": true,
+          "image_asset": true,
+          "waite_part_ii": true,
+          "waite_part_iii": true,
+          "chinese_part_iii": true,
+          "chinese_part_ii": true,
+          "image_analysis": false,
+          "book_t": true,
+          "court_structure": false,
+          "human_reviewed": false,
+          "deep_dossier": false
+        },
+        "evidence_status": "PARTIAL",
+        "waite_part_iii": {
+          "locator": "17. The Star / 星星",
+          "quote": "Loss, theft, privation, abandonment; another reading says—hope and bright prospects. Reversed: Arrogance, haughtiness, impotence.",
+          "translation": "损失、盗窃、匮乏、被遗弃；另一种读法说——希望与光明前景。逆位：傲慢、高傲、无能。",
+          "translation_status": "machine_draft"
+        },
+        "waite_part_ii": {
+          "locator": "XVII The Star / 星星",
+          "quote": "XVII The Star A great, radiant, star of eight rays, surrounded by seven lesser stars—also of eight rays. The female figure in the foreground is entirely naked. Her left knee is on the land and her right foot upon the water. She pours Water of Life from two great ewers, irrigating sea and land. Behind her is rising ground and on the right a shrub or tree, whereon a bird alights. The figure expresses eternal youth and beauty. The star is l'étoile flamboyante , which appears in Masonic symbolism, but has been confused therein. That which the figure communicates to the living scene is the substance of the heavens and the elements. It has been said truly that the mottoes of this card are \"Waters of Life freely\" and \"Gifts of the Spirit.\" The summary of several tawdry explanations says that it is a card of hope. On other planes it has been certified as immortality and interior light. For the majority ​ ​ of prepared minds, the figure will appear as the type of Truth unveiled, glorious in undying beauty, pouring on the waters of the soul some part and measure of her priceless possession. But she is in reality the Great Mother in the Kabalistic Sephira Binah , which is supernal Understanding, who communicates to the Sephiroth that are below in the measure that they can receive her influx. ​",
+          "translation": "一颗巨大的、放射光芒的八角星，周围有七颗较小的星——也是八角。前景的女性全身赤裸。她左膝跪在陆地上，右脚踏在水中。她从两个大壶中倾倒“生命之水”，灌溉海洋与陆地。她身后是隆起的土地，右侧有一丛灌木或一棵树，一只鸟落在其上。这个人物表达永恒青春与美。那颗星是 l'étoile flamboyante（火焰之星），见于共济会象征，但在其中被混淆了。人物向这活的场景传达的，是天界与元素的实体。有人说这张牌的箴言是“生命之水白白赐下”与“圣灵的恩赐”，这话说得对。若干庸俗解释的总结说它是“希望之牌”。在其他层面上，它被确认为不朽与内在之光。对大多数有准备的心灵，这个人物会显现为“揭去面纱的真理”的类型，在不朽之美中荣耀，向灵魂之水倾倒她无价所有的一部分与分量。但她实际上是卡巴拉 Sephira Binah 中的“伟大母亲”，即超天的“理解”，她按下方各 Sephirah 所能接受的程度，向它们传达自己的流入。",
+          "translation_status": "machine_draft"
+        },
+        "image": {
+          "status": "UNVERIFIED",
+          "text": "- 本地文件 `sources/images/tarot/rws_full/RWS_Tarot_17_Star.jpg`；SHA256 `e4dd1a04c0dc59c71f9aeb987ee94052a5083c1e4319ee7cd629ded962c98d80`。\n- 本轮未逐张目验；`VISUAL_ANALYSIS_NOT_RUN`。"
+        },
+        "book_t": {
+          "present": true,
+          "text": "- 22 Keys: The Star The Daughter of the Firmament, the dweller between the Waters x Aquarius",
+          "scope": "Book T 1912 witness; not RWS identity"
+        },
+        "boundary": "Waite/Book T 文本不是现代心理学结论，也不是事件预测。"
+      }
+    ],
+    "symbol_evidence": [],
+    "relation_evidence": [],
+    "source_passages": [
+      {
+        "passage_id": "PASS-CLM-RWS-09-WAITE-III",
+        "claim_id": "CLM-RWS-09-WAITE-III",
+        "card_id": "RWS-09",
+        "record_id": "RSCH-0042",
+        "kind": "C_TRADITIONAL_DIVINATION",
+        "quote": "Prudence, circumspection; also and especially treason, dissimulation, roguery, corruption. Reversed: Concealment, disguise, policy, fear, unreasoned caution.",
+        "translation": "审慎、谨慎；也尤其指叛变、伪装、欺诈、腐败。逆位：隐瞒、伪装、权谋、恐惧、无理由的谨慎。",
+        "locator": "LOC-RWS-09-III",
+        "rights_status": "public_domain_verified",
+        "source_ids": [
+          "SRC-0108"
+        ]
+      },
+      {
+        "passage_id": "PASS-CLM-RWS-09-WAITE-II",
+        "claim_id": "CLM-RWS-09-WAITE-II",
+        "card_id": "RWS-09",
+        "record_id": "RSCH-0042",
+        "kind": "B_AUTHOR_DESCRIPTION",
+        "quote": "IX The Hermit The variation from the conventional models in this card is only that the lamp is not enveloped partially in the mantle of its bearer, who blends the idea of the Ancient of Days with the Light of the World. It is a star which shines in the lantern. I have said that this is a card of attainment, and to extend this conception the figure is seen holding up his beacon on an eminence. Therefore the Hermit is not, as Court de Gebelin explained, a wise man in search of truth and justice; nor is he, as a later explanation proposes, an especial example of experience. His beacon intimates that \"where I am, you also may be.\" It is further a card which is understood quite incorrectly when it is connected with the idea of occult isolation, as the protection of personal magnetism against admixture. This is one of the frivolous renderings which we owe to Éliphas Lévi. It has been adopted by the French Order of Martinism and some ​ ​ of us have heard a great deal of the Silent and Unknown Philosophy enveloped by his mantle from the knowledge of the profane. In true Martinism, the significance of the term Philosophe inconnu was of another order. It did not refer to the intended concealment of the Instituted Mysteries, much less of their substitutes, but—like the card itself—to the truth that the Divine Mysteries secure their own protection from those who are unprepared. ​",
+        "translation": "这张牌与传统图像的不同只在于：灯并没有被持灯者的斗篷部分遮住；他把“亘古常在者”的观念与“世界之光”混合起来。灯里闪耀的是一颗星。我已说过，这是一张“达成”的牌；为扩展这一观念，人物站在高处举起他的灯塔。因此，隐士并不是 Court de Gebelin 所解释的“寻找真理与正义的智者”；也不是后来解释所说的“经验的特别范例”。他的灯塔暗示：“我在哪里，你们也可以在那里。”此外，若把这张牌与“隐秘的隔离”观念相连——即保护个人磁力不受混杂——那就是完全错误的理解。这是我们从 Éliphas Lévi 那里继承来的轻率解释之一。它被法国马丁主义修会采用；我们中有些人听过大量关于“沉默而未知的哲学”被其斗篷遮蔽、不为俗人所知的说法。在真正的马丁主义中，Philosophe inconnu（未知哲学家）一词的意义属于另一层级。它并不是指有意隐藏“建制秘仪”，更不是指隐藏其替代物，而是——像这张牌本身一样——指一个真理：神圣秘仪自己保护自己，使未准备好的人不能接近。",
+        "locator": "LOC-RWS-09-II",
+        "rights_status": "public_domain_verified",
+        "source_ids": [
+          "SRC-0108"
+        ]
+      },
+      {
+        "passage_id": "PASS-CLM-RWS-13-WAITE-III",
+        "claim_id": "CLM-RWS-13-WAITE-III",
+        "card_id": "RWS-13",
+        "record_id": "RSCH-0045",
+        "kind": "C_TRADITIONAL_DIVINATION",
+        "quote": "End, mortality, destruction, corruption; also, for a man, the loss of a benefactor; for a woman, many contrarieties; for a maid, failure of marriage projects. Reversed: Inertia, sleep, lethargy, petrifaction, somnambulism; hope destroyed.",
+        "translation": "终结、死亡、毁灭、腐坏；对男性也指失去恩主；对女性指诸多对立；对少女指婚姻计划失败。逆位：惰性、睡眠、昏睡、僵化、梦游；希望破灭。",
+        "locator": "LOC-RWS-13-III",
+        "rights_status": "public_domain_verified",
+        "source_ids": [
+          "SRC-0108"
+        ]
+      },
+      {
+        "passage_id": "PASS-CLM-RWS-13-WAITE-II",
+        "claim_id": "CLM-RWS-13-WAITE-II",
+        "card_id": "RWS-13",
+        "record_id": "RSCH-0045",
+        "kind": "B_AUTHOR_DESCRIPTION",
+        "quote": "XIII Death The veil or mask of life is perpetuated in change, transformation and passage from lower to higher, and this is more fitly represented in the rectified Tarot by one of the apocalyptic visions than by the crude notion of the reaping skeleton. Behind it lies the whole world of ascent in the spirit. The mysterious horseman moves slowly, bearing a black banner emblazoned with the Mystic Rose, which signifies life. Between two pillars on the verge of the horizon there shines the sun of immortality. The horseman carries no visible weapon, but king and child and maiden fall before him, while a prelate with clasped hands awaits his end. There should be no need to point out that the suggestion of death which I have made in connection with the previous card is, of course, to be understood mystically, but this is not the case in the present instance. The natural transit of man to the next stage of his ​ ​ being either is or may be one form of his progress, but the exotic and almost unknown entrance, while still in this life, into the state of mystical death is a change in the form of consciousness and the passage into a state to which ordinary death is neither the path nor gate. The existing occult explanations of the 13th card are, on the whole, better than usual, rebirth, creation, destination, renewal, and the rest. ​",
+        "translation": "生命的“面纱”或“面具”在变化、转化以及由低向高的过渡中延续；在修正后的塔罗中，这更适合用一幅启示录式的异象来表现，而不是用“持镰骷髅”的粗糙观念。其背后是整个“在灵中上升”的世界。神秘骑者缓缓前行，持一面黑旗，旗上绘着象征生命的“神秘玫瑰”。在地平线边缘的两根柱子之间，闪耀着不朽的太阳。骑者没有可见的武器，但国王、孩童与少女在他面前倒下，而一位双手合十的主教等待自己的终局。无须指出：我在上一张牌中所说的“死亡”暗示当然应作神秘理解；但本牌并非如此。人向下一存在阶段的自然过渡，或许是、也可能成为其进展的一种形式；但那种奇异的、几乎未知的“仍在今生”进入神秘死亡状态的入口，是意识形式的变化，是进入一种普通死亡既非道路也非门径的状态。关于第 13 牌现有的神秘学解释，总体比通常更好：重生、创造、归宿、更新等等。",
+        "locator": "LOC-RWS-13-II",
+        "rights_status": "public_domain_verified",
+        "source_ids": [
+          "SRC-0108"
+        ]
+      },
+      {
+        "passage_id": "PASS-CLM-RWS-17-WAITE-III",
+        "claim_id": "CLM-RWS-17-WAITE-III",
+        "card_id": "RWS-17",
+        "record_id": "RSCH-0049",
+        "kind": "C_TRADITIONAL_DIVINATION",
+        "quote": "Loss, theft, privation, abandonment; another reading says—hope and bright prospects. Reversed: Arrogance, haughtiness, impotence.",
+        "translation": "损失、盗窃、匮乏、被遗弃；另一种读法说——希望与光明前景。逆位：傲慢、高傲、无能。",
+        "locator": "LOC-RWS-17-III",
+        "rights_status": "public_domain_verified",
+        "source_ids": [
+          "SRC-0108"
+        ]
+      },
+      {
+        "passage_id": "PASS-CLM-RWS-17-WAITE-II",
+        "claim_id": "CLM-RWS-17-WAITE-II",
+        "card_id": "RWS-17",
+        "record_id": "RSCH-0049",
+        "kind": "B_AUTHOR_DESCRIPTION",
+        "quote": "XVII The Star A great, radiant, star of eight rays, surrounded by seven lesser stars—also of eight rays. The female figure in the foreground is entirely naked. Her left knee is on the land and her right foot upon the water. She pours Water of Life from two great ewers, irrigating sea and land. Behind her is rising ground and on the right a shrub or tree, whereon a bird alights. The figure expresses eternal youth and beauty. The star is l'étoile flamboyante , which appears in Masonic symbolism, but has been confused therein. That which the figure communicates to the living scene is the substance of the heavens and the elements. It has been said truly that the mottoes of this card are \"Waters of Life freely\" and \"Gifts of the Spirit.\" The summary of several tawdry explanations says that it is a card of hope. On other planes it has been certified as immortality and interior light. For the majority ​ ​ of prepared minds, the figure will appear as the type of Truth unveiled, glorious in undying beauty, pouring on the waters of the soul some part and measure of her priceless possession. But she is in reality the Great Mother in the Kabalistic Sephira Binah , which is supernal Understanding, who communicates to the Sephiroth that are below in the measure that they can receive her influx. ​",
+        "translation": "一颗巨大的、放射光芒的八角星，周围有七颗较小的星——也是八角。前景的女性全身赤裸。她左膝跪在陆地上，右脚踏在水中。她从两个大壶中倾倒“生命之水”，灌溉海洋与陆地。她身后是隆起的土地，右侧有一丛灌木或一棵树，一只鸟落在其上。这个人物表达永恒青春与美。那颗星是 l'étoile flamboyante（火焰之星），见于共济会象征，但在其中被混淆了。人物向这活的场景传达的，是天界与元素的实体。有人说这张牌的箴言是“生命之水白白赐下”与“圣灵的恩赐”，这话说得对。若干庸俗解释的总结说它是“希望之牌”。在其他层面上，它被确认为不朽与内在之光。对大多数有准备的心灵，这个人物会显现为“揭去面纱的真理”的类型，在不朽之美中荣耀，向灵魂之水倾倒她无价所有的一部分与分量。但她实际上是卡巴拉 Sephira Binah 中的“伟大母亲”，即超天的“理解”，她按下方各 Sephirah 所能接受的程度，向它们传达自己的流入。",
+        "locator": "LOC-RWS-17-II",
+        "rights_status": "public_domain_verified",
+        "source_ids": [
+          "SRC-0108"
+        ]
+      }
+    ],
+    "claim_evidence": [
+      {
+        "claim_id": "CLM-RWS-09-WAITE-III",
+        "card_id": "RWS-09",
+        "claim_type": "C_TRADITIONAL_DIVINATION",
+        "tradition": "RWS / Waite 1910/1922",
+        "statement": "Waite Part III 对「隐者」给出的占卜条目：Prudence, circumspection; also and especially treason, dissimulation, roguery, corruption. Reversed: Concealment, disguise, policy, fear, unreasoned caution.",
+        "source_quote": "Prudence, circumspection; also and especially treason, dissimulation, roguery, corruption. Reversed: Concealment, disguise, policy, fear, unreasoned caution.",
+        "translation": "审慎、谨慎；也尤其指叛变、伪装、欺诈、腐败。逆位：隐瞒、伪装、权谋、恐惧、无理由的谨慎。",
+        "source_ids": [
+          "SRC-0108"
+        ],
+        "source_status": "SOURCE_VERIFIED",
+        "locator_status": "LOCATOR_VERIFIED",
+        "quote_status": "QUOTE_VERIFIED",
+        "semantic_status": "DIRECT_SUPPORT",
+        "review_status": "AGENT_REVIEWED",
+        "rights_status": "public_domain_verified",
+        "conflict_status": "NONE",
+        "locator_id": "LOC-RWS-09-III"
+      },
+      {
+        "claim_id": "CLM-RWS-09-WAITE-II",
+        "card_id": "RWS-09",
+        "claim_type": "B_AUTHOR_DESCRIPTION",
+        "tradition": "RWS / Waite 1910/1922",
+        "statement": "Waite Part II 对「隐者」的象征描述：IX The Hermit The variation from the conventional models in this card is only that the lamp is not enveloped partially in the mantle of its bearer, who blends the idea of the Ancient of Days with the Light of the World. It is a star which shines in the lantern. I have said that this is a card of attainment, and to extend this conception the figure is seen holding up his beacon on an eminence. Therefore the Hermit is not, as Court de Gebelin explained, a wise man in search of truth and justice; nor is he, as a later explanation proposes, an especial example of experience. His beacon intimates that \"where I am, you also may be.\" It is further a card which is understood quite incorrectly when it is connected with the idea of occult isolation, as the protection of personal magnetism against admixture. This is one of the frivolous renderings which we owe to Éliphas Lévi. It has been adopted by the French Order of Martinism and some ​ ​ of us have heard a great deal of the Silent and Unknown Philosophy enveloped by his mantle from the knowledge of the profane. In true Martinism, the significance of the term Philosophe inconnu was of another order. It did not refer to the intended concealment of the Instituted Mysteries, much less of their substitutes, but—like the card itself—to the truth that the Divine Mysteries secure their own protection from those who are unprepared. ​",
+        "source_quote": "IX The Hermit The variation from the conventional models in this card is only that the lamp is not enveloped partially in the mantle of its bearer, who blends the idea of the Ancient of Days with the Light of the World. It is a star which shines in the lantern. I have said that this is a card of attainment, and to extend this conception the figure is seen holding up his beacon on an eminence. Therefore the Hermit is not, as Court de Gebelin explained, a wise man in search of truth and justice; nor is he, as a later explanation proposes, an especial example of experience. His beacon intimates that \"where I am, you also may be.\" It is further a card which is understood quite incorrectly when it is connected with the idea of occult isolation, as the protection of personal magnetism against admixture. This is one of the frivolous renderings which we owe to Éliphas Lévi. It has been adopted by the French Order of Martinism and some ​ ​ of us have heard a great deal of the Silent and Unknown Philosophy enveloped by his mantle from the knowledge of the profane. In true Martinism, the significance of the term Philosophe inconnu was of another order. It did not refer to the intended concealment of the Instituted Mysteries, much less of their substitutes, but—like the card itself—to the truth that the Divine Mysteries secure their own protection from those who are unprepared. ​",
+        "translation": "这张牌与传统图像的不同只在于：灯并没有被持灯者的斗篷部分遮住；他把“亘古常在者”的观念与“世界之光”混合起来。灯里闪耀的是一颗星。我已说过，这是一张“达成”的牌；为扩展这一观念，人物站在高处举起他的灯塔。因此，隐士并不是 Court de Gebelin 所解释的“寻找真理与正义的智者”；也不是后来解释所说的“经验的特别范例”。他的灯塔暗示：“我在哪里，你们也可以在那里。”此外，若把这张牌与“隐秘的隔离”观念相连——即保护个人磁力不受混杂——那就是完全错误的理解。这是我们从 Éliphas Lévi 那里继承来的轻率解释之一。它被法国马丁主义修会采用；我们中有些人听过大量关于“沉默而未知的哲学”被其斗篷遮蔽、不为俗人所知的说法。在真正的马丁主义中，Philosophe inconnu（未知哲学家）一词的意义属于另一层级。它并不是指有意隐藏“建制秘仪”，更不是指隐藏其替代物，而是——像这张牌本身一样——指一个真理：神圣秘仪自己保护自己，使未准备好的人不能接近。",
+        "source_ids": [
+          "SRC-0108"
+        ],
+        "source_status": "SOURCE_VERIFIED",
+        "locator_status": "LOCATOR_VERIFIED",
+        "quote_status": "QUOTE_VERIFIED",
+        "semantic_status": "DIRECT_SUPPORT",
+        "review_status": "AGENT_REVIEWED",
+        "rights_status": "public_domain_verified",
+        "conflict_status": "NONE",
+        "locator_id": "LOC-RWS-09-II"
+      },
+      {
+        "claim_id": "CLM-RWS-13-WAITE-III",
+        "card_id": "RWS-13",
+        "claim_type": "C_TRADITIONAL_DIVINATION",
+        "tradition": "RWS / Waite 1910/1922",
+        "statement": "Waite Part III 对「死神」给出的占卜条目：End, mortality, destruction, corruption; also, for a man, the loss of a benefactor; for a woman, many contrarieties; for a maid, failure of marriage projects. Reversed: Inertia, sleep, lethargy, petrifaction, somnambulism; hope destroyed.",
+        "source_quote": "End, mortality, destruction, corruption; also, for a man, the loss of a benefactor; for a woman, many contrarieties; for a maid, failure of marriage projects. Reversed: Inertia, sleep, lethargy, petrifaction, somnambulism; hope destroyed.",
+        "translation": "终结、死亡、毁灭、腐坏；对男性也指失去恩主；对女性指诸多对立；对少女指婚姻计划失败。逆位：惰性、睡眠、昏睡、僵化、梦游；希望破灭。",
+        "source_ids": [
+          "SRC-0108"
+        ],
+        "source_status": "SOURCE_VERIFIED",
+        "locator_status": "LOCATOR_VERIFIED",
+        "quote_status": "QUOTE_VERIFIED",
+        "semantic_status": "DIRECT_SUPPORT",
+        "review_status": "AGENT_REVIEWED",
+        "rights_status": "public_domain_verified",
+        "conflict_status": "NONE",
+        "locator_id": "LOC-RWS-13-III"
+      },
+      {
+        "claim_id": "CLM-RWS-13-WAITE-II",
+        "card_id": "RWS-13",
+        "claim_type": "B_AUTHOR_DESCRIPTION",
+        "tradition": "RWS / Waite 1910/1922",
+        "statement": "Waite Part II 对「死神」的象征描述：XIII Death The veil or mask of life is perpetuated in change, transformation and passage from lower to higher, and this is more fitly represented in the rectified Tarot by one of the apocalyptic visions than by the crude notion of the reaping skeleton. Behind it lies the whole world of ascent in the spirit. The mysterious horseman moves slowly, bearing a black banner emblazoned with the Mystic Rose, which signifies life. Between two pillars on the verge of the horizon there shines the sun of immortality. The horseman carries no visible weapon, but king and child and maiden fall before him, while a prelate with clasped hands awaits his end. There should be no need to point out that the suggestion of death which I have made in connection with the previous card is, of course, to be understood mystically, but this is not the case in the present instance. The natural transit of man to the next stage of his ​ ​ being either is or may be one form of his progress, but the exotic and almost unknown entrance, while still in this life, into the state of mystical death is a change in the form of consciousness and the passage into a state to which ordinary death is neither the path nor gate. The existing occult explanations of the 13th card are, on the whole, better than usual, rebirth, creation, destination, renewal, and the rest. ​",
+        "source_quote": "XIII Death The veil or mask of life is perpetuated in change, transformation and passage from lower to higher, and this is more fitly represented in the rectified Tarot by one of the apocalyptic visions than by the crude notion of the reaping skeleton. Behind it lies the whole world of ascent in the spirit. The mysterious horseman moves slowly, bearing a black banner emblazoned with the Mystic Rose, which signifies life. Between two pillars on the verge of the horizon there shines the sun of immortality. The horseman carries no visible weapon, but king and child and maiden fall before him, while a prelate with clasped hands awaits his end. There should be no need to point out that the suggestion of death which I have made in connection with the previous card is, of course, to be understood mystically, but this is not the case in the present instance. The natural transit of man to the next stage of his ​ ​ being either is or may be one form of his progress, but the exotic and almost unknown entrance, while still in this life, into the state of mystical death is a change in the form of consciousness and the passage into a state to which ordinary death is neither the path nor gate. The existing occult explanations of the 13th card are, on the whole, better than usual, rebirth, creation, destination, renewal, and the rest. ​",
+        "translation": "生命的“面纱”或“面具”在变化、转化以及由低向高的过渡中延续；在修正后的塔罗中，这更适合用一幅启示录式的异象来表现，而不是用“持镰骷髅”的粗糙观念。其背后是整个“在灵中上升”的世界。神秘骑者缓缓前行，持一面黑旗，旗上绘着象征生命的“神秘玫瑰”。在地平线边缘的两根柱子之间，闪耀着不朽的太阳。骑者没有可见的武器，但国王、孩童与少女在他面前倒下，而一位双手合十的主教等待自己的终局。无须指出：我在上一张牌中所说的“死亡”暗示当然应作神秘理解；但本牌并非如此。人向下一存在阶段的自然过渡，或许是、也可能成为其进展的一种形式；但那种奇异的、几乎未知的“仍在今生”进入神秘死亡状态的入口，是意识形式的变化，是进入一种普通死亡既非道路也非门径的状态。关于第 13 牌现有的神秘学解释，总体比通常更好：重生、创造、归宿、更新等等。",
+        "source_ids": [
+          "SRC-0108"
+        ],
+        "source_status": "SOURCE_VERIFIED",
+        "locator_status": "LOCATOR_VERIFIED",
+        "quote_status": "QUOTE_VERIFIED",
+        "semantic_status": "DIRECT_SUPPORT",
+        "review_status": "AGENT_REVIEWED",
+        "rights_status": "public_domain_verified",
+        "conflict_status": "NONE",
+        "locator_id": "LOC-RWS-13-II"
+      },
+      {
+        "claim_id": "CLM-RWS-17-WAITE-III",
+        "card_id": "RWS-17",
+        "claim_type": "C_TRADITIONAL_DIVINATION",
+        "tradition": "RWS / Waite 1910/1922",
+        "statement": "Waite Part III 对「星星」给出的占卜条目：Loss, theft, privation, abandonment; another reading says—hope and bright prospects. Reversed: Arrogance, haughtiness, impotence.",
+        "source_quote": "Loss, theft, privation, abandonment; another reading says—hope and bright prospects. Reversed: Arrogance, haughtiness, impotence.",
+        "translation": "损失、盗窃、匮乏、被遗弃；另一种读法说——希望与光明前景。逆位：傲慢、高傲、无能。",
+        "source_ids": [
+          "SRC-0108"
+        ],
+        "source_status": "SOURCE_VERIFIED",
+        "locator_status": "PARTIAL",
+        "quote_status": "PARTIAL",
+        "semantic_status": "PARTIAL_SUPPORT",
+        "review_status": "AGENT_REVIEWED",
+        "rights_status": "public_domain_verified",
+        "conflict_status": "NONE",
+        "locator_id": "LOC-RWS-17-III"
+      },
+      {
+        "claim_id": "CLM-RWS-17-WAITE-II",
+        "card_id": "RWS-17",
+        "claim_type": "B_AUTHOR_DESCRIPTION",
+        "tradition": "RWS / Waite 1910/1922",
+        "statement": "Waite Part II 对「星星」的象征描述：XVII The Star A great, radiant, star of eight rays, surrounded by seven lesser stars—also of eight rays. The female figure in the foreground is entirely naked. Her left knee is on the land and her right foot upon the water. She pours Water of Life from two great ewers, irrigating sea and land. Behind her is rising ground and on the right a shrub or tree, whereon a bird alights. The figure expresses eternal youth and beauty. The star is l'étoile flamboyante , which appears in Masonic symbolism, but has been confused therein. That which the figure communicates to the living scene is the substance of the heavens and the elements. It has been said truly that the mottoes of this card are \"Waters of Life freely\" and \"Gifts of the Spirit.\" The summary of several tawdry explanations says that it is a card of hope. On other planes it has been certified as immortality and interior light. For the majority ​ ​ of prepared minds, the figure will appear as the type of Truth unveiled, glorious in undying beauty, pouring on the waters of the soul some part and measure of her priceless possession. But she is in reality the Great Mother in the Kabalistic Sephira Binah , which is supernal Understanding, who communicates to the Sephiroth that are below in the measure that they can receive her influx. ​",
+        "source_quote": "XVII The Star A great, radiant, star of eight rays, surrounded by seven lesser stars—also of eight rays. The female figure in the foreground is entirely naked. Her left knee is on the land and her right foot upon the water. She pours Water of Life from two great ewers, irrigating sea and land. Behind her is rising ground and on the right a shrub or tree, whereon a bird alights. The figure expresses eternal youth and beauty. The star is l'étoile flamboyante , which appears in Masonic symbolism, but has been confused therein. That which the figure communicates to the living scene is the substance of the heavens and the elements. It has been said truly that the mottoes of this card are \"Waters of Life freely\" and \"Gifts of the Spirit.\" The summary of several tawdry explanations says that it is a card of hope. On other planes it has been certified as immortality and interior light. For the majority ​ ​ of prepared minds, the figure will appear as the type of Truth unveiled, glorious in undying beauty, pouring on the waters of the soul some part and measure of her priceless possession. But she is in reality the Great Mother in the Kabalistic Sephira Binah , which is supernal Understanding, who communicates to the Sephiroth that are below in the measure that they can receive her influx. ​",
+        "translation": "一颗巨大的、放射光芒的八角星，周围有七颗较小的星——也是八角。前景的女性全身赤裸。她左膝跪在陆地上，右脚踏在水中。她从两个大壶中倾倒“生命之水”，灌溉海洋与陆地。她身后是隆起的土地，右侧有一丛灌木或一棵树，一只鸟落在其上。这个人物表达永恒青春与美。那颗星是 l'étoile flamboyante（火焰之星），见于共济会象征，但在其中被混淆了。人物向这活的场景传达的，是天界与元素的实体。有人说这张牌的箴言是“生命之水白白赐下”与“圣灵的恩赐”，这话说得对。若干庸俗解释的总结说它是“希望之牌”。在其他层面上，它被确认为不朽与内在之光。对大多数有准备的心灵，这个人物会显现为“揭去面纱的真理”的类型，在不朽之美中荣耀，向灵魂之水倾倒她无价所有的一部分与分量。但她实际上是卡巴拉 Sephira Binah 中的“伟大母亲”，即超天的“理解”，她按下方各 Sephirah 所能接受的程度，向它们传达自己的流入。",
+        "source_ids": [
+          "SRC-0108"
+        ],
+        "source_status": "SOURCE_VERIFIED",
+        "locator_status": "LOCATOR_VERIFIED",
+        "quote_status": "QUOTE_VERIFIED",
+        "semantic_status": "DIRECT_SUPPORT",
+        "review_status": "AGENT_REVIEWED",
+        "rights_status": "public_domain_verified",
+        "conflict_status": "NONE",
+        "locator_id": "LOC-RWS-17-II"
+      }
+    ],
+    "interpretation_boundaries": [
+      {
+        "id": "draw_facts",
+        "text": "固定测试牌：隐者正位、死神逆位、星星正位；不重新抽牌。"
+      },
+      {
+        "id": "source",
+        "text": "Waite 1910/1922 与 Book T 1912 分层；Book T 不证明 RWS 身份。"
+      },
+      {
+        "id": "future",
+        "text": "未来位置只是象征方向/可能性，不是确定性预言。"
+      },
+      {
+        "id": "review",
+        "text": "Agent Reviewed，不是 Human Reviewed。"
+      }
+    ],
+    "unresolved_claims": [
+      {
+        "kind": "human_review",
+        "status": "not_reviewed",
+        "statement": "Human Reviewed=0"
+      }
+    ],
+    "research_gaps": [
+      {
+        "kind": "c4_semantic",
+        "status": "agent_only"
+      },
+      {
+        "kind": "bookt_scope",
+        "status": "witness_only"
+      }
+    ],
+    "rights_constraints": [
+      {
+        "rights": "public_domain_verified",
+        "policy": "public quote allowed"
+      }
+    ],
+    "retrieval_trace": {
+      "strategy": [
+        "fixed-case",
+        "claim-eligibility",
+        "source-locator"
+      ],
+      "snapshot": "7c4fc15",
+      "card_count": 3,
+      "source_passage_count": 6,
+      "claim_count": 6
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "count": 3,
+  "packs": [
+    {
+      "case_id": "M6-A-01",
+      "claims": 2,
+      "cards": 1,
+      "status": "CLAIM_LEVEL_PARTIAL_AGGREGATE"
+    },
+    {
+      "case_id": "M6-A-02",
+      "claims": 6,
+      "cards": 3,
+      "status": "CLAIM_LEVEL_PARTIAL_AGGREGATE"
+    },
+    {
+      "case_id": "M6-A-04",
+      "claims": 20,
+      "cards": 10,
+      "status": "CLAIM_LEVEL_PARTIAL_AGGREGATE"
+    }
+  ]
+}

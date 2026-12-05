@@ -1,0 +1,258 @@
+{
+  "variants": {
+    "a": {
+      "rect": {
+        "top": 695.5625,
+        "bottom": 747.5625,
+        "left": 86.390625,
+        "right": 218.90625,
+        "w": 132.515625,
+        "h": 52,
+        "at": "sealAction"
+      },
+      "before": {
+        "body": "limen home-a",
+        "state": {
+          "ritual": "IDLE",
+          "table": null,
+          "picked": [],
+          "revealed": false
+        },
+        "focus": "BODY",
+        "loading": "none",
+        "loadingVis": "hidden"
+      },
+      "after": {
+        "body": "limen home-a inquiry",
+        "state": {
+          "ritual": "QUESTION",
+          "table": null,
+          "picked": [],
+          "revealed": false
+        },
+        "focus": "questionInput",
+        "loading": "none",
+        "loadingVis": "hidden"
+      },
+      "clickOk": true
+    },
+    "b": {
+      "rect": {
+        "top": 771.5,
+        "bottom": 823.5,
+        "left": 86.390625,
+        "right": 218.90625,
+        "w": 132.515625,
+        "h": 52,
+        "at": "sealAction"
+      },
+      "before": {
+        "body": "limen home-b",
+        "state": {
+          "ritual": "IDLE",
+          "table": null,
+          "picked": [],
+          "revealed": false
+        },
+        "focus": "BODY",
+        "loading": "none",
+        "loadingVis": "hidden"
+      },
+      "after": {
+        "body": "limen home-b inquiry",
+        "state": {
+          "ritual": "QUESTION",
+          "table": null,
+          "picked": [],
+          "revealed": false
+        },
+        "focus": "questionInput",
+        "loading": "none",
+        "loadingVis": "hidden"
+      },
+      "clickOk": true
+    },
+    "c": {
+      "rect": {
+        "top": 691.390625,
+        "bottom": 743.390625,
+        "left": 117.390625,
+        "right": 249.90625,
+        "w": 132.515625,
+        "h": 52,
+        "at": "sealAction"
+      },
+      "before": {
+        "body": "limen home-c",
+        "state": {
+          "ritual": "IDLE",
+          "table": null,
+          "picked": [],
+          "revealed": false
+        },
+        "focus": "BODY",
+        "loading": "none",
+        "loadingVis": "hidden"
+      },
+      "after": {
+        "body": "limen home-c inquiry",
+        "state": {
+          "ritual": "QUESTION",
+          "table": null,
+          "picked": [],
+          "revealed": false
+        },
+        "focus": "questionInput",
+        "loading": "none",
+        "loadingVis": "hidden"
+      },
+      "clickOk": true
+    },
+    "base": {
+      "rect": {
+        "top": 737.03125,
+        "bottom": 789.03125,
+        "left": 42,
+        "right": 174.515625,
+        "w": 132.515625,
+        "h": 52,
+        "at": "sealAction"
+      },
+      "before": {
+        "body": "limen home-base",
+        "state": {
+          "ritual": "IDLE",
+          "table": null,
+          "picked": [],
+          "revealed": false
+        },
+        "focus": "BODY",
+        "loading": "none",
+        "loadingVis": "hidden"
+      },
+      "after": {
+        "body": "limen home-base inquiry",
+        "state": {
+          "ritual": "QUESTION",
+          "table": null,
+          "picked": [],
+          "revealed": false
+        },
+        "focus": "questionInput",
+        "loading": "none",
+        "loadingVis": "hidden"
+      },
+      "clickOk": true
+    }
+  },
+  "interaction": {
+    "375": {
+      "rect": {
+        "top": 506.609375,
+        "bottom": 555,
+        "left": 18,
+        "right": 247.375,
+        "sw": 375,
+        "iw": 375,
+        "at": "sealAction"
+      },
+      "visible": true
+    },
+    "390": {
+      "rect": {
+        "top": 683.609375,
+        "bottom": 732,
+        "left": 18,
+        "right": 247.375,
+        "sw": 390,
+        "iw": 390,
+        "at": "sealAction"
+      },
+      "visible": true
+    },
+    "768": {
+      "rect": {
+        "top": 900.328125,
+        "bottom": 952.328125,
+        "left": 38.390625,
+        "right": 170.90625,
+        "sw": 768,
+        "iw": 768,
+        "at": "sealAction"
+      },
+      "visible": true
+    },
+    "1024": {
+      "rect": {
+        "top": 650.734375,
+        "bottom": 702.734375,
+        "left": 61.4375,
+        "right": 193.953125,
+        "sw": 1024,
+        "iw": 1024,
+        "at": "sealAction"
+      },
+      "visible": true
+    },
+    "1280": {
+      "rect": {
+        "top": 588.5,
+        "bottom": 640.5,
+        "left": 76.796875,
+        "right": 209.3125,
+        "sw": 1280,
+        "iw": 1280,
+        "at": "sealAction"
+      },
+      "visible": true
+    },
+    "1920": {
+      "rect": {
+        "top": 936.203125,
+        "bottom": 988.203125,
+        "left": 115.1875,
+        "right": 247.703125,
+        "sw": 1920,
+        "iw": 1920,
+        "at": "sealAction"
+      },
+      "visible": true
+    },
+    "mouse": {
+      "state": "QUESTION",
+      "body": "limen home-b inquiry",
+      "inquiry": true,
+      "focus": "questionInput"
+    },
+    "touch": {
+      "state": "QUESTION",
+      "body": "limen home-b inquiry",
+      "inquiry": true,
+      "focus": "questionInput"
+    },
+    "enter": {
+      "state": "QUESTION",
+      "body": "limen home-b inquiry",
+      "inquiry": true,
+      "focus": "questionInput"
+    },
+    "space": {
+      "state": "QUESTION",
+      "body": "limen home-b inquiry",
+      "inquiry": true,
+      "focus": "questionInput"
+    },
+    "inputEnter": {
+      "state": "QUESTION",
+      "body": "limen home-b inquiry",
+      "stillQuestion": true
+    },
+    "autoMouse": {
+      "url": "http://127.0.0.1:5180/oracle.html?reading=1",
+      "cards": 3,
+      "pass": true
+    }
+  },
+  "errors": [],
+  "pass": true
+}

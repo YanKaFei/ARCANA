@@ -1,0 +1,74 @@
+import { buildGraph, nodeMap, NODE_LABEL, CLASS_LABEL, EDGE_LABEL } from '../personal/graph.js';
+import { listTopics } from '../personal/collection.js';
+import { addRelation, updateRelation, deleteRelation, RELATION_TYPES } from '../personal/relations.js';
+import { initPrefs, getPrefs } from '../personal/prefs.js';
+initPrefs();
+const $=s=>document.querySelector(s);const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const S={mode:'all',focus:null,topic:'',search:'',graph:{nodes:[],edges:[]},selected:null,edge:null,classes:['historical','evidence','personal','candidate'],types:[],list:false,zoom:1,tx:0,ty:0,lastDeleted:null,history:[],from:'',to:''};
+const colors={historical:'#8E6D4F',evidence:'#C8AF79',personal:'#C0524A',candidate:'#777777'};
+const typeColor={reading:'#C8AF79',card:'#E7DECA',source:'#9E8C68',topic:'#C0524A',collection:'#B39A65',reflection:'#B87A6B',deck:'#8FB4B0',suit:'#8D9E9A',spread:'#A9917C'};
+function toast(m){const t=$('#cnToast');t.textContent=m;t.classList.add('on');setTimeout(()=>t.classList.remove('on'),2200)}
+function nodeMapNow(){return nodeMap(S.graph)}
+function setMode(m){S.mode=m;document.querySelectorAll('.cn-tab').forEach(b=>b.classList.toggle('on',b.dataset.mode===m));if(m==='focus'&&!S.focus)S.focus=S.graph.nodes[0]?.id||null;refresh()}
+function selectedNode(){return S.selected?nodeMapNow().get(S.selected):null}
+async function refresh(){
+  const topics=await listTopics();const sel=$('#cnTopic');sel.innerHTML='<option value="">全部专题</option>'+topics.map(t=>`<option value="${esc(t.topic_id)}" ${S.topic===t.topic_id?'selected':''}>${esc(t.name)}</option>`).join('');
+  S.graph=await buildGraph({mode:S.mode,center:S.focus,topicId:S.topic||null,classes:S.classes,types:S.types,from:S.from||null,to:S.to||null});
+  const map=nodeMapNow();
+  if(S.focus&&!map.has(S.focus))S.focus=S.graph.nodes[0]?.id||null;
+  if(S.mode==='focus'&&!S.focus&&S.graph.nodes.length)S.focus=S.graph.nodes[0].id;
+  render();renderList();renderSide();
+}
+function layout(){
+  const W=1200,H=760,cx=600,cy=370,nodes=S.graph.nodes.slice(0,96);const map=new Map();
+  if((S.mode==='focus'||S.mode==='topic')&&S.graph.nodes.length){
+    const center=S.mode==='topic'?S.graph.nodes.find(n=>n.type==='topic'):S.graph.nodes.find(n=>n.id===S.focus)||S.graph.nodes[0];
+    if(center){map.set(center.id,{x:cx,y:cy});const rest=nodes.filter(n=>n.id!==center.id);const rings=rest.length>26?[190,280,365]:[210,320];let idx=0;for(let ri=0;ri<rings.length;ri++){const count=ri===rings.length-1?rest.length-idx:Math.min(ri===0?14:18,rest.length-idx);for(let i=0;i<count;i++){const n=rest[idx++];const a=-Math.PI/2+(i/count)*Math.PI*2+(ri*.12);map.set(n.id,{x:cx+Math.cos(a)*rings[ri],y:cy+Math.sin(a)*rings[ri]});}}}
+  }else{
+    const groups=[['reading','topic'],['collection','card'],['source','deck','spread','suit','reflection']];const radii=[125,255,360];const maxRing=[10,20,999];let placed=0;for(let gi=0;gi<groups.length;gi++){const list=nodes.filter(n=>groups[gi].includes(n.type));const per=Math.min(maxRing[gi],Math.max(1,list.length));const count=list.length;const ringCount=Math.ceil(count/per);for(let r=0;r<ringCount;r++){const rr=radii[gi]+r*38;const chunk=list.slice(r*per,(r+1)*per);for(let i=0;i<chunk.length;i++){const n=chunk[i];const a=-Math.PI/2+(i/chunk.length)*Math.PI*2+(r*.2);map.set(n.id,{x:cx+Math.cos(a)*rr,y:cy+Math.sin(a)*rr});}}placed+=count;}
+  }
+  for(const n of nodes)if(!map.has(n.id))map.set(n.id,{x:cx,y:cy});
+  return {nodes,map};
+}
+function render(){
+  const svg=$('#cnSvg');const empty=$('#cnEmpty');empty.hidden=S.graph.nodes.length>0;if(!S.graph.nodes.length){svg.innerHTML='';$('#cnStatus').textContent='空数据。';return}
+  const {nodes,map}=layout();const mapAll=nodeMapNow();const q=S.search.trim().toLowerCase();
+  const edgeParts=[];const nodeParts=[];
+  for(const e of S.graph.edges){const a=map.get(e.source),b=map.get(e.target);if(!a||!b)continue;const dx=b.x-a.x,dy=b.y-a.y;const mx=(a.x+b.x)/2-dy*.06,my=(a.y+b.y)/2+dx*.06;const d=`M${a.x} ${a.y} Q${mx} ${my} ${b.x} ${b.y}`;const color=colors[e.class]||'#777';const dash=e.class==='evidence'?'4 6':e.class==='candidate'?'2 5':'none';edgeParts.push(`<path class="cn-edge" d="${d}" stroke="${color}" stroke-dasharray="${dash}" data-edge="${esc(e.id)}"></path><path class="cn-edge-hit" d="${d}" data-edge="${esc(e.id)}"></path>`)}
+  for(const n of nodes){const p=map.get(n.id);const active=S.selected===n.id;const dim=q&&!n.label.toLowerCase().includes(q)&&n.id!==S.selected;const r=n.type==='reading'||n.type==='topic'?13:n.type==='card'?10:8;const color=typeColor[n.type]||'#C8AF79';nodeParts.push(`<g class="cn-node ${dim?'dim':''}" data-node="${esc(n.id)}" tabindex="0" role="button" aria-label="${esc(n.label)}，${esc(NODE_LABEL[n.type]||n.type)}" transform="translate(${p.x},${p.y})"><circle r="${r}" stroke="${active?'#F2E9D7':color}" stroke-width="${active?2.4:1.2}"></circle><text text-anchor="middle" y="${r+15}">${esc(n.label.length>18?n.label.slice(0,18)+'…':n.label)}</text><text class="sub" text-anchor="middle" y="${r+27}">${esc(NODE_LABEL[n.type]||n.type)}</text></g>`)}
+  svg.innerHTML=`<g id="cnViewport" transform="translate(${S.tx},${S.ty}) scale(${S.zoom})"><g>${edgeParts.join('')}</g><g>${nodeParts.join('')}</g></g>`;
+  svg.querySelectorAll('[data-node]').forEach(el=>{el.addEventListener('click',e=>{e.stopPropagation();S.selected=el.dataset.node;S.edge=null;renderSide();render()});el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();S.selected=el.dataset.node;S.edge=null;renderSide();render()}})});
+  svg.querySelectorAll('[data-edge]').forEach(el=>el.addEventListener('click',e=>{e.stopPropagation();S.edge=S.graph.edges.find(x=>x.id===el.dataset.edge)||null;S.selected=null;renderSide();render()}));
+  bindPanZoom();
+}
+function bindPanZoom(){
+  const svg=$('#cnSvg');let drag=false,sx=0,sy=0,ox=0,oy=0;
+  if(svg.dataset.bound)return;svg.dataset.bound='1';
+  svg.addEventListener('pointerdown',e=>{if(e.target.closest('[data-node],[data-edge]'))return;drag=true;sx=e.clientX;sy=e.clientY;ox=S.tx;oy=S.ty;svg.setPointerCapture(e.pointerId)});
+  svg.addEventListener('pointermove',e=>{if(!drag)return;S.tx=ox+(e.clientX-sx);S.ty=oy+(e.clientY-sy);const v=svg.querySelector('#cnViewport');if(v)v.setAttribute('transform',`translate(${S.tx},${S.ty}) scale(${S.zoom})`)});
+  svg.addEventListener('pointerup',()=>drag=false);
+  svg.addEventListener('wheel',e=>{e.preventDefault();S.zoom=Math.max(.55,Math.min(2.2,S.zoom*(e.deltaY>0?.9:1.1)));const v=svg.querySelector('#cnViewport');if(v)v.setAttribute('transform',`translate(${S.tx},${S.ty}) scale(${S.zoom})`)},{passive:false});
+}
+function renderSide(){
+  const side=$('#cnSide');
+  if(S.edge){const e=S.edge;const cls=CLASS_LABEL[e.class]||e.class;const a=nodeMapNow().get(e.source),b=nodeMapNow().get(e.target);side.innerHTML=`<h2>关系 · RELATION</h2><h3>${esc(RELATION_TYPES[e.type]||EDGE_LABEL[e.type]||e.type)}</h3><div class="meta">${esc(a?.label||e.source)} → ${esc(b?.label||e.target)}<br>${esc(cls)} · ${esc(e.provenance)}<br>${esc(e.citation||'—')}<br>快照 ${esc(e.snapshot||'—')}</div><p>${esc(e.note||(e.userCreated?'用户主动建立的个人关系；不是学术事实。':'由真实数据或当前知识引用推导。'))}</p><div class="actions">${e.userCreated?`<button id="cnEditRel" type="button">编辑个人关系</button><button id="cnDelRel" type="button">删除关系</button>`:''}<button id="cnCloseSide" type="button">关闭</button></div><p class="cn-status" id="cnSideStatus"></p>`;const edit=$('#cnEditRel'),del=$('#cnDelRel');if(edit)edit.onclick=()=>openDialog(e.relationId||'');if(del)del.onclick=async()=>{if(!confirm('删除这条个人关系？原始手记、收藏与文献不会删除。'))return;const r=deleteRelation;await r(e.relationId);S.lastDeleted=e;S.edge=null;toast('个人关系已删除');await refresh();side.innerHTML='<h2>关系 · RELATION</h2><p>关系已删除。原始节点与来源未被删除。</p><div class="actions"><button id="cnUndoRel" type="button">撤销删除</button></div>';$('#cnUndoRel').onclick=async()=>{const d=S.lastDeleted;if(!d)return;await addRelation({source_type:d.source_type||d.source.split(':')[0],source_id:d.source_id||d.source.slice(d.source.indexOf(':')+1),target_type:d.target_type||d.target.split(':')[0],target_id:d.target_id||d.target.slice(d.target.indexOf(':')+1),relation_type:d.type,note:d.note||'',citation:d.citation||'',research_status:d.class==='candidate'?'candidate':'personal'});toast('关系已恢复');await refresh()};};}
+  else if(S.selected){const n=selectedNode();if(!n)return;const conn=S.graph.edges.filter(e=>e.source===n.id||e.target===n.id);side.innerHTML=`<h2>${esc(NODE_LABEL[n.type]||n.type)} · NODE</h2><h3>${esc(n.label)}</h3><div class="meta">${esc(n.subtitle||'')}<br>${esc(n.rights||'')} · 快照 ${esc(n.snapshot||'—')}${n.date?`<br>${esc(new Date(n.date).toLocaleString('zh-CN'))}`:''}</div><p>${esc(n.note||'')}</p><div class="actions"><button id="cnFocus" type="button">以此为中心</button>${n.href?`<a href="${esc(n.href)}" style="padding:7px 9px;border:1px solid rgba(216,198,158,.22);font:8px var(--mono)">打开原始来源</a>`:''}<button id="cnCloseSide" type="button">关闭</button></div><p class="cn-status">${conn.length} 条相邻关系</p>`;$('#cnFocus').onclick=()=>{S.history.push(S.focus);S.focus=n.id;S.mode='focus';document.querySelectorAll('.cn-tab').forEach(b=>b.classList.toggle('on',b.dataset.mode==='focus'));refresh()};$('#cnCloseSide').onclick=()=>{S.selected=null;renderSide()};}
+  else{const rels=S.graph.edges.filter(e=>e.userCreated);const all=S.graph.edges.slice(0,20);side.innerHTML=`<h2>观察 · OBSERVATION</h2><p>选择一个节点或一条连线。星图不会把共同出现自动解释为对应，也不会把收藏数量当成知识重要性。</p>${rels.length?`<h2 style="margin-top:18px">个人关系 · PERSONAL</h2>${rels.map(e=>`<button class="cn-rel-row" data-rel="${esc(e.id)}" type="button">${esc(e.label)} · ${esc(e.note||'无注记')}</button>`).join('')}`:'<p style="margin-top:16px;font:9px var(--mono);color:rgba(231,222,202,.75)">尚未建立个人关系。</p>'}<h2 style="margin-top:18px">全部关系 · EDGES</h2>${all.map(e=>`<button class="cn-rel-row" data-rel="${esc(e.id)}" type="button">${esc(CLASS_LABEL[e.class]||e.class)} · ${esc(e.label)}</button>`).join('')}`;side.querySelectorAll('[data-rel]').forEach(b=>b.onclick=()=>{S.edge=S.graph.edges.find(e=>e.id===b.dataset.rel)||null;S.selected=null;renderSide();render()});}
+}
+function renderList(){const l=$('#cnList');l.classList.toggle('on',S.list);l.innerHTML=S.graph.nodes.map(n=>`<button data-node="${esc(n.id)}">${esc(n.label)}<small>${esc(NODE_LABEL[n.type]||n.type)}</small></button>`).join('');l.querySelectorAll('[data-node]').forEach(b=>b.onclick=()=>{S.selected=b.dataset.node;S.edge=null;renderSide();render()})}
+async function openDialog(editId=''){const nodes=S.graph.nodes;const src=$('#cnSource'),tgt=$('#cnTarget');const opts=nodes.map(n=>`<option value="${esc(n.id)}">${esc(n.label)} · ${esc(NODE_LABEL[n.type]||n.type)}</option>`).join('');src.innerHTML=opts;tgt.innerHTML=opts;const edge=editId?S.graph.edges.find(e=>e.relationId===editId):null;if(edge){src.value=edge.source;tgt.value=edge.target;$('#cnType').value=edge.type;$('#cnNote').value=edge.note||'';$('#cnResearch').value=edge.class==='candidate'?'candidate':'personal';}$('#cnDialogTitle').textContent=editId?'编辑个人关系':'建立个人关系';$('#cnDialog').hidden=false;$('#cnDialogStatus').textContent=editId?'只修改个人关系，不改写知识证据。':'这会保存为个人解释，不会写回 Atlas。';$('#cnDialog').dataset.edit=editId;$('#cnDialog').dataset.expected=edge?.updated_at||'';}
+async function saveDialog(){const [st,si]=$('#cnSource').value.split(':');const [tt,ti]=$('#cnTarget').value.split(':');const args={source_type:st,source_id:$('#cnSource').value.slice(st.length+1),source_title:S.graph.nodes.find(n=>n.id===$('#cnSource').value)?.label||'',target_type:tt,target_id:$('#cnTarget').value.slice(tt.length+1),target_title:S.graph.nodes.find(n=>n.id===$('#cnTarget').value)?.label||'',relation_type:$('#cnType').value,note:$('#cnNote').value,citation:'用户主动建立',research_status:$('#cnResearch').value};try{if($('#cnDialog').dataset.edit){const e=S.graph.edges.find(x=>x.relationId===$('#cnDialog').dataset.edit);if(e)await updateRelation(e.relationId,{note:$('#cnNote').value,relation_type:$('#cnType').value,research_status:$('#cnResearch').value,expectedUpdatedAt:$('#cnDialog').dataset.expected});}else await addRelation(args);$('#cnDialog').hidden=true;toast('个人关系已保存');await refresh();}catch(e){$('#cnDialogStatus').textContent=e.message}}
+document.querySelectorAll('.cn-tab').forEach(b=>b.onclick=()=>setMode(b.dataset.mode));
+$('#cnSearch').oninput=()=>{S.search=$('#cnSearch').value;render()};
+$('#cnTopic').onchange=()=>{S.topic=$('#cnTopic').value;if(S.topic){S.mode='topic';document.querySelectorAll('.cn-tab').forEach(b=>b.classList.toggle('on',b.dataset.mode==='topic'));}refresh()};
+$('#cnListToggle').onclick=()=>{S.list=!S.list;renderList()};
+$('#cnBack').onclick=()=>{const p=S.history.pop();if(!p)return;S.focus=p;S.mode='focus';document.querySelectorAll('.cn-tab').forEach(b=>b.classList.toggle('on',b.dataset.mode==='focus'));refresh()};$('#cnFrom').onchange=()=>{S.from=$('#cnFrom').value;refresh()};$('#cnTo').onchange=()=>{S.to=$('#cnTo').value;refresh()};$('#cnReset').onclick=()=>{S.zoom=1;S.tx=0;S.ty=0;S.selected=null;S.edge=null;S.history=[];render();renderSide()};
+$('#cnRelAdd').onclick=()=>openDialog('');
+$('#cnCancel').onclick=()=>$('#cnDialog').hidden=true;
+$('#cnSave').onclick=saveDialog;
+$('#cnDialog').addEventListener('click',e=>{if(e.target.id==='cnDialog')$('#cnDialog').hidden=true});
+$('#cnClasses').innerHTML=[['historical','历史'],['evidence','证据'],['personal','个人'],['candidate','候选']].map(([k,l])=>`<button class="cn-chip on" data-class="${k}">${l}</button>`).join('');$('#cnClasses').querySelectorAll('[data-class]').forEach(b=>b.onclick=()=>{const k=b.dataset.class;if(S.classes.includes(k)&&S.classes.length>1)S.classes=S.classes.filter(x=>x!==k);else if(!S.classes.includes(k))S.classes.push(k);b.classList.toggle('on',S.classes.includes(k));refresh()});
+$('#cnTypes').innerHTML=[['reading','手记'],['card','卡牌'],['source','文献'],['topic','专题'],['collection','收藏'],['reflection','反思'],['deck','牌组'],['suit','花色'],['spread','牌阵']].map(([k,l])=>`<button class="cn-chip" data-type="${k}">${l}</button>`).join('');$('#cnTypes').querySelectorAll('[data-type]').forEach(b=>b.onclick=()=>{const k=b.dataset.type;if(S.types.includes(k))S.types=S.types.filter(x=>x!==k);else S.types.push(k);b.classList.toggle('on',S.types.includes(k));refresh()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){$('#cnDialog').hidden=true;S.edge=null;S.selected=null;renderSide()}});
+getPrefs().then(p=>{const m=p.constellation?.mode;if(['all','focus','topic'].includes(m)){S.mode=m;document.querySelectorAll('.cn-tab').forEach(b=>b.classList.toggle('on',b.dataset.mode===m));}if(S.mode!=='all')refresh();}).catch(()=>{});
+refresh().catch(e=>{console.error(e);$('#cnStatus').textContent='星图无法打开：'+e.message});

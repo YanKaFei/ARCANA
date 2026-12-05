@@ -1,0 +1,32 @@
+{
+  "engine": "WebKit",
+  "version": "26.0",
+  "info": {
+    "title": "ARCANA · The Art of Divination",
+    "webgl": true,
+    "noWebgl": false,
+    "scrollW": 1440,
+    "innerW": 1440,
+    "state": {
+      "ritual": "SEALED",
+      "stage": "sealed",
+      "revealed": false
+    }
+  },
+  "flow": {
+    "ritual": "SELECTING",
+    "stage": "open",
+    "revealed": false,
+    "after": {
+      "ritual": "READING",
+      "stage": "revealed",
+      "revealed": true
+    }
+  },
+  "atlasInfo": {
+    "tiles": 78,
+    "scrollW": 1280,
+    "innerW": 1280
+  },
+  "errors": []
+}

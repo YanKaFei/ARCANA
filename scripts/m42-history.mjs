@@ -1,0 +1,6 @@
+import puppeteer from 'puppeteer-core'; import fs from 'node:fs';
+const b=await puppeteer.launch({headless:'new',executablePath:'/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',args:['--no-sandbox'],defaultViewport:{width:1280,height:900}});const p=await b.newPage();const w=ms=>new Promise(r=>setTimeout(r,ms));
+await p.goto('http://127.0.0.1:5180/',{waitUntil:'networkidle2'});await w(700);
+const nav=p.waitForNavigation({waitUntil:'domcontentloaded',timeout:22000}).catch(()=>{});await p.evaluate(()=>{window.__ARCANA__.beginInquiry();window.__ARCANA__.sealQuestion('历史自动仪式测试');});await nav;await w(500);await w(700);
+const first=await p.evaluate(()=>[...document.querySelectorAll('#drawStrip .draw-card .cap b')].map(x=>x.textContent));await p.goBack({waitUntil:'domcontentloaded'}).catch(()=>{});await w(400);const back=p.url();await p.goForward({waitUntil:'domcontentloaded'}).catch(()=>{});await w(700);const second=await p.evaluate(()=>[...document.querySelectorAll('#drawStrip .draw-card .cap b')].map(x=>x.textContent));
+const out={first,back,forward:p.url(),second,same:first.join()===second.join(),pass:back.endsWith('/')&&first.join()===second.join()};fs.writeFileSync('reports/m42-history.json',JSON.stringify(out,null,2));console.log(out);await b.close();process.exit(0);

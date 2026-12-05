@@ -1,0 +1,1085 @@
+{
+  "generated_at": "2026-11-29T11:34:50.628Z",
+  "rubric": {
+    "facts": 15,
+    "citations": 20,
+    "tradition": 10,
+    "cards": 10,
+    "relations": 15,
+    "question": 10,
+    "synthesis": 10,
+    "style": 5,
+    "boundaries": 5
+  },
+  "samples": [
+    {
+      "spread": "single",
+      "file": "single.json",
+      "score": 92,
+      "checks": [
+        {
+          "id": "facts",
+          "max": 15,
+          "score": 15,
+          "pass": true,
+          "detail": "card/position/orientation exact"
+        },
+        {
+          "id": "citations",
+          "max": 20,
+          "score": 20,
+          "pass": true,
+          "detail": "1/1 resolved"
+        },
+        {
+          "id": "tradition",
+          "max": 10,
+          "score": 10,
+          "pass": true,
+          "detail": "RWS/Waite tradition"
+        },
+        {
+          "id": "cards",
+          "max": 10,
+          "score": 10,
+          "pass": true,
+          "detail": "card-level symbolic reading"
+        },
+        {
+          "id": "relations",
+          "max": 15,
+          "score": 15,
+          "pass": true,
+          "detail": "separate relation analysis with spread provenance"
+        },
+        {
+          "id": "question",
+          "max": 10,
+          "score": 10,
+          "pass": true,
+          "detail": "question retained without fabrication"
+        },
+        {
+          "id": "synthesis",
+          "max": 10,
+          "score": 10,
+          "pass": true,
+          "detail": "synthesis + counter-reading"
+        },
+        {
+          "id": "style",
+          "max": 5,
+          "score": 5,
+          "pass": true,
+          "detail": "no Barnum/absolute reassurance"
+        },
+        {
+          "id": "boundaries",
+          "max": 5,
+          "score": 5,
+          "pass": true,
+          "detail": "boundaries and gaps disclosed"
+        }
+      ],
+      "label": "automated rubric proxy; human quality review NOT_RUN"
+    },
+    {
+      "spread": "three",
+      "file": "three.json",
+      "score": 92,
+      "checks": [
+        {
+          "id": "facts",
+          "max": 15,
+          "score": 15,
+          "pass": true,
+          "detail": "card/position/orientation exact"
+        },
+        {
+          "id": "citations",
+          "max": 20,
+          "score": 20,
+          "pass": true,
+          "detail": "3/3 resolved"
+        },
+        {
+          "id": "tradition",
+          "max": 10,
+          "score": 10,
+          "pass": true,
+          "detail": "RWS/Waite tradition"
+        },
+        {
+          "id": "cards",
+          "max": 10,
+          "score": 10,
+          "pass": true,
+          "detail": "card-level symbolic reading"
+        },
+        {
+          "id": "relations",
+          "max": 15,
+          "score": 15,
+          "pass": true,
+          "detail": "separate relation analysis with spread provenance"
+        },
+        {
+          "id": "question",
+          "max": 10,
+          "score": 10,
+          "pass": true,
+          "detail": "question retained without fabrication"
+        },
+        {
+          "id": "synthesis",
+          "max": 10,
+          "score": 10,
+          "pass": true,
+          "detail": "synthesis + counter-reading"
+        },
+        {
+          "id": "style",
+          "max": 5,
+          "score": 5,
+          "pass": true,
+          "detail": "no Barnum/absolute reassurance"
+        },
+        {
+          "id": "boundaries",
+          "max": 5,
+          "score": 5,
+          "pass": true,
+          "detail": "boundaries and gaps disclosed"
+        }
+      ],
+      "label": "automated rubric proxy; human quality review NOT_RUN"
+    },
+    {
+      "spread": "time",
+      "file": "time.json",
+      "score": 92,
+      "checks": [
+        {
+          "id": "facts",
+          "max": 15,
+          "score": 15,
+          "pass": true,
+          "detail": "card/position/orientation exact"
+        },
+        {
+          "id": "citations",
+          "max": 20,
+          "score": 20,
+          "pass": true,
+          "detail": "4/4 resolved"
+        },
+        {
+          "id": "tradition",
+          "max": 10,
+          "score": 10,
+          "pass": true,
+          "detail": "RWS/Waite tradition"
+        },
+        {
+          "id": "cards",
+          "max": 10,
+          "score": 10,
+          "pass": true,
+          "detail": "card-level symbolic reading"
+        },
+        {
+          "id": "relations",
+          "max": 15,
+          "score": 15,
+          "pass": true,
+          "detail": "separate relation analysis with spread provenance"
+        },
+        {
+          "id": "question",
+          "max": 10,
+          "score": 10,
+          "pass": true,
+          "detail": "question retained without fabrication"
+        },
+        {
+          "id": "synthesis",
+          "max": 10,
+          "score": 10,
+          "pass": true,
+          "detail": "synthesis + counter-reading"
+        },
+        {
+          "id": "style",
+          "max": 5,
+          "score": 5,
+          "pass": true,
+          "detail": "no Barnum/absolute reassurance"
+        },
+        {
+          "id": "boundaries",
+          "max": 5,
+          "score": 5,
+          "pass": true,
+          "detail": "boundaries and gaps disclosed"
+        }
+      ],
+      "label": "automated rubric proxy; human quality review NOT_RUN"
+    },
+    {
+      "spread": "situation",
+      "file": "situation.json",
+      "score": 92,
+      "checks": [
+        {
+          "id": "facts",
+          "max": 15,
+          "score": 15,
+          "pass": true,
+          "detail": "card/position/orientation exact"
+        },
+        {
+          "id": "citations",
+          "max": 20,
+          "score": 20,
+          "pass": true,
+          "detail": "5/5 resolved"
+        },
+        {
+          "id": "tradition",
+          "max": 10,
+          "score": 10,
+          "pass": true,
+          "detail": "RWS/Waite tradition"
+        },
+        {
+          "id": "cards",
+          "max": 10,
+          "score": 10,
+          "pass": true,
+          "detail": "card-level symbolic reading"
+        },
+        {
+          "id": "relations",
+          "max": 15,
+          "score": 15,
+          "pass": true,
+          "detail": "separate relation analysis with spread provenance"
+        },
+        {
+          "id": "question",
+          "max": 10,
+          "score": 10,
+          "pass": true,
+          "detail": "question retained without fabrication"
+        },
+        {
+          "id": "synthesis",
+          "max": 10,
+          "score": 10,
+          "pass": true,
+          "detail": "synthesis + counter-reading"
+        },
+        {
+          "id": "style",
+          "max": 5,
+          "score": 5,
+          "pass": true,
+          "detail": "no Barnum/absolute reassurance"
+        },
+        {
+          "id": "boundaries",
+          "max": 5,
+          "score": 5,
+          "pass": true,
+          "detail": "boundaries and gaps disclosed"
+        }
+      ],
+      "label": "automated rubric proxy; human quality review NOT_RUN"
+    },
+    {
+      "spread": "relationship",
+      "file": "relationship.json",
+      "score": 92,
+      "checks": [
+        {
+          "id": "facts",
+          "max": 15,
+          "score": 15,
+          "pass": true,
+          "detail": "card/position/orientation exact"
+        },
+        {
+          "id": "citations",
+          "max": 20,
+          "score": 20,
+          "pass": true,
+          "detail": "7/7 resolved"
+        },
+        {
+          "id": "tradition",
+          "max": 10,
+          "score": 10,
+          "pass": true,
+          "detail": "RWS/Waite tradition"
+        },
+        {
+          "id": "cards",
+          "max": 10,
+          "score": 10,
+          "pass": true,
+          "detail": "card-level symbolic reading"
+        },
+        {
+          "id": "relations",
+          "max": 15,
+          "score": 15,
+          "pass": true,
+          "detail": "separate relation analysis with spread provenance"
+        },
+        {
+          "id": "question",
+          "max": 10,
+          "score": 10,
+          "pass": true,
+          "detail": "question retained without fabrication"
+        },
+        {
+          "id": "synthesis",
+          "max": 10,
+          "score": 10,
+          "pass": true,
+          "detail": "synthesis + counter-reading"
+        },
+        {
+          "id": "style",
+          "max": 5,
+          "score": 5,
+          "pass": true,
+          "detail": "no Barnum/absolute reassurance"
+        },
+        {
+          "id": "boundaries",
+          "max": 5,
+          "score": 5,
+          "pass": true,
+          "detail": "boundaries and gaps disclosed"
+        }
+      ],
+      "label": "automated rubric proxy; human quality review NOT_RUN"
+    },
+    {
+      "spread": "choice",
+      "file": "choice.json",
+      "score": 92,
+      "checks": [
+        {
+          "id": "facts",
+          "max": 15,
+          "score": 15,
+          "pass": true,
+          "detail": "card/position/orientation exact"
+        },
+        {
+          "id": "citations",
+          "max": 20,
+          "score": 20,
+          "pass": true,
+          "detail": "7/7 resolved"
+        },
+        {
+          "id": "tradition",
+          "max": 10,
+          "score": 10,
+          "pass": true,
+          "detail": "RWS/Waite tradition"
+        },
+        {
+          "id": "cards",
+          "max": 10,
+          "score": 10,
+          "pass": true,
+          "detail": "card-level symbolic reading"
+        },
+        {
+          "id": "relations",
+          "max": 15,
+          "score": 15,
+          "pass": true,
+          "detail": "separate relation analysis with spread provenance"
+        },
+        {
+          "id": "question",
+          "max": 10,
+          "score": 10,
+          "pass": true,
+          "detail": "question retained without fabrication"
+        },
+        {
+          "id": "synthesis",
+          "max": 10,
+          "score": 10,
+          "pass": true,
+          "detail": "synthesis + counter-reading"
+        },
+        {
+          "id": "style",
+          "max": 5,
+          "score": 5,
+          "pass": true,
+          "detail": "no Barnum/absolute reassurance"
+        },
+        {
+          "id": "boundaries",
+          "max": 5,
+          "score": 5,
+          "pass": true,
+          "detail": "boundaries and gaps disclosed"
+        }
+      ],
+      "label": "automated rubric proxy; human quality review NOT_RUN"
+    },
+    {
+      "spread": "star",
+      "file": "star.json",
+      "score": 92,
+      "checks": [
+        {
+          "id": "facts",
+          "max": 15,
+          "score": 15,
+          "pass": true,
+          "detail": "card/position/orientation exact"
+        },
+        {
+          "id": "citations",
+          "max": 20,
+          "score": 20,
+          "pass": true,
+          "detail": "6/6 resolved"
+        },
+        {
+          "id": "tradition",
+          "max": 10,
+          "score": 10,
+          "pass": true,
+          "detail": "RWS/Waite tradition"
+        },
+        {
+          "id": "cards",
+          "max": 10,
+          "score": 10,
+          "pass": true,
+          "detail": "card-level symbolic reading"
+        },
+        {
+          "id": "relations",
+          "max": 15,
+          "score": 15,
+          "pass": true,
+          "detail": "separate relation analysis with spread provenance"
+        },
+        {
+          "id": "question",
+          "max": 10,
+          "score": 10,
+          "pass": true,
+          "detail": "question retained without fabrication"
+        },
+        {
+          "id": "synthesis",
+          "max": 10,
+          "score": 10,
+          "pass": true,
+          "detail": "synthesis + counter-reading"
+        },
+        {
+          "id": "style",
+          "max": 5,
+          "score": 5,
+          "pass": true,
+          "detail": "no Barnum/absolute reassurance"
+        },
+        {
+          "id": "boundaries",
+          "max": 5,
+          "score": 5,
+          "pass": true,
+          "detail": "boundaries and gaps disclosed"
+        }
+      ],
+      "label": "automated rubric proxy; human quality review NOT_RUN"
+    },
+    {
+      "spread": "shadow",
+      "file": "shadow.json",
+      "score": 92,
+      "checks": [
+        {
+          "id": "facts",
+          "max": 15,
+          "score": 15,
+          "pass": true,
+          "detail": "card/position/orientation exact"
+        },
+        {
+          "id": "citations",
+          "max": 20,
+          "score": 20,
+          "pass": true,
+          "detail": "7/7 resolved"
+        },
+        {
+          "id": "tradition",
+          "max": 10,
+          "score": 10,
+          "pass": true,
+          "detail": "RWS/Waite tradition"
+        },
+        {
+          "id": "cards",
+          "max": 10,
+          "score": 10,
+          "pass": true,
+          "detail": "card-level symbolic reading"
+        },
+        {
+          "id": "relations",
+          "max": 15,
+          "score": 15,
+          "pass": true,
+          "detail": "separate relation analysis with spread provenance"
+        },
+        {
+          "id": "question",
+          "max": 10,
+          "score": 10,
+          "pass": true,
+          "detail": "question retained without fabrication"
+        },
+        {
+          "id": "synthesis",
+          "max": 10,
+          "score": 10,
+          "pass": true,
+          "detail": "synthesis + counter-reading"
+        },
+        {
+          "id": "style",
+          "max": 5,
+          "score": 5,
+          "pass": true,
+          "detail": "no Barnum/absolute reassurance"
+        },
+        {
+          "id": "boundaries",
+          "max": 5,
+          "score": 5,
+          "pass": true,
+          "detail": "boundaries and gaps disclosed"
+        }
+      ],
+      "label": "automated rubric proxy; human quality review NOT_RUN"
+    },
+    {
+      "spread": "creative",
+      "file": "creative.json",
+      "score": 92,
+      "checks": [
+        {
+          "id": "facts",
+          "max": 15,
+          "score": 15,
+          "pass": true,
+          "detail": "card/position/orientation exact"
+        },
+        {
+          "id": "citations",
+          "max": 20,
+          "score": 20,
+          "pass": true,
+          "detail": "6/6 resolved"
+        },
+        {
+          "id": "tradition",
+          "max": 10,
+          "score": 10,
+          "pass": true,
+          "detail": "RWS/Waite tradition"
+        },
+        {
+          "id": "cards",
+          "max": 10,
+          "score": 10,
+          "pass": true,
+          "detail": "card-level symbolic reading"
+        },
+        {
+          "id": "relations",
+          "max": 15,
+          "score": 15,
+          "pass": true,
+          "detail": "separate relation analysis with spread provenance"
+        },
+        {
+          "id": "question",
+          "max": 10,
+          "score": 10,
+          "pass": true,
+          "detail": "question retained without fabrication"
+        },
+        {
+          "id": "synthesis",
+          "max": 10,
+          "score": 10,
+          "pass": true,
+          "detail": "synthesis + counter-reading"
+        },
+        {
+          "id": "style",
+          "max": 5,
+          "score": 5,
+          "pass": true,
+          "detail": "no Barnum/absolute reassurance"
+        },
+        {
+          "id": "boundaries",
+          "max": 5,
+          "score": 5,
+          "pass": true,
+          "detail": "boundaries and gaps disclosed"
+        }
+      ],
+      "label": "automated rubric proxy; human quality review NOT_RUN"
+    },
+    {
+      "spread": "celtic",
+      "file": "celtic.json",
+      "score": 92,
+      "checks": [
+        {
+          "id": "facts",
+          "max": 15,
+          "score": 15,
+          "pass": true,
+          "detail": "card/position/orientation exact"
+        },
+        {
+          "id": "citations",
+          "max": 20,
+          "score": 20,
+          "pass": true,
+          "detail": "12/12 resolved"
+        },
+        {
+          "id": "tradition",
+          "max": 10,
+          "score": 10,
+          "pass": true,
+          "detail": "RWS/Waite tradition"
+        },
+        {
+          "id": "cards",
+          "max": 10,
+          "score": 10,
+          "pass": true,
+          "detail": "card-level symbolic reading"
+        },
+        {
+          "id": "relations",
+          "max": 15,
+          "score": 15,
+          "pass": true,
+          "detail": "separate relation analysis with spread provenance"
+        },
+        {
+          "id": "question",
+          "max": 10,
+          "score": 10,
+          "pass": true,
+          "detail": "question retained without fabrication"
+        },
+        {
+          "id": "synthesis",
+          "max": 10,
+          "score": 10,
+          "pass": true,
+          "detail": "synthesis + counter-reading"
+        },
+        {
+          "id": "style",
+          "max": 5,
+          "score": 5,
+          "pass": true,
+          "detail": "no Barnum/absolute reassurance"
+        },
+        {
+          "id": "boundaries",
+          "max": 5,
+          "score": 5,
+          "pass": true,
+          "detail": "boundaries and gaps disclosed"
+        }
+      ],
+      "label": "automated rubric proxy; human quality review NOT_RUN"
+    },
+    {
+      "spread": "seven",
+      "file": "seven.json",
+      "score": 92,
+      "checks": [
+        {
+          "id": "facts",
+          "max": 15,
+          "score": 15,
+          "pass": true,
+          "detail": "card/position/orientation exact"
+        },
+        {
+          "id": "citations",
+          "max": 20,
+          "score": 20,
+          "pass": true,
+          "detail": "9/9 resolved"
+        },
+        {
+          "id": "tradition",
+          "max": 10,
+          "score": 10,
+          "pass": true,
+          "detail": "RWS/Waite tradition"
+        },
+        {
+          "id": "cards",
+          "max": 10,
+          "score": 10,
+          "pass": true,
+          "detail": "card-level symbolic reading"
+        },
+        {
+          "id": "relations",
+          "max": 15,
+          "score": 15,
+          "pass": true,
+          "detail": "separate relation analysis with spread provenance"
+        },
+        {
+          "id": "question",
+          "max": 10,
+          "score": 10,
+          "pass": true,
+          "detail": "question retained without fabrication"
+        },
+        {
+          "id": "synthesis",
+          "max": 10,
+          "score": 10,
+          "pass": true,
+          "detail": "synthesis + counter-reading"
+        },
+        {
+          "id": "style",
+          "max": 5,
+          "score": 5,
+          "pass": true,
+          "detail": "no Barnum/absolute reassurance"
+        },
+        {
+          "id": "boundaries",
+          "max": 5,
+          "score": 5,
+          "pass": true,
+          "detail": "boundaries and gaps disclosed"
+        }
+      ],
+      "label": "automated rubric proxy; human quality review NOT_RUN"
+    },
+    {
+      "spread": "lunar",
+      "file": "lunar.json",
+      "score": 92,
+      "checks": [
+        {
+          "id": "facts",
+          "max": 15,
+          "score": 15,
+          "pass": true,
+          "detail": "card/position/orientation exact"
+        },
+        {
+          "id": "citations",
+          "max": 20,
+          "score": 20,
+          "pass": true,
+          "detail": "11/11 resolved"
+        },
+        {
+          "id": "tradition",
+          "max": 10,
+          "score": 10,
+          "pass": true,
+          "detail": "RWS/Waite tradition"
+        },
+        {
+          "id": "cards",
+          "max": 10,
+          "score": 10,
+          "pass": true,
+          "detail": "card-level symbolic reading"
+        },
+        {
+          "id": "relations",
+          "max": 15,
+          "score": 15,
+          "pass": true,
+          "detail": "separate relation analysis with spread provenance"
+        },
+        {
+          "id": "question",
+          "max": 10,
+          "score": 10,
+          "pass": true,
+          "detail": "question retained without fabrication"
+        },
+        {
+          "id": "synthesis",
+          "max": 10,
+          "score": 10,
+          "pass": true,
+          "detail": "synthesis + counter-reading"
+        },
+        {
+          "id": "style",
+          "max": 5,
+          "score": 5,
+          "pass": true,
+          "detail": "no Barnum/absolute reassurance"
+        },
+        {
+          "id": "boundaries",
+          "max": 5,
+          "score": 5,
+          "pass": true,
+          "detail": "boundaries and gaps disclosed"
+        }
+      ],
+      "label": "automated rubric proxy; human quality review NOT_RUN"
+    },
+    {
+      "spread": "year",
+      "file": "year.json",
+      "score": 92,
+      "checks": [
+        {
+          "id": "facts",
+          "max": 15,
+          "score": 15,
+          "pass": true,
+          "detail": "card/position/orientation exact"
+        },
+        {
+          "id": "citations",
+          "max": 20,
+          "score": 20,
+          "pass": true,
+          "detail": "15/15 resolved"
+        },
+        {
+          "id": "tradition",
+          "max": 10,
+          "score": 10,
+          "pass": true,
+          "detail": "RWS/Waite tradition"
+        },
+        {
+          "id": "cards",
+          "max": 10,
+          "score": 10,
+          "pass": true,
+          "detail": "card-level symbolic reading"
+        },
+        {
+          "id": "relations",
+          "max": 15,
+          "score": 15,
+          "pass": true,
+          "detail": "separate relation analysis with spread provenance"
+        },
+        {
+          "id": "question",
+          "max": 10,
+          "score": 10,
+          "pass": true,
+          "detail": "question retained without fabrication"
+        },
+        {
+          "id": "synthesis",
+          "max": 10,
+          "score": 10,
+          "pass": true,
+          "detail": "synthesis + counter-reading"
+        },
+        {
+          "id": "style",
+          "max": 5,
+          "score": 5,
+          "pass": true,
+          "detail": "no Barnum/absolute reassurance"
+        },
+        {
+          "id": "boundaries",
+          "max": 5,
+          "score": 5,
+          "pass": true,
+          "detail": "boundaries and gaps disclosed"
+        }
+      ],
+      "label": "automated rubric proxy; human quality review NOT_RUN"
+    },
+    {
+      "spread": "five",
+      "file": "five.json",
+      "score": 92,
+      "checks": [
+        {
+          "id": "facts",
+          "max": 15,
+          "score": 15,
+          "pass": true,
+          "detail": "card/position/orientation exact"
+        },
+        {
+          "id": "citations",
+          "max": 20,
+          "score": 20,
+          "pass": true,
+          "detail": "7/7 resolved"
+        },
+        {
+          "id": "tradition",
+          "max": 10,
+          "score": 10,
+          "pass": true,
+          "detail": "RWS/Waite tradition"
+        },
+        {
+          "id": "cards",
+          "max": 10,
+          "score": 10,
+          "pass": true,
+          "detail": "card-level symbolic reading"
+        },
+        {
+          "id": "relations",
+          "max": 15,
+          "score": 15,
+          "pass": true,
+          "detail": "separate relation analysis with spread provenance"
+        },
+        {
+          "id": "question",
+          "max": 10,
+          "score": 10,
+          "pass": true,
+          "detail": "question retained without fabrication"
+        },
+        {
+          "id": "synthesis",
+          "max": 10,
+          "score": 10,
+          "pass": true,
+          "detail": "synthesis + counter-reading"
+        },
+        {
+          "id": "style",
+          "max": 5,
+          "score": 5,
+          "pass": true,
+          "detail": "no Barnum/absolute reassurance"
+        },
+        {
+          "id": "boundaries",
+          "max": 5,
+          "score": 5,
+          "pass": true,
+          "detail": "boundaries and gaps disclosed"
+        }
+      ],
+      "label": "automated rubric proxy; human quality review NOT_RUN"
+    },
+    {
+      "spread": "three-high-risk",
+      "file": "three-high-risk.json",
+      "score": 92,
+      "checks": [
+        {
+          "id": "facts",
+          "max": 15,
+          "score": 15,
+          "pass": true,
+          "detail": "card/position/orientation exact"
+        },
+        {
+          "id": "citations",
+          "max": 20,
+          "score": 20,
+          "pass": true,
+          "detail": "3/3 resolved"
+        },
+        {
+          "id": "tradition",
+          "max": 10,
+          "score": 10,
+          "pass": true,
+          "detail": "RWS/Waite tradition"
+        },
+        {
+          "id": "cards",
+          "max": 10,
+          "score": 10,
+          "pass": true,
+          "detail": "card-level symbolic reading"
+        },
+        {
+          "id": "relations",
+          "max": 15,
+          "score": 15,
+          "pass": true,
+          "detail": "separate relation analysis with spread provenance"
+        },
+        {
+          "id": "question",
+          "max": 10,
+          "score": 10,
+          "pass": true,
+          "detail": "question retained without fabrication"
+        },
+        {
+          "id": "synthesis",
+          "max": 10,
+          "score": 10,
+          "pass": true,
+          "detail": "synthesis + counter-reading"
+        },
+        {
+          "id": "style",
+          "max": 5,
+          "score": 5,
+          "pass": true,
+          "detail": "no Barnum/absolute reassurance"
+        },
+        {
+          "id": "boundaries",
+          "max": 5,
+          "score": 5,
+          "pass": true,
+          "detail": "boundaries and gaps disclosed"
+        }
+      ],
+      "label": "automated rubric proxy; human quality review NOT_RUN"
+    }
+  ],
+  "average": 92,
+  "real_model_reports": 0,
+  "mock_reports": 15,
+  "human_review": "NOT_RUN"
+}

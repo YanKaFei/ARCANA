@@ -1,0 +1,661 @@
+{
+  "version": "1.0",
+  "locale": "zh-CN",
+  "source_snapshot": "011a0a8",
+  "suits": {
+    "Wands": "权杖",
+    "Cups": "圣杯",
+    "Swords": "宝剑",
+    "Pentacles": "星币"
+  },
+  "arcana": {
+    "Major": "大阿尔卡那",
+    "Minor": "小阿尔卡那"
+  },
+  "orientation": {
+    "upright": "正位",
+    "reversed": "逆位"
+  },
+  "spreads": {
+    "three": "三牌阵",
+    "five": "五牌阵",
+    "single": "单牌"
+  },
+  "positions": {
+    "arriving": "来临",
+    "asked": "所问",
+    "withheld": "未显",
+    "behind": "退去",
+    "below": "根基",
+    "centre": "中心",
+    "above": "显意识",
+    "before": "将临",
+    "threshold": "门槛"
+  },
+  "cards": [
+    {
+      "id": "RWS-00",
+      "zh": "愚者",
+      "en": "The Fool",
+      "arcana": "Major",
+      "suit": null,
+      "rank": "1"
+    },
+    {
+      "id": "RWS-01",
+      "zh": "魔术师",
+      "en": "The Magician",
+      "arcana": "Major",
+      "suit": null,
+      "rank": "2"
+    },
+    {
+      "id": "RWS-02",
+      "zh": "女祭司",
+      "en": "The High Priestess",
+      "arcana": "Major",
+      "suit": null,
+      "rank": "3"
+    },
+    {
+      "id": "RWS-03",
+      "zh": "皇后",
+      "en": "The Empress",
+      "arcana": "Major",
+      "suit": null,
+      "rank": "4"
+    },
+    {
+      "id": "RWS-04",
+      "zh": "皇帝",
+      "en": "The Emperor",
+      "arcana": "Major",
+      "suit": null,
+      "rank": "5"
+    },
+    {
+      "id": "RWS-05",
+      "zh": "教皇",
+      "en": "The Hierophant",
+      "arcana": "Major",
+      "suit": null,
+      "rank": "6"
+    },
+    {
+      "id": "RWS-06",
+      "zh": "恋人",
+      "en": "The Lovers",
+      "arcana": "Major",
+      "suit": null,
+      "rank": "7"
+    },
+    {
+      "id": "RWS-07",
+      "zh": "战车",
+      "en": "The Chariot",
+      "arcana": "Major",
+      "suit": null,
+      "rank": "8"
+    },
+    {
+      "id": "RWS-08",
+      "zh": "力量",
+      "en": "Strength",
+      "arcana": "Major",
+      "suit": null,
+      "rank": "9"
+    },
+    {
+      "id": "RWS-09",
+      "zh": "隐者",
+      "en": "The Hermit",
+      "arcana": "Major",
+      "suit": null,
+      "rank": "10"
+    },
+    {
+      "id": "RWS-10",
+      "zh": "命运之轮",
+      "en": "Wheel of Fortune",
+      "arcana": "Major",
+      "suit": null,
+      "rank": "11"
+    },
+    {
+      "id": "RWS-11",
+      "zh": "正义",
+      "en": "Justice",
+      "arcana": "Major",
+      "suit": null,
+      "rank": "12"
+    },
+    {
+      "id": "RWS-12",
+      "zh": "倒吊人",
+      "en": "The Hanged Man",
+      "arcana": "Major",
+      "suit": null,
+      "rank": "13"
+    },
+    {
+      "id": "RWS-13",
+      "zh": "死神",
+      "en": "Death",
+      "arcana": "Major",
+      "suit": null,
+      "rank": "14"
+    },
+    {
+      "id": "RWS-14",
+      "zh": "节制",
+      "en": "Temperance",
+      "arcana": "Major",
+      "suit": null,
+      "rank": "15"
+    },
+    {
+      "id": "RWS-15",
+      "zh": "恶魔",
+      "en": "The Devil",
+      "arcana": "Major",
+      "suit": null,
+      "rank": "16"
+    },
+    {
+      "id": "RWS-16",
+      "zh": "塔",
+      "en": "The Tower",
+      "arcana": "Major",
+      "suit": null,
+      "rank": "17"
+    },
+    {
+      "id": "RWS-17",
+      "zh": "星星",
+      "en": "The Star",
+      "arcana": "Major",
+      "suit": null,
+      "rank": "18"
+    },
+    {
+      "id": "RWS-18",
+      "zh": "月亮",
+      "en": "The Moon",
+      "arcana": "Major",
+      "suit": null,
+      "rank": "19"
+    },
+    {
+      "id": "RWS-19",
+      "zh": "太阳",
+      "en": "The Sun",
+      "arcana": "Major",
+      "suit": null,
+      "rank": "20"
+    },
+    {
+      "id": "RWS-20",
+      "zh": "审判",
+      "en": "Judgment",
+      "arcana": "Major",
+      "suit": null,
+      "rank": "21"
+    },
+    {
+      "id": "RWS-21",
+      "zh": "世界",
+      "en": "The World",
+      "arcana": "Major",
+      "suit": null,
+      "rank": "22"
+    },
+    {
+      "id": "RWS-22",
+      "zh": "权杖王牌",
+      "en": "Ace of Wands",
+      "arcana": "Minor",
+      "suit": "Wands",
+      "rank": "Ace"
+    },
+    {
+      "id": "RWS-23",
+      "zh": "权杖二",
+      "en": "Two of Wands",
+      "arcana": "Minor",
+      "suit": "Wands",
+      "rank": "Two"
+    },
+    {
+      "id": "RWS-24",
+      "zh": "权杖三",
+      "en": "Three of Wands",
+      "arcana": "Minor",
+      "suit": "Wands",
+      "rank": "Three"
+    },
+    {
+      "id": "RWS-25",
+      "zh": "权杖四",
+      "en": "Four of Wands",
+      "arcana": "Minor",
+      "suit": "Wands",
+      "rank": "Four"
+    },
+    {
+      "id": "RWS-26",
+      "zh": "权杖五",
+      "en": "Five of Wands",
+      "arcana": "Minor",
+      "suit": "Wands",
+      "rank": "Five"
+    },
+    {
+      "id": "RWS-27",
+      "zh": "权杖六",
+      "en": "Six of Wands",
+      "arcana": "Minor",
+      "suit": "Wands",
+      "rank": "Six"
+    },
+    {
+      "id": "RWS-28",
+      "zh": "权杖七",
+      "en": "Seven of Wands",
+      "arcana": "Minor",
+      "suit": "Wands",
+      "rank": "Seven"
+    },
+    {
+      "id": "RWS-29",
+      "zh": "权杖八",
+      "en": "Eight of Wands",
+      "arcana": "Minor",
+      "suit": "Wands",
+      "rank": "Eight"
+    },
+    {
+      "id": "RWS-30",
+      "zh": "权杖九",
+      "en": "Nine of Wands",
+      "arcana": "Minor",
+      "suit": "Wands",
+      "rank": "Nine"
+    },
+    {
+      "id": "RWS-31",
+      "zh": "权杖十",
+      "en": "Ten of Wands",
+      "arcana": "Minor",
+      "suit": "Wands",
+      "rank": "Ten"
+    },
+    {
+      "id": "RWS-32",
+      "zh": "权杖侍从",
+      "en": "Page of Wands",
+      "arcana": "Minor",
+      "suit": "Wands",
+      "rank": "Page"
+    },
+    {
+      "id": "RWS-33",
+      "zh": "权杖骑士",
+      "en": "Knight of Wands",
+      "arcana": "Minor",
+      "suit": "Wands",
+      "rank": "Knight"
+    },
+    {
+      "id": "RWS-34",
+      "zh": "权杖王后",
+      "en": "Queen of Wands",
+      "arcana": "Minor",
+      "suit": "Wands",
+      "rank": "Queen"
+    },
+    {
+      "id": "RWS-35",
+      "zh": "权杖国王",
+      "en": "King of Wands",
+      "arcana": "Minor",
+      "suit": "Wands",
+      "rank": "King"
+    },
+    {
+      "id": "RWS-36",
+      "zh": "圣杯王牌",
+      "en": "Ace of Cups",
+      "arcana": "Minor",
+      "suit": "Cups",
+      "rank": "Ace"
+    },
+    {
+      "id": "RWS-37",
+      "zh": "圣杯二",
+      "en": "Two of Cups",
+      "arcana": "Minor",
+      "suit": "Cups",
+      "rank": "Two"
+    },
+    {
+      "id": "RWS-38",
+      "zh": "圣杯三",
+      "en": "Three of Cups",
+      "arcana": "Minor",
+      "suit": "Cups",
+      "rank": "Three"
+    },
+    {
+      "id": "RWS-39",
+      "zh": "圣杯四",
+      "en": "Four of Cups",
+      "arcana": "Minor",
+      "suit": "Cups",
+      "rank": "Four"
+    },
+    {
+      "id": "RWS-40",
+      "zh": "圣杯五",
+      "en": "Five of Cups",
+      "arcana": "Minor",
+      "suit": "Cups",
+      "rank": "Five"
+    },
+    {
+      "id": "RWS-41",
+      "zh": "圣杯六",
+      "en": "Six of Cups",
+      "arcana": "Minor",
+      "suit": "Cups",
+      "rank": "Six"
+    },
+    {
+      "id": "RWS-42",
+      "zh": "圣杯七",
+      "en": "Seven of Cups",
+      "arcana": "Minor",
+      "suit": "Cups",
+      "rank": "Seven"
+    },
+    {
+      "id": "RWS-43",
+      "zh": "圣杯八",
+      "en": "Eight of Cups",
+      "arcana": "Minor",
+      "suit": "Cups",
+      "rank": "Eight"
+    },
+    {
+      "id": "RWS-44",
+      "zh": "圣杯九",
+      "en": "Nine of Cups",
+      "arcana": "Minor",
+      "suit": "Cups",
+      "rank": "Nine"
+    },
+    {
+      "id": "RWS-45",
+      "zh": "圣杯十",
+      "en": "Ten of Cups",
+      "arcana": "Minor",
+      "suit": "Cups",
+      "rank": "Ten"
+    },
+    {
+      "id": "RWS-46",
+      "zh": "圣杯侍从",
+      "en": "Page of Cups",
+      "arcana": "Minor",
+      "suit": "Cups",
+      "rank": "Page"
+    },
+    {
+      "id": "RWS-47",
+      "zh": "圣杯骑士",
+      "en": "Knight of Cups",
+      "arcana": "Minor",
+      "suit": "Cups",
+      "rank": "Knight"
+    },
+    {
+      "id": "RWS-48",
+      "zh": "圣杯王后",
+      "en": "Queen of Cups",
+      "arcana": "Minor",
+      "suit": "Cups",
+      "rank": "Queen"
+    },
+    {
+      "id": "RWS-49",
+      "zh": "圣杯国王",
+      "en": "King of Cups",
+      "arcana": "Minor",
+      "suit": "Cups",
+      "rank": "King"
+    },
+    {
+      "id": "RWS-50",
+      "zh": "宝剑王牌",
+      "en": "Ace of Swords",
+      "arcana": "Minor",
+      "suit": "Swords",
+      "rank": "Ace"
+    },
+    {
+      "id": "RWS-51",
+      "zh": "宝剑二",
+      "en": "Two of Swords",
+      "arcana": "Minor",
+      "suit": "Swords",
+      "rank": "Two"
+    },
+    {
+      "id": "RWS-52",
+      "zh": "宝剑三",
+      "en": "Three of Swords",
+      "arcana": "Minor",
+      "suit": "Swords",
+      "rank": "Three"
+    },
+    {
+      "id": "RWS-53",
+      "zh": "宝剑四",
+      "en": "Four of Swords",
+      "arcana": "Minor",
+      "suit": "Swords",
+      "rank": "Four"
+    },
+    {
+      "id": "RWS-54",
+      "zh": "宝剑五",
+      "en": "Five of Swords",
+      "arcana": "Minor",
+      "suit": "Swords",
+      "rank": "Five"
+    },
+    {
+      "id": "RWS-55",
+      "zh": "宝剑六",
+      "en": "Six of Swords",
+      "arcana": "Minor",
+      "suit": "Swords",
+      "rank": "Six"
+    },
+    {
+      "id": "RWS-56",
+      "zh": "宝剑七",
+      "en": "Seven of Swords",
+      "arcana": "Minor",
+      "suit": "Swords",
+      "rank": "Seven"
+    },
+    {
+      "id": "RWS-57",
+      "zh": "宝剑八",
+      "en": "Eight of Swords",
+      "arcana": "Minor",
+      "suit": "Swords",
+      "rank": "Eight"
+    },
+    {
+      "id": "RWS-58",
+      "zh": "宝剑九",
+      "en": "Nine of Swords",
+      "arcana": "Minor",
+      "suit": "Swords",
+      "rank": "Nine"
+    },
+    {
+      "id": "RWS-59",
+      "zh": "宝剑十",
+      "en": "Ten of Swords",
+      "arcana": "Minor",
+      "suit": "Swords",
+      "rank": "Ten"
+    },
+    {
+      "id": "RWS-60",
+      "zh": "宝剑侍从",
+      "en": "Page of Swords",
+      "arcana": "Minor",
+      "suit": "Swords",
+      "rank": "Page"
+    },
+    {
+      "id": "RWS-61",
+      "zh": "宝剑骑士",
+      "en": "Knight of Swords",
+      "arcana": "Minor",
+      "suit": "Swords",
+      "rank": "Knight"
+    },
+    {
+      "id": "RWS-62",
+      "zh": "宝剑王后",
+      "en": "Queen of Swords",
+      "arcana": "Minor",
+      "suit": "Swords",
+      "rank": "Queen"
+    },
+    {
+      "id": "RWS-63",
+      "zh": "宝剑国王",
+      "en": "King of Swords",
+      "arcana": "Minor",
+      "suit": "Swords",
+      "rank": "King"
+    },
+    {
+      "id": "RWS-64",
+      "zh": "星币王牌",
+      "en": "Ace of Pentacles",
+      "arcana": "Minor",
+      "suit": "Pentacles",
+      "rank": "Ace"
+    },
+    {
+      "id": "RWS-65",
+      "zh": "星币二",
+      "en": "Two of Pentacles",
+      "arcana": "Minor",
+      "suit": "Pentacles",
+      "rank": "Two"
+    },
+    {
+      "id": "RWS-66",
+      "zh": "星币三",
+      "en": "Three of Pentacles",
+      "arcana": "Minor",
+      "suit": "Pentacles",
+      "rank": "Three"
+    },
+    {
+      "id": "RWS-67",
+      "zh": "星币四",
+      "en": "Four of Pentacles",
+      "arcana": "Minor",
+      "suit": "Pentacles",
+      "rank": "Four"
+    },
+    {
+      "id": "RWS-68",
+      "zh": "星币五",
+      "en": "Five of Pentacles",
+      "arcana": "Minor",
+      "suit": "Pentacles",
+      "rank": "Five"
+    },
+    {
+      "id": "RWS-69",
+      "zh": "星币六",
+      "en": "Six of Pentacles",
+      "arcana": "Minor",
+      "suit": "Pentacles",
+      "rank": "Six"
+    },
+    {
+      "id": "RWS-70",
+      "zh": "星币七",
+      "en": "Seven of Pentacles",
+      "arcana": "Minor",
+      "suit": "Pentacles",
+      "rank": "Seven"
+    },
+    {
+      "id": "RWS-71",
+      "zh": "星币八",
+      "en": "Eight of Pentacles",
+      "arcana": "Minor",
+      "suit": "Pentacles",
+      "rank": "Eight"
+    },
+    {
+      "id": "RWS-72",
+      "zh": "星币九",
+      "en": "Nine of Pentacles",
+      "arcana": "Minor",
+      "suit": "Pentacles",
+      "rank": "Nine"
+    },
+    {
+      "id": "RWS-73",
+      "zh": "星币十",
+      "en": "Ten of Pentacles",
+      "arcana": "Minor",
+      "suit": "Pentacles",
+      "rank": "Ten"
+    },
+    {
+      "id": "RWS-74",
+      "zh": "星币侍从",
+      "en": "Page of Pentacles",
+      "arcana": "Minor",
+      "suit": "Pentacles",
+      "rank": "Page"
+    },
+    {
+      "id": "RWS-75",
+      "zh": "星币骑士",
+      "en": "Knight of Pentacles",
+      "arcana": "Minor",
+      "suit": "Pentacles",
+      "rank": "Knight"
+    },
+    {
+      "id": "RWS-76",
+      "zh": "星币王后",
+      "en": "Queen of Pentacles",
+      "arcana": "Minor",
+      "suit": "Pentacles",
+      "rank": "Queen"
+    },
+    {
+      "id": "RWS-77",
+      "zh": "星币国王",
+      "en": "King of Pentacles",
+      "arcana": "Minor",
+      "suit": "Pentacles",
+      "rank": "King"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "device": "MacBook (local host), Chrome headless, viewport 1440x900",
+  "runs": [
+    {
+      "name": "desktop",
+      "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M2 Max, Unspecified Version)",
+      "perf": {
+        "fps": 60.0997506234414,
+        "p95": 16.800000000000182,
+        "max": 16.800000000000182,
+        "start": 3488.5,
+        "end": 7498.5,
+        "frames": 241
+      },
+      "perfOpen": {
+        "fps": 60.13089266161152,
+        "frames": 181
+      },
+      "mem": {
+        "heap": 21047165,
+        "dom": 107
+      },
+      "state": {
+        "ritual": "SELECTING",
+        "stage": "open",
+        "revealed": false
+      }
+    },
+    {
+      "name": "mobile",
+      "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M2 Max, Unspecified Version)",
+      "perf": {
+        "fps": 60.10274826674647,
+        "p95": 16.700000000000728,
+        "max": 16.800000000000182,
+        "start": 3501,
+        "end": 7510.8,
+        "frames": 241
+      },
+      "perfOpen": {
+        "fps": 60.32126907951742,
+        "frames": 181
+      },
+      "mem": {
+        "heap": 7686252,
+        "dom": 107
+      },
+      "state": {
+        "ritual": "SELECTING",
+        "stage": "open",
+        "revealed": false
+      }
+    }
+  ]
+}

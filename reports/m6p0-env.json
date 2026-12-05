@@ -1,0 +1,47 @@
+{
+  "generated_at": "2026-12-04T19:05:00+08:00",
+  "os": "macOS 27.0.1 (26A434)",
+  "arch": "arm64",
+  "chip": "Apple M2 Max",
+  "cpu_cores": 12,
+  "memory_gb": 32,
+  "metal": "Metal 4",
+  "ollama": {
+    "installed": false,
+    "version": null,
+    "binary": null,
+    "port_11434": false,
+    "service_running": false
+  },
+  "lmstudio": {
+    "app_found": false,
+    "cli_found": false,
+    "port_1234": false
+  },
+  "local_models_found": 0,
+  "gateway": {
+    "url": "http://127.0.0.1:5196",
+    "health_ok": false,
+    "allow_cloud": false,
+    "providers": {
+      "mock": true,
+      "deepseek": false,
+      "openai": false,
+      "anthropic": false,
+      "ollama": false,
+      "lmstudio": false
+    },
+    "note": "stopped before pilot"
+  },
+  "api_keys_read": false,
+  "models_downloaded": false,
+  "cloud_calls": 0,
+  "local_model_calls": 0,
+  "status": "LOCAL_PILOT_BLOCKED",
+  "model_pull": {
+    "requested": "qwen2.5:14b-instruct-q4_K_M",
+    "status": "DELETED",
+    "reason": "Removed at user request after incomplete download"
+  },
+  "model_status": "INCOMPLETE_STOPPED"
+}

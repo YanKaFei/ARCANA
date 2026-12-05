@@ -1,0 +1,30 @@
+{
+  "errors": [],
+  "journalCollect": "已收入收藏 · 取消",
+  "deckCollect": "已收入收藏室。",
+  "initial": {
+    "rows": 2,
+    "count": "2 件馆藏 · 陈列"
+  },
+  "topics": [
+    "全部馆藏",
+    "专题 A",
+    "专题 B"
+  ],
+  "topicChecks": [
+    true,
+    true
+  ],
+  "topicsAfterDelete": [
+    "全部馆藏",
+    "专题 B"
+  ],
+  "afterRemove": {
+    "rows": 1
+  },
+  "journalAfterRemove": {
+    "rows": 1,
+    "exists": true
+  },
+  "pass": true
+}

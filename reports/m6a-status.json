@@ -1,0 +1,12 @@
+{
+  "stage": "M6-A",
+  "atlas_head_at_audit_end": "8c9f70e",
+  "candidate_snapshot": "atlas-8c9f70e",
+  "published_snapshot": "7c4fc15",
+  "published_candidate": false,
+  "c1c4": {"total": 102, "C1": 102, "C2_partial": 102, "C3_exact": 92, "C3_partial": 10, "C4": 0, "human": 0},
+  "real_ai": "BLOCKED",
+  "real_calls": 0,
+  "human_uat": "PENDING",
+  "gateway": {"origin_denied": true, "evidence_gate": true}
+}

@@ -1,0 +1,7 @@
+{
+  "seeded": 1000,
+  "exportMs": 103,
+  "size": 1450720,
+  "health": "检查范围：档案、事实哈希、卡牌/朝向、Session、注记/反思、收藏、专题、关系、比较、权利/快照。只读，不自动修复。\n\n无关键阻断 · 共 1000 项 · critical 0\n\nWARNING原始事实哈希不匹配 ARC-E-0\narchive-facts-hash\nWARNING原始事实哈希不匹配 ARC-E-1\narchive-facts-hash",
+  "pass": true
+}

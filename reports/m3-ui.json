@@ -1,0 +1,34 @@
+[
+  {
+    "url": "http://127.0.0.1:5180/atlas.html",
+    "cards": 78,
+    "stats": [
+      "78\n张 RWS 牌 / 知识映射",
+      "5\n张 L3 深度档案",
+      "22\n张 PART II 机器翻译",
+      "0\n张人工审校"
+    ],
+    "snapshot": "本地知识快照 7c4fc15 · 1227 条记录 · 78 张 RWS 牌。Atlas 更新不静默替换。",
+    "sw": 1440,
+    "iw": 1440,
+    "errors": []
+  },
+  {
+    "url": "http://127.0.0.1:5180/oracle.html?demo=1",
+    "cards": 3,
+    "evidence": "READING EVIDENCE PACKET · REP-D9F731F7\n快照 7c4fc15 · 牌 3 · 原典段落 5 · 符号 6 · 关系 3 · 缺口 4 · 未解决 1\n权利：PUBLIC_DOMAIN_VERIFIED\n",
+    "snapshot": "知识快照 7c4fc15 · 1227 条记录 · 764 条关系；Atlas 更新不会静默替换本会话。",
+    "sw": 1440,
+    "iw": 1440,
+    "errors": []
+  },
+  {
+    "url": "http://127.0.0.1:5180/lab/knowledge/",
+    "rows": 78,
+    "packet": "REP-cf51c2e4 · 1 牌 · 1 段落 · 2 缺口",
+    "sw": 1440,
+    "iw": 1440,
+    "hits": 10,
+    "errors": []
+  }
+]

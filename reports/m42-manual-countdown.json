@@ -1,0 +1,13 @@
+{
+  "countdownVisible": true,
+  "after": {
+    "countdown": false,
+    "enter": true,
+    "flipped": 3
+  },
+  "reading": {
+    "url": "http://127.0.0.1:5180/oracle.html?reading=1",
+    "cards": 3
+  },
+  "pass": true
+}

@@ -1,0 +1,26 @@
+{
+  "sealed": {
+    "body": "limen home-b sealed",
+    "state": "SEALED",
+    "fallback": true
+  },
+  "table": {
+    "phase": "shuffle",
+    "body": "limen home-b table fast"
+  },
+  "spread": {
+    "phase": "spread",
+    "frieze": 78
+  },
+  "picked": {
+    "phase": "reveal",
+    "picked": 3,
+    "countdown": false
+  },
+  "reading": {
+    "url": "http://127.0.0.1:5180/oracle.html?reading=1",
+    "cards": 3
+  },
+  "pass": true,
+  "errors": []
+}

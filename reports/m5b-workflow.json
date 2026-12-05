@@ -1,0 +1,35 @@
+{
+  "errors": [],
+  "saved": {
+    "journalHref": "http://127.0.0.1:5180/journal.html?archive=ARC-20261203-7C0F8006"
+  },
+  "journal": {
+    "rows": 1,
+    "title": "工作测试手记",
+    "note": "初始手记。",
+    "hasPrivate": false,
+    "reflection": true,
+    "reload": {
+      "rows": 1,
+      "note": "初始手记。",
+      "reflection": true
+    }
+  },
+  "export": {
+    "records": 1,
+    "question": null,
+    "question_saved": false,
+    "hasPrivate": false,
+    "md": "---\narcana_archive_id: ARC-20261203-7C0F8006\nsession_id: reading-2463943209\ncreated_at: 2026-12-03T23:49:19.660Z\nspread: three\nspread_version: 1.0.0\nknowledge_snapshot: 7c4fc15\nmethodology: M4.1\ntags: [测试, 夜]\nfavorite: false\n---\n\n# 工作测试手记\n\n> 问题未保存。\n\n## 原始事实\n\n- 牌组：rws-1909\n- 传统：rider-waite-smith\n- 牌阵：三牌阵 / 1.0.0\n- 种子：2463943209\n\n## 牌面\n\n- 正义 · 来临 · 逆位\n- 恶魔 · 所问 · 逆位\n- 星币王牌 · 未显 · 正位\n\n## 个人手记\n\n（无）\n\n## 后续反思\n\n### 2026-12-03T23:49:22.127Z\n\n第二次阅读。\n\n## 文献与版本\n\n- 知识快照：7c4fc15\n- 方法论：M4.1\n- facts_hash：09bf251dc938660b9325ab706ac29d1e32f4baaf84eba8b056ead2a8bb254e4d\n"
+  },
+  "afterDelete": {
+    "empty": true,
+    "rows": 0
+  },
+  "empty": {
+    "empty": true,
+    "layout": true,
+    "text": "你的手记尚未写下第一枚象征。"
+  },
+  "pass": true
+}

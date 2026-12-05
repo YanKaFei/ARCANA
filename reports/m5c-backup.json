@@ -1,0 +1,22 @@
+{
+  "version": "1.1.0",
+  "before": {
+    "collections": 1,
+    "topics": 1
+  },
+  "afterRemove": 0,
+  "afterTopic": 0,
+  "restored": {
+    "collections": 1,
+    "topics": 1
+  },
+  "accepted": 0,
+  "collectionsInEnv": 1,
+  "topicsInEnv": 1,
+  "oldAccepted": {
+    "ok": true,
+    "accepted": 0
+  },
+  "malicious": true,
+  "pass": true
+}

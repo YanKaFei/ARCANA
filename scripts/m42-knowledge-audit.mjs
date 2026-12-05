@@ -1,0 +1,23 @@
+import fs from 'node:fs'; import Ajv from 'ajv'; import addFormats from 'ajv-formats';
+import deck from '../data/deck.rws.json' with { type: 'json' };
+import { SPREADS } from '../src/ritual/deck.js';
+import { createDeckSession, remainingDrawIds, pickCards } from '../src/ritual/session.js';
+import { buildEvidencePacket } from '../src/knowledge/evidence.js';
+const read=p=>JSON.parse(fs.readFileSync(p,'utf8'));
+const manifest=read('data/knowledge/indexes/current/manifest.json');
+const records=read('data/knowledge/indexes/current/records.json').records;
+const cards=read('data/knowledge/indexes/current/cards.json').cards;
+const relations=read('data/knowledge/indexes/current/relations.json').relations;
+const court=read('data/knowledge/indexes/current/court-audit.json');
+const rsch=records.find(r=>r.id==='RSCH-0123');
+const waiteCards=cards.filter(c=>c.waite_part_iii?.translation_record==='RSCH-0123');
+const support=waiteCards.map(c=>{const q=(c.waite_part_iii?.quote||'').replace(/\s+/g,' ').trim().slice(0,50);const t=(c.waite_part_iii?.translation||'').replace(/\s+/g,' ').trim().slice(0,50);const body=(rsch?.body_public||'').replace(/\s+/g,' ');const matches=records.filter(r=>r.type==='Research'&&(r.body_public||'').replace(/\s+/g,' ').includes(q)).map(r=>r.id);return {card_id:c.card_id,locator:c.waite_part_iii?.locator,quote_found:Boolean(q&&body.includes(q)),translation_found:Boolean(t&&body.includes(t)),matching_records:matches,status:c.waite_part_iii?.translation_status};});
+const sourceCount=records.filter(r=>r.type==='SourceDocument').length;
+const bookT=cards.map(c=>c.book_t).filter(Boolean);
+const bookTPresent=bookT.filter(b=>b.present).length;const bookTTranslated=bookT.filter(b=>b.translation_status||b.translation||b.zh).length;
+const accepted=relations.filter(r=>r.status==='accepted').length,proposed=relations.filter(r=>r.status==='proposed').length,derived=relations.filter(r=>r.status==='derived').length;
+const ajv=new Ajv({strict:false,allErrors:true});addFormats(ajv);ajv.addSchema(read('data/knowledge/schemas/reading-evidence-packet.schema.json'),'packet');const validate=ajv.getSchema('packet');const packets=[];
+for(const s of Object.values(SPREADS)){const sess=createDeckSession(deck.cards,s.spread_id,{seed:84000+s.count,specimen:false,mode:'random',question:'知识审计'});const p=pickCards(sess,remainingDrawIds(sess,[]));p.session_status='revealed';const packet=buildEvidencePacket(p);const ok=validate(packet);packets.push({spread:s.spread_id,cards:packet.card_evidence.length,passages:packet.source_passages.length,schema:!!ok,relation_statuses:[...new Set(packet.relation_evidence.map(r=>r.status))]});}
+const rights=records.reduce((a,r)=>(a[r.rights_status]=(a[r.rights_status]||0)+1,a),{});
+const out={generated_at:new Date().toISOString(),snapshot:{id:manifest.snapshot_id,commit:manifest.atlas_commit,records:manifest.record_count,source_count_manifest:manifest.source_count,source_records:sourceCount,atlas_report_source_count:151,note:'M66 report says 151; compiler/public record type Source is 152; discrepancy preserved.'},waite:{cards_with_rsch0123:waiteCards.length,support: support.length?support:[] ,all_quote_found:support.every(x=>x.quote_found),all_translation_found:support.every(x=>x.translation_found),label:manifest.coverage.waite_part_iii,status_note:'RSCH-0123 is machine_draft; locator updates do not make it human-reviewed.'},book_t:{cards_present:bookTPresent,translated_cards:bookTTranslated,status:'0/7 batches translated (M66); 78 cards have extraction/attribution only'},relations:{accepted,proposed,derived,packet_statuses:[...new Set(packets.flatMap(p=>p.relation_statuses))],policy:'proposed is not accepted'},court:{total:court.length,candidates:court.filter(c=>c.current_status==='candidate_unresolved').length},rights,packets:{total:packets.length,pass:packets.filter(p=>p.schema).length},gaps:[{id:'KB-01',task:'Reconcile Atlas M66 151 vs manifest 152 Source counts',severity:'medium'},{id:'KB-02',task:'Translate Book T 7 batches; do not call extraction translation',severity:'high'},{id:'KB-03',task:'Human review 0/78; image observation 3/78; L4 0',severity:'high'},{id:'KB-04',task:'Resolve 23 wikilinks and 16 court candidates',severity:'medium'},{id:'KB-05',task:'Paragraph-level audit of Waite 18 sections / 178 units',severity:'medium'}]};
+fs.writeFileSync('reports/m42-knowledge-audit.json',JSON.stringify(out,null,2));console.log(JSON.stringify(out,null,2));

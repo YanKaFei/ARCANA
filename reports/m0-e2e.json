@@ -1,0 +1,62 @@
+{
+  "started": "2026-11-28T09:38:12.039Z",
+  "chromium": "system Chrome",
+  "checks": [
+    {
+      "name": "webgl context",
+      "pass": true,
+      "detail": "WebGL2 on Chromium/SwiftShader"
+    },
+    {
+      "name": "loaded without fallback",
+      "pass": true
+    },
+    {
+      "name": "gesture commits above threshold",
+      "pass": true,
+      "detail": "progress=0.638"
+    },
+    {
+      "name": "opening reaches selecting",
+      "pass": true,
+      "detail": "{\"ritual\":\"SELECTING\",\"stage\":\"open\",\"revealed\":false}"
+    },
+    {
+      "name": "reveal button enabled",
+      "pass": true
+    },
+    {
+      "name": "three distinct cards revealed",
+      "pass": true,
+      "detail": "{\"ritual\":\"READING\",\"stage\":\"revealed\",\"revealed\":true,\"cards\":[{\"id\":\"RWS-00\",\"ori\":\"upright\",\"flip\":1,\"revealed\":true},{\"id\":\"RWS-12\",\"ori\":\"upright\",\"flip\":1,\"revealed\":true},{\"id\":\"RWS-40\",\"ori\":\"upright\",\"flip\":1,\"revealed\":true}],\"rail\":3}"
+    },
+    {
+      "name": "ritual reaches READING",
+      "pass": true,
+      "detail": "{\"ritual\":\"READING\",\"stage\":\"revealed\"}"
+    },
+    {
+      "name": "mobile tap workflow completes",
+      "pass": true,
+      "detail": "{\"ritual\":\"READING\",\"stage\":\"revealed\",\"revealed\":true}"
+    },
+    {
+      "name": "mobile has no horizontal overflow",
+      "pass": true,
+      "detail": "390/390"
+    },
+    {
+      "name": "reduced-motion path initialises",
+      "pass": true,
+      "detail": "{\"state\":{\"ritual\":\"SEALED\",\"stage\":\"sealed\",\"revealed\":false},\"reduced\":true,\"loaded\":true}"
+    },
+    {
+      "name": "no-WebGL fallback offers a full 2D path",
+      "pass": true,
+      "detail": "{\"noWebgl\":true,\"button\":true,\"hidden\":false}"
+    }
+  ],
+  "console": [],
+  "finished": "2026-11-28T09:39:00.181Z",
+  "pass": true
+}

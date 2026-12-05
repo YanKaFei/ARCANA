@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0.0",
+  "defects": [
+    {
+      "defect_id": "DEF-001",
+      "card_id": "RWS-40",
+      "part": "waite_part_iii",
+      "severity": "P2",
+      "status": "PARAPHRASE_REVIEW",
+      "previous_classification": "M6-A2 MISATTRIBUTED (retracted after M6-A3 recheck)",
+      "original_quote": "A card of loss, but something remains over; three taken, two left; inheritance/transmission, not as expected. Reversed: news, alliances, return, false projects.",
+      "correct_locator": "Cups Five / 圣杯五 · Waite Part III",
+      "correct_excerpt": "It is a card of loss, but something remains over; three have been taken, but two are left; it is a card of inheritance, patrimony, transmission, but not corresponding to expectations.",
+      "reason": "The displayed text is an abridged/paraphrased rendering of the actual Part III Cups Five entry; it is not a Part II misattribution. The Part III sentence exists, but the stored quote is not verbatim.",
+      "display_policy": "show original with PARAPHRASE_REVIEW notice; never label it verbatim",
+      "ai_policy": "source-study denied; traditional reading only with uncertainty; must not be cited as verbatim",
+      "atlas_task": "ATLAS-M6-A3-001: normalize RWS-40 Part III quote to verbatim or add explicit paraphrase flag; preserve old field.",
+      "original_field_preserved": true,
+      "production_snapshot": "7c4fc15"
+    }
+  ]
+}

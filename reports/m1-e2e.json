@@ -1,0 +1,127 @@
+{
+  "started": "2026-11-29T10:36:04.338Z",
+  "checks": [
+    {
+      "name": "M1 intro loads",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "no WebGL fallback in Chromium",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "inquiry seals the question",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "opening reaches shuffle table",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "shuffle advances to cut",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "78 face-down cards + 3 spread positions",
+      "pass": true,
+      "detail": "{\"frieze\":78,\"slots\":3,\"spread\":\"三牌阵 · 03\",\"scrollW\":1440,\"innerW\":1440}"
+    },
+    {
+      "name": "three distinct cards picked, no redraw",
+      "pass": true,
+      "detail": "[\"RWS-00\",\"RWS-12\",\"RWS-40\"]"
+    },
+    {
+      "name": "all selected cards flip and enter reading becomes available",
+      "pass": true,
+      "detail": "{\"ritual\":\"SPREAD\",\"table\":\"reveal\",\"picked\":[\"RWS-00\",\"RWS-12\",\"RWS-40\"],\"revealed\":true,\"flipped\":3,\"enter\":true}"
+    },
+    {
+      "name": "A→B transition preserves card identities and question",
+      "pass": true,
+      "detail": "{\"url\":\"http://127.0.0.1:5180/oracle.html?reading=1\",\"kicker\":\"释读 · 演示证据 · M3\",\"query\":\"What is the next honest move in my work?\",\"cards\":[\"愚者\",\"倒吊人\",\"圣杯五\"],\"bg\":\"rgba(0, 0, 0, 0)\",\"from\":false,\"curtain\":\"matrix(1, 0, 0, 1, 0, -898.759)\"}"
+    },
+    {
+      "name": "B space uses the parchment folio surface",
+      "pass": true,
+      "detail": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "name": "no console errors in full desktop flow",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "normal-mode riffle actually changes card order",
+      "pass": true,
+      "detail": "RWS-06,RWS-29,RWS-48 → RWS-22,RWS-06,RWS-29"
+    },
+    {
+      "name": "gesture shuffle reaches cut",
+      "pass": true,
+      "detail": "CUTTING"
+    },
+    {
+      "name": "gesture cut reaches spread",
+      "pass": true,
+      "detail": "SELECTING"
+    },
+    {
+      "name": "mobile 390px completes the ritual",
+      "pass": true,
+      "detail": "{\"ritual\":\"SPREAD\",\"table\":\"reveal\",\"picked\":[\"RWS-00\",\"RWS-12\",\"RWS-40\"],\"revealed\":true}"
+    },
+    {
+      "name": "mobile has no horizontal overflow",
+      "pass": true,
+      "detail": "390/390"
+    },
+    {
+      "name": "mobile actions remain in viewport",
+      "pass": true,
+      "detail": "832"
+    },
+    {
+      "name": "reduced-motion initialises",
+      "pass": true,
+      "detail": "{\"reduced\":true,\"loaded\":true}"
+    },
+    {
+      "name": "material lab renders six plates and six controls",
+      "pass": true,
+      "detail": "{\"plates\":6,\"mat\":\"lab-card mat-etching\",\"controls\":7}"
+    },
+    {
+      "name": "material switch and card back work",
+      "pass": true,
+      "detail": "lab-card mat-gold backOpacity=1"
+    },
+    {
+      "name": "lab console clean",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "Atlas renders 78 cards",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Atlas B drawer opens with a source extract",
+      "pass": true,
+      "detail": "{\"open\":true,\"quote\":\"“Folly, mania, extravagance, intoxicatio\",\"title\":\"愚者\",\"bg\":\"rgb(237, 227, 207)\"}"
+    },
+    {
+      "name": "Atlas console clean",
+      "pass": true,
+      "detail": "[]"
+    }
+  ],
+  "errors": [],
+  "pass": true
+}

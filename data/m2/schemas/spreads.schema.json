@@ -1,0 +1,11 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://arcana.local/schemas/spreads.schema.json",
+  "title": "Spread catalogue",
+  "type": "object",
+  "required": ["schema_version","spreads"],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "spreads": {"type": "array", "minItems": 12, "items": {"$ref": "spread.schema.json"}}
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "pass": true,
+  "checks": [
+    {
+      "case": "single-card",
+      "ok": true,
+      "errors": [],
+      "cards": 1,
+      "passages": 1,
+      "gaps": 2
+    },
+    {
+      "case": "three-card",
+      "ok": true,
+      "errors": [],
+      "cards": 3,
+      "passages": 3,
+      "gaps": 6
+    },
+    {
+      "case": "five-card",
+      "ok": true,
+      "errors": [],
+      "cards": 5,
+      "passages": 6,
+      "gaps": 10
+    },
+    {
+      "case": "celtic-ten",
+      "ok": true,
+      "errors": [],
+      "cards": 10,
+      "passages": 12,
+      "gaps": 20
+    },
+    {
+      "case": "year-twelve",
+      "ok": true,
+      "errors": [],
+      "cards": 12,
+      "passages": 14,
+      "gaps": 24
+    },
+    {
+      "case": "snapshot",
+      "ok": true,
+      "errors": [],
+      "record_count": 1227
+    }
+  ]
+}

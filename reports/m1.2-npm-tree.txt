@@ -1,0 +1,6 @@
+arcana@0.1.0 /Users/coffee/Desktop/ARCANA
+├── playwright@1.55.0
+├── puppeteer-core@23.11.1
+├── three@0.187.0
+└── vite@7.3.8
+

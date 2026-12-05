@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://arcana.local/m6/evidence-level.schema.json",
+  "title": "ARCANA Knowledge Evidence Level",
+  "type": "object",
+  "required": ["level"],
+  "properties": {
+    "level": {"enum": ["SOURCE_VERIFIED","LOCATOR_VERIFIED","QUOTE_VERIFIED","SEMANTIC_SUPPORTED","HUMAN_REVIEWED","PARTIAL","UNVERIFIED","CONFLICTED","RESTRICTED"]},
+    "human_reviewed": {"type": "boolean"},
+    "note": {"type": "string"}
+  },
+  "additionalProperties": false
+}

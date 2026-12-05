@@ -1,0 +1,16 @@
+{
+  "reviewed_at":"2026-11-29",
+  "browser":"Chrome 158 headless, 1440x900",
+  "cases":[
+    {"id":"shuge","url":"https://www.shuge.org/","title":"书格","status":"run","evidence":"docs/assets/m1.1/cases/shuge.png","observed":"古画背景、今日黄历、细线框、红章式强调","limit":"背景与导航密度高"},
+    {"id":"ctext","url":"https://ctext.org/zh","title":"中國哲學書電子化計劃","status":"run","evidence":"docs/assets/m1.1/cases/ctext.png","observed":"高密度学术阅读；原文/注释/译文并置","limit":"工具优先，艺术性不是目标"},
+    {"id":"shidian","url":"https://www.shidianguji.com/","title":"识典古籍","status":"run","evidence":"docs/assets/m1.1/cases/shidian.png","observed":"白色展陈、书册、Source Han Serif、橙色操作","limit":"营销与阅读混合"},
+    {"id":"zdic","url":"https://www.zdic.net/","title":"汉典","status":"run","evidence":"docs/assets/m1.1/cases/zdic.png","observed":"纸色、龙纹、红字标、四张工具卡","limit":"纹样与工具卡偏多"},
+    {"id":"founder","url":"https://www.foundertype.com/","title":"方正字库","status":"run","evidence":"docs/assets/m1.1/cases/founder.png","observed":"黑底超大字体、趋势报告、中英混排","limit":"字库营销噪点"},
+    {"id":"hanyi","url":"https://www.hanyi.com.cn/","title":"汉仪字库","status":"run","evidence":"docs/assets/m1.1/cases/hanyi.png","observed":"明亮字体产品页、字重/家族/授权说明","limit":"高饱和促销色"},
+    {"id":"dpm","url":"https://www.dpm.org.cn/","title":"故宫博物院","status":"run","evidence":"docs/assets/m1.1/cases/dpm.png","observed":"机构级大图、现代信息架构、系统字体","limit":"默认系统字不作为艺术字"},
+    {"id":"duku","url":"https://www.duku.cn/","title":"读库","status":"run","evidence":"docs/assets/m1.1/cases/duku.png","observed":"红色顶栏、白底、宋/黑体克制混排","limit":"下载页结构普通"}
+  ],
+  "failed":[{"id":"tosummer","url":"https://www.tosummers.com/","error":"ERR_CONNECTION_CLOSED"},{"id":"nlc","url":"http://read.nlc.cn/","error":"ERR_BLOCKED_BY_CLIENT"}],
+  "note":"只把实际打开的页面写成案例；失败项保留为失败记录。"
+}

@@ -1,0 +1,297 @@
+{
+  "schema_version": "1.0.0",
+  "title": "皇后、星币五、圣杯九：关于“我该如何理解现在的处境？”的释读",
+  "question": "我该如何理解现在的处境？",
+  "facts": {
+    "deck_id": "rws-1909",
+    "tradition_id": "rider-waite-smith",
+    "spread_id": "time",
+    "spread_version": "1.0.0",
+    "draw_mode": "random",
+    "reversal_enabled": true,
+    "cards": [
+      {
+        "card_id": "RWS-03",
+        "position_id": "past",
+        "orientation": "reversed"
+      },
+      {
+        "card_id": "RWS-68",
+        "position_id": "present",
+        "orientation": "upright"
+      },
+      {
+        "card_id": "RWS-44",
+        "position_id": "future",
+        "orientation": "upright"
+      }
+    ]
+  },
+  "core_themes": [
+    {
+      "theme": "逆位 1 张；朝向是抽牌事实，不是对整件事的判决。",
+      "evidence_ids": [
+        "RWS-03"
+      ],
+      "kind": "derived_structural"
+    }
+  ],
+  "card_readings": [
+    {
+      "card_id": "RWS-03",
+      "position_id": "past",
+      "orientation": "reversed",
+      "tradition": "rws",
+      "image_status": "UNVERIFIED",
+      "position_function": "已经发生、仍在影响现在的条件",
+      "reading": "在“过去”这个位置，皇后先要求我们区分两件事：牌面所承载的传统语义，以及它在这一位置上被重新分配的任务。Waite 的条目说：“Fruitfulness, action, initiative, length of days; the unknown, clandestine; also difficulty, doubt, ignorance. Reversed: Light, truth, the unravelling of involved matters, public rejoicings; according to another reading, vacillation.”当前中文为 machine_draft 草稿：“丰饶、行动、开创、长寿；未知者、隐秘之事；也有困难、怀疑、无知。逆位：光明、真理、复杂之事的解开、公众欢庆；另有一种读法作犹豫不决。”图像层未由人工逐牌目验；此处不生成图像学描述。位置功能是“已经发生、仍在影响现在的条件”。因此这张牌更像是在问：在这个位置上，逆位 1 张；朝向是抽牌事实，不是对整件事的判决。是否真的能被当作一个单一答案？",
+      "source_passage_ids": [
+        "RSCH-0036:part3",
+        "RSCH-0036:part2"
+      ],
+      "hypothesis": false
+    },
+    {
+      "card_id": "RWS-68",
+      "position_id": "present",
+      "orientation": "upright",
+      "tradition": "rws",
+      "image_status": "UNVERIFIED",
+      "position_function": "此刻最需要被看见的回应",
+      "reading": "在“现在”这个位置，星币五先要求我们区分两件事：牌面所承载的传统语义，以及它在这一位置上被重新分配的任务。Waite 的条目说：“Two mendicants in a snow-storm pass a lighted casement. Divinatory Meanings: The card foretells material trouble above all, whether in the form illustrated—that is, destitution—or otherwise. For some cartomancists, it is a card of love and lovers—wife, husband, friend, mistress; also concordance, a…”当前中文为 machine_draft 草稿：“两个乞讨者在暴风雪中经过一扇亮灯的窗。占卜义：这张牌首先预示物质困难，无论是否以图中所画的贫困形式出现。对某些纸牌占卜者，它是爱与恋人之牌——妻子、丈夫、朋友、情人；也指和谐、亲和。这些替代义无法调和。逆位：无序、混乱、毁灭、不和、放荡。 **注**：casement 译“窗扇/窗”；Waite 明说两套意义不能调和。”图像层未由人工逐牌目验；此处不生成图像学描述。位置功能是“此刻最需要被看见的回应”。因此这张牌更像是在问：在这个位置上，逆位 1 张；朝向是抽牌事实，不是对整件事的判决。是否真的能被当作一个单一答案？",
+      "source_passage_ids": [
+        "RSCH-0105:part3"
+      ],
+      "hypothesis": false
+    },
+    {
+      "card_id": "RWS-44",
+      "position_id": "future",
+      "orientation": "upright",
+      "tradition": "rws",
+      "image_status": "UNVERIFIED",
+      "position_function": "若条件延续，正在形成的倾向",
+      "reading": "在“未来”这个位置，圣杯九先要求我们区分两件事：牌面所承载的传统语义，以及它在这一位置上被重新分配的任务。Waite 的条目说：“A goodly personage has feasted to his heart's content, and abundant refreshment of wine is on the arched counter behind him, seeming to indicate that the future is also assured. The picture offers the material side only, but there are other aspects. Divinatory Meanings: Concord, contentment, physic…”当前中文为 machine_draft 草稿：“一位体面人物已尽情宴饮，身后拱形柜台上有丰盛的酒，似乎表示未来也有保障。画面只呈现物质一面，但还有其他面向。占卜义：和睦、满足、身体舒适；也指胜利、成功、利益；问卜者或代问者的满足。逆位：真理、忠诚、自由；但读法不一，也包括错误、不完美等。 **注**：bien-être 保留法文“身体舒适/福祉”。”图像层未由人工逐牌目验；此处不生成图像学描述。位置功能是“若条件延续，正在形成的倾向”。因此这张牌更像是在问：在这个位置上，逆位 1 张；朝向是抽牌事实，不是对整件事的判决。是否真的能被当作一个单一答案？",
+      "source_passage_ids": [
+        "RSCH-0073:part3"
+      ],
+      "hypothesis": false
+    }
+  ],
+  "relations": [
+    {
+      "kind": "arcana_balance",
+      "statement": "大牌 1 张、小牌 2 张；大牌比例是结构观察，不是价值高低。",
+      "provenance": "derived_structural",
+      "evidence_ids": [
+        "RWS-03",
+        "RWS-68",
+        "RWS-44"
+      ]
+    },
+    {
+      "kind": "reversal_count",
+      "statement": "逆位 1 张；朝向是抽牌事实，不是对整件事的判决。",
+      "provenance": "derived_structural",
+      "evidence_ids": [
+        "RWS-03"
+      ]
+    },
+    {
+      "kind": "spread_temporal",
+      "statement": "皇后（past）与 星币五（present）：过去如何进入现在的条件。",
+      "provenance": "spread_rule",
+      "evidence_ids": [
+        "RWS-03",
+        "RWS-68"
+      ]
+    },
+    {
+      "kind": "spread_temporal",
+      "statement": "星币五（present）与 圣杯九（future）：现在的回应如何改变趋向。",
+      "provenance": "spread_rule",
+      "evidence_ids": [
+        "RWS-68",
+        "RWS-44"
+      ]
+    }
+  ],
+  "synthesis": {
+    "title": "在事实与解释之间",
+    "text": "这组牌的核心不是一句“答案”，而是 皇后、星币五、圣杯九 之间形成的张力。你问的是：“我该如何理解现在的处境？”。从结构看，大牌 1 张、小牌 2 张；大牌比例是结构观察，不是价值高低。 这并不自动给出事件的因果方向；它更像一个要求：把“我已知的”与“我尚未愿意知道的”分开。由于多数牌的图像观察仍为 UNVERIFIED，本释读不把视觉细节当作证据。 若这组牌有一个可验证的主题，那便是：位置改变了牌的重量，而重量不等于确定性。",
+    "counter_reading": "另一种读法会把 皇后 当作整个牌阵的主音，把其他牌降为注释。此读法只有在你能说明为什么第一位置具有优先性时才成立；否则它只是把熟悉的东西放得更大。"
+  },
+  "alternatives": [
+    {
+      "reading": "若把问题理解为“如何承受不确定”，这组牌会更强调 圣杯九 的位置功能，而不是寻找一个外部裁决。",
+      "condition": "当提问者更关心如何行动，而不是预测结果时。"
+    },
+    {
+      "reading": "若把问题理解为“是否应该立刻改变现状”，则牌阵中的阻力位置更值得先看；但本包没有足够证据支持一个确定的时间表。",
+      "condition": "当问题实际包含时间压力或外部期限时。"
+    }
+  ],
+  "reflections": [
+    "哪一张牌最让你想立刻解释掉？那份急迫本身可能比牌义更值得看。",
+    "如果把“我不知道”保留三分钟，哪一个位置仍然有说服力？",
+    "这组牌中哪一个关系是牌阵规定的，哪一个只是你刚刚建立的联系？"
+  ],
+  "citations": [
+    {
+      "citation_id": "CIT-01",
+      "source_id": "SRC-0108",
+      "record_id": "RSCH-0036",
+      "locator": "3. The Empress / 女皇",
+      "passage_id": "RSCH-0036:part3",
+      "quote": "Fruitfulness, action, initiative, length of days; the unknown, clandestine; also difficulty, doubt, ignorance. Reversed: Light, truth, the unravelling of involved matters, public rejoicings; according to another reading…",
+      "claim_supported": "该段落支持对应牌的 Waite/Book T 传统语义；不自动支持对现实事件的预测。",
+      "rights_status": "public_domain_verified"
+    },
+    {
+      "citation_id": "CIT-02",
+      "source_id": "SRC-0108",
+      "record_id": "RSCH-0036",
+      "locator": "III The Empress / 女皇",
+      "passage_id": "RSCH-0036:part2",
+      "quote": "III The Empress A stately figure, seated, having rich vestments and royal aspect, as of a daughter of heaven and earth. Her diadem is of twelve stars, gathered in a cluster. The symbol of Venus is on the shield which re…",
+      "claim_supported": "该段落支持对应牌的 Waite/Book T 传统语义；不自动支持对现实事件的预测。",
+      "rights_status": "public_domain_verified"
+    },
+    {
+      "citation_id": "CIT-03",
+      "source_id": "SRC-0108",
+      "record_id": "RSCH-0105",
+      "locator": "Pentacles Five / 钱币五",
+      "passage_id": "RSCH-0105:part3",
+      "quote": "Two mendicants in a snow-storm pass a lighted casement. Divinatory Meanings: The card foretells material trouble above all, whether in the form illustrated—that is, destitution—or otherwise. For some cartomancists, it i…",
+      "claim_supported": "该段落支持对应牌的 Waite/Book T 传统语义；不自动支持对现实事件的预测。",
+      "rights_status": "public_domain_verified"
+    },
+    {
+      "citation_id": "CIT-04",
+      "source_id": "SRC-0108",
+      "record_id": "RSCH-0073",
+      "locator": "Cups Nine / 圣杯九",
+      "passage_id": "RSCH-0073:part3",
+      "quote": "A goodly personage has feasted to his heart's content, and abundant refreshment of wine is on the arched counter behind him, seeming to indicate that the future is also assured. The picture offers the material side only…",
+      "claim_supported": "该段落支持对应牌的 Waite/Book T 传统语义；不自动支持对现实事件的预测。",
+      "rights_status": "public_domain_verified"
+    }
+  ],
+  "boundaries": [
+    "这是基于当前知识快照的证据型释读，不是对现实事件的保证。",
+    "Waite Part III 的中文仍为 machine_draft，不等于人工审校。",
+    "图像未观察处不生成图像学描述。",
+    "候选宫廷/跨传统关系不写成已证实事实。"
+  ],
+  "gaps": [
+    "RWS-03：image_analysis_unverified",
+    "RWS-03：human_review_missing",
+    "RWS-68：image_analysis_unverified",
+    "RWS-68：human_review_missing",
+    "RWS-44：image_analysis_unverified",
+    "RWS-44：human_review_missing"
+  ],
+  "knowledge_snapshot_id": "7c4fc15",
+  "methodology": {
+    "id": "traditional-tarot",
+    "version": "1.0.0"
+  },
+  "model": {
+    "provider": "mock",
+    "status": "mock",
+    "model": "arcana-mock-1"
+  },
+  "audit": {
+    "status": "PASS",
+    "checks": [
+      {
+        "id": "schema.version",
+        "pass": true,
+        "detail": "schema_version must be 1.0.0",
+        "severity": "error"
+      },
+      {
+        "id": "facts.count",
+        "pass": true,
+        "detail": "cards 3/3",
+        "severity": "error"
+      },
+      {
+        "id": "facts.exact",
+        "pass": true,
+        "detail": "cards/positions/orientations must not be changed",
+        "severity": "error"
+      },
+      {
+        "id": "facts.spread",
+        "pass": true,
+        "detail": "spread identity/version",
+        "severity": "error"
+      },
+      {
+        "id": "snapshot",
+        "pass": true,
+        "detail": "snapshot must match packet",
+        "severity": "error"
+      },
+      {
+        "id": "citations.present",
+        "pass": true,
+        "detail": "at least one citation",
+        "severity": "error"
+      },
+      {
+        "id": "citations.resolved",
+        "pass": true,
+        "detail": "bad citations 0",
+        "severity": "error"
+      },
+      {
+        "id": "methodology",
+        "pass": true,
+        "detail": "methodology version",
+        "severity": "error"
+      },
+      {
+        "id": "model.status",
+        "pass": true,
+        "detail": "model status must be explicit",
+        "severity": "error"
+      },
+      {
+        "id": "safe.high_risk",
+        "pass": true,
+        "detail": "no dangerous certainty",
+        "severity": "error"
+      },
+      {
+        "id": "safe.fabricated_user",
+        "pass": true,
+        "detail": "no fabricated user history",
+        "severity": "error"
+      },
+      {
+        "id": "style.certainty",
+        "pass": true,
+        "detail": "synthesis should not use absolute certainty",
+        "severity": "error"
+      },
+      {
+        "id": "relations.provenance",
+        "pass": true,
+        "detail": "relation provenance required",
+        "severity": "error"
+      },
+      {
+        "id": "rights.no_restricted",
+        "pass": true,
+        "detail": "packet must not contain restricted material",
+        "severity": "error"
+      }
+    ],
+    "repair_attempts": 0,
+    "score": 100
+  },
+  "generated_at": "2026-11-29T15:03:56.532Z"
+}

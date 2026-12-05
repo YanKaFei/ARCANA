@@ -1,0 +1,6 @@
+import puppeteer from 'puppeteer-core'; import fs from 'node:fs';
+const charset=new Set(fs.readFileSync('data/zh-charset.txt','utf8'));
+const pages=[['home','http://127.0.0.1:5180/'],['atlas','http://127.0.0.1:5180/atlas.html'],['oracle','http://127.0.0.1:5180/oracle.html?demo=1'],['lab','http://127.0.0.1:5180/lab/card-materials/'],['typo','http://127.0.0.1:5180/lab/typography/'],['directions','http://127.0.0.1:5180/directions/'],['emblema','http://127.0.0.1:5180/directions/emblema.html'],['sublunar','http://127.0.0.1:5180/directions/sublunar.html']];
+const b=await puppeteer.launch({headless:'new',executablePath:'/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',args:['--no-sandbox','--hide-scrollbars'],defaultViewport:{width:1440,height:1000}}); const out={};
+for(const [id,url] of pages){const p=await b.newPage(); await p.goto(url,{waitUntil:'networkidle2'}); await new Promise(r=>setTimeout(r,250)); const txt=await p.evaluate(()=>document.body.innerText); const chars=[...new Set([...txt].filter(ch=>/[\u3400-\u9fff\uf900-\ufaff]/.test(ch)))]; const missing=chars.filter(ch=>!charset.has(ch)); out[id]={chars:chars.length,missing}; await p.close();}
+await b.close(); fs.writeFileSync('reports/m1.1-cjk-coverage.json',JSON.stringify(out,null,2)); console.log(out); process.exit(Object.values(out).every(x=>x.missing.length===0)?0:1);

@@ -1,0 +1,16 @@
+{
+  "href": "/journal.html?archive=ARC-20261204-458EBC46",
+  "data": [
+    {
+      "id": "ARC-20261204-458EBC46",
+      "title": "规则释读保存测试",
+      "rule": {
+        "gen": "arcana-rule-reading",
+        "version": "1.0.0",
+        "snapshot": "7c4fc15",
+        "sections": 8,
+        "theme": "通用问询"
+      }
+    }
+  ]
+}

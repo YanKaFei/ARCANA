@@ -1,0 +1,21 @@
+{
+  "atlas": {
+    "cards": 78,
+    "sw": 1280,
+    "iw": 1280,
+    "errors": []
+  },
+  "lab": {
+    "rows": 78,
+    "sw": 1280,
+    "iw": 1280,
+    "errors": []
+  },
+  "reading": {
+    "cards": 3,
+    "packet": true,
+    "sw": 1280,
+    "iw": 1280,
+    "errors": []
+  }
+}

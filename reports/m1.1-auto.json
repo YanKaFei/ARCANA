@@ -1,0 +1,110 @@
+{
+  "1974x870": {
+    "before": {
+      "autoVisible": true,
+      "label": "自动抽牌"
+    },
+    "after": {
+      "phase": {
+        "ritual": "SPREAD",
+        "table": "reveal",
+        "picked": [
+          "RWS-70",
+          "RWS-59",
+          "RWS-18",
+          "RWS-72",
+          "RWS-77"
+        ],
+        "revealed": true
+      },
+      "autoHidden": true,
+      "cards": 5,
+      "flipped": 5,
+      "captions": [
+        "星币七\n退去 · 正位",
+        "宝剑十\n根基 · 正位",
+        "月亮\n中心 · 逆位",
+        "星币九\n显意识 · 正位",
+        "星币国王\n将临 · 逆位"
+      ],
+      "englishCaption": false,
+      "boardBottom": 531.8,
+      "friezeTop": 543.8,
+      "noOverlap": true,
+      "errors": []
+    },
+    "errs": []
+  },
+  "1440x900": {
+    "before": {
+      "autoVisible": true,
+      "label": "自动抽牌"
+    },
+    "after": {
+      "phase": {
+        "ritual": "SPREAD",
+        "table": "reveal",
+        "picked": [
+          "RWS-75",
+          "RWS-26",
+          "RWS-58",
+          "RWS-68",
+          "RWS-13"
+        ],
+        "revealed": true
+      },
+      "autoHidden": true,
+      "cards": 5,
+      "flipped": 5,
+      "captions": [
+        "星币骑士\n退去 · 逆位",
+        "权杖五\n根基 · 逆位",
+        "宝剑九\n中心 · 正位",
+        "星币五\n显意识 · 逆位",
+        "死神\n将临 · 正位"
+      ],
+      "englishCaption": false,
+      "boardBottom": 561.8,
+      "friezeTop": 573.8,
+      "noOverlap": true,
+      "errors": []
+    },
+    "errs": []
+  },
+  "1280x700": {
+    "before": {
+      "autoVisible": true,
+      "label": "自动抽牌"
+    },
+    "after": {
+      "phase": {
+        "ritual": "SPREAD",
+        "table": "reveal",
+        "picked": [
+          "RWS-63",
+          "RWS-53",
+          "RWS-04",
+          "RWS-50",
+          "RWS-29"
+        ],
+        "revealed": true
+      },
+      "autoHidden": true,
+      "cards": 5,
+      "flipped": 5,
+      "captions": [
+        "宝剑国王\n退去 · 逆位",
+        "宝剑四\n根基 · 正位",
+        "皇帝\n中心 · 逆位",
+        "宝剑王牌\n显意识 · 逆位",
+        "权杖八\n将临 · 正位"
+      ],
+      "englishCaption": false,
+      "boardBottom": 365.8,
+      "friezeTop": 373.8,
+      "noOverlap": true,
+      "errors": []
+    },
+    "errs": []
+  }
+}

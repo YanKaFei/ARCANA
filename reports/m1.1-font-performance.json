@@ -1,0 +1,150 @@
+{
+  "home": {
+    "fonts": [
+      {
+        "name": "NotoSerifSC-400.subset.woff2",
+        "transfer": 228580,
+        "encoded": 228280,
+        "duration": 8
+      },
+      {
+        "name": "NotoSansSC-400.subset.woff2",
+        "transfer": 178092,
+        "encoded": 177792,
+        "duration": 13
+      },
+      {
+        "name": "NotoSerifSC-300.subset.woff2",
+        "transfer": 225928,
+        "encoded": 225628,
+        "duration": 23
+      }
+    ],
+    "fontBytes": 631700,
+    "fontCount": 3,
+    "cls": 0,
+    "fontStatus": [
+      "Noto Serif SC",
+      "Noto Sans SC",
+      "Cormorant Garamond",
+      "Cinzel",
+      "IBM Plex Mono",
+      "Space Grotesk"
+    ]
+  },
+  "atlas": {
+    "fonts": [
+      {
+        "name": "NotoSerifSC-400.subset.woff2",
+        "transfer": 228580,
+        "encoded": 228280,
+        "duration": 10
+      },
+      {
+        "name": "NotoSansSC-400.subset.woff2",
+        "transfer": 178092,
+        "encoded": 177792,
+        "duration": 13
+      },
+      {
+        "name": "NotoSerifSC-300.subset.woff2",
+        "transfer": 225928,
+        "encoded": 225628,
+        "duration": 18
+      }
+    ],
+    "fontBytes": 631700,
+    "fontCount": 3,
+    "cls": 0,
+    "fontStatus": [
+      "Noto Serif SC",
+      "Noto Sans SC",
+      "IBM Plex Mono",
+      "Space Grotesk"
+    ]
+  },
+  "oracle": {
+    "fonts": [
+      {
+        "name": "NotoSansSC-400.subset.woff2",
+        "transfer": 178092,
+        "encoded": 177792,
+        "duration": 17
+      },
+      {
+        "name": "NotoSerifSC-400.subset.woff2",
+        "transfer": 228580,
+        "encoded": 228280,
+        "duration": 13
+      },
+      {
+        "name": "NotoSerifSC-300.subset.woff2",
+        "transfer": 225928,
+        "encoded": 225628,
+        "duration": 22
+      },
+      {
+        "name": "lxgwwenkai-subset.woff2?t=1795948342533",
+        "transfer": 287060,
+        "encoded": 286760,
+        "duration": 22
+      },
+      {
+        "name": "NotoSerifSC-500.subset.woff2",
+        "transfer": 231076,
+        "encoded": 230776,
+        "duration": 21
+      }
+    ],
+    "fontBytes": 1149236,
+    "fontCount": 5,
+    "cls": 0.15786607249067644,
+    "fontStatus": [
+      "LXGW WenKai",
+      "Noto Serif SC",
+      "Noto Sans SC",
+      "Cormorant Garamond",
+      "Cinzel",
+      "IBM Plex Mono",
+      "Space Grotesk"
+    ]
+  },
+  "typo-b": {
+    "fonts": [
+      {
+        "name": "NotoSerifSC-400.subset.woff2",
+        "transfer": 228580,
+        "encoded": 228280,
+        "duration": 41
+      },
+      {
+        "name": "NotoSansSC-400.subset.woff2",
+        "transfer": 178092,
+        "encoded": 177792,
+        "duration": 41
+      },
+      {
+        "name": "NotoSerifSC-300.subset.woff2",
+        "transfer": 225928,
+        "encoded": 225628,
+        "duration": 4
+      },
+      {
+        "name": "lxgwwenkai-subset.woff2?t=1795948342533",
+        "transfer": 287060,
+        "encoded": 286760,
+        "duration": 4
+      }
+    ],
+    "fontBytes": 918460,
+    "fontCount": 4,
+    "cls": 0,
+    "fontStatus": [
+      "LXGW WenKai",
+      "Noto Serif SC",
+      "Noto Sans SC",
+      "Cormorant Garamond",
+      "IBM Plex Mono"
+    ]
+  }
+}

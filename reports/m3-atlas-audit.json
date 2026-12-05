@@ -1,0 +1,1744 @@
+{
+  "manifest": {
+    "snapshot_id": "atlas-7c4fc15",
+    "atlas_commit": "7c4fc15",
+    "compiler_version": "m3.0.0",
+    "schema_version": "1.0.0",
+    "built_at": "2026-11-29T10:26:38.270Z",
+    "record_count": 1227,
+    "unique_id_count": 1227,
+    "duplicate_ids": [],
+    "type_counts": {
+      "Bibliography": 3,
+      "Claim": 236,
+      "ComparativeStudy": 2,
+      "Concept": 70,
+      "ConceptSense": 1,
+      "Debate": 12,
+      "Edition": 58,
+      "Event": 2,
+      "Evidence": 254,
+      "ImageAsset": 31,
+      "Lexicon": 4,
+      "Model": 12,
+      "Organization": 1,
+      "Passage": 125,
+      "Person": 32,
+      "Practice": 1,
+      "Quote": 2,
+      "Research": 119,
+      "ResearchQuestion": 1,
+      "SourceDocument": 152,
+      "Tradition": 25,
+      "Transmission": 1,
+      "Witness": 1,
+      "Work": 82
+    },
+    "status": {
+      "disputed": 4,
+      "draft": 1,
+      "review_pending": 586,
+      "sourced": 636
+    },
+    "translation_status": {
+      "human_draft": 4,
+      "human_reviewed": 1,
+      "machine_draft": 168,
+      "not_applicable": 1046,
+      "original": 8
+    },
+    "rights_status": {
+      "metadata_only": 538,
+      "open_license_verified": 130,
+      "public_domain_verified": 513,
+      "restricted": 46
+    },
+    "research_maturity": {
+      "L2_EXCERPT_STUDIED": 26,
+      "L2_IMAGE_SET_ACQUIRED": 1,
+      "L2_PRIMARY_EXTRACT": 73,
+      "L3_CARD_SECTION_ANALYZED": 5,
+      "L4_FULLTEXT_ANALYZED": 38,
+      "TRANSLATION_PARTIAL": 13,
+      "null": 1071
+    },
+    "source_count": 152,
+    "work_count": 82,
+    "image_count": 31,
+    "edge_count": 764,
+    "edge_status": {
+      "accepted": 582,
+      "proposed": 182
+    },
+    "edge_broken": 0,
+    "broken_links": 23,
+    "missing_frontmatter": 1,
+    "warnings": [
+      {
+        "kind": "missing-frontmatter",
+        "path": "vault/records/ImageAsset/IMG-002{9}_*.md"
+      },
+      {
+        "kind": "readme-skipped",
+        "path": "vault/records/README.md"
+      }
+    ],
+    "raw_tar_sha256": "4dc231b3082b99919dbe6d663809f9750d1409f28bdd9b8c4e58df321c59eef2",
+    "raw_tar_bytes": 3368960,
+    "card_mapping": {
+      "total": 78,
+      "found": 78,
+      "missing": []
+    },
+    "term_hits": {
+      "Golden Dawn": 6,
+      "Book T": 84,
+      "Mathers": 11,
+      "Crowley": 5,
+      "Papus": 8,
+      "Éliphas Lévi": 9,
+      "Eliphas Levi": 0,
+      "Waite": 146,
+      "Rider-Waite": 8,
+      "RWS": 91
+    }
+  },
+  "edges_summary": {
+    "predicates": {
+      "answers": 1,
+      "attributed_to": 1,
+      "authored_by": 1,
+      "compared_with": 4,
+      "contains_passage": 251,
+      "defines": 1,
+      "exemplified_by": 2,
+      "has_edition": 58,
+      "part_of_debate": 1,
+      "part_of_tradition": 186,
+      "supports_claim": 258
+    },
+    "status": {
+      "accepted": 582,
+      "proposed": 182
+    }
+  },
+  "card_rows": [
+    {
+      "card_id": "RWS-00",
+      "record_id": "RSCH-0029",
+      "found": true,
+      "title": "Waite《The Pictorial Key to the Tarot》愚者卡片研究档案",
+      "type": "Research",
+      "status": "review_pending",
+      "translation": "not_applicable",
+      "rights": "public_domain_verified",
+      "maturity": "L3_CARD_SECTION_ANALYZED",
+      "source_ids": [
+        "SRC-0108"
+      ],
+      "image_status": "UNVERIFIED",
+      "part_ii": true,
+      "part_iii": true,
+      "book_t": true,
+      "zh": true
+    },
+    {
+      "card_id": "RWS-01",
+      "record_id": "RSCH-0034",
+      "found": true,
+      "title": "RWS 魔术师 基础原典档案",
+      "type": "Research",
+      "status": "review_pending",
+      "translation": "not_applicable",
+      "rights": "public_domain_verified",
+      "maturity": "L3_CARD_SECTION_ANALYZED",
+      "source_ids": [
+        "SRC-0108"
+      ],
+      "image_status": "未逐张目验",
+      "part_ii": true,
+      "part_iii": true,
+      "book_t": true,
+      "zh": true
+    },
+    {
+      "card_id": "RWS-02",
+      "record_id": "RSCH-0035",
+      "found": true,
+      "title": "RWS 女祭司 基础原典档案",
+      "type": "Research",
+      "status": "review_pending",
+      "translation": "not_applicable",
+      "rights": "public_domain_verified",
+      "maturity": "L2_PRIMARY_EXTRACT",
+      "source_ids": [
+        "SRC-0108"
+      ],
+      "image_status": "未逐张目验",
+      "part_ii": true,
+      "part_iii": true,
+      "book_t": true,
+      "zh": true
+    },
+    {
+      "card_id": "RWS-03",
+      "record_id": "RSCH-0036",
+      "found": true,
+      "title": "RWS 女皇 基础原典档案",
+      "type": "Research",
+      "status": "review_pending",
+      "translation": "not_applicable",
+      "rights": "public_domain_verified",
+      "maturity": "L2_PRIMARY_EXTRACT",
+      "source_ids": [
+        "SRC-0108"
+      ],
+      "image_status": "未逐张目验",
+      "part_ii": true,
+      "part_iii": true,
+      "book_t": true,
+      "zh": true
+    },
+    {
+      "card_id": "RWS-04",
+      "record_id": "RSCH-0037",
+      "found": true,
+      "title": "RWS 皇帝 基础原典档案",
+      "type": "Research",
+      "status": "review_pending",
+      "translation": "not_applicable",
+      "rights": "public_domain_verified",
+      "maturity": "L2_PRIMARY_EXTRACT",
+      "source_ids": [
+        "SRC-0108"
+      ],
+      "image_status": "未逐张目验",
+      "part_ii": true,
+      "part_iii": true,
+      "book_t": true,
+      "zh": true
+    },
+    {
+      "card_id": "RWS-05",
+      "record_id": "RSCH-0038",
+      "found": true,
+      "title": "RWS 教皇 基础原典档案",
+      "type": "Research",
+      "status": "review_pending",
+      "translation": "not_applicable",
+      "rights": "public_domain_verified",
+      "maturity": "L2_PRIMARY_EXTRACT",
+      "source_ids": [
+        "SRC-0108"
+      ],
+      "image_status": "未逐张目验",
+      "part_ii": true,
+      "part_iii": true,
+      "book_t": true,
+      "zh": true
+    },
+    {
+      "card_id": "RWS-06",
+      "record_id": "RSCH-0039",
+      "found": true,
+      "title": "RWS 恋人 基础原典档案",
+      "type": "Research",
+      "status": "review_pending",
+      "translation": "not_applicable",
+      "rights": "public_domain_verified",
+      "maturity": "L2_PRIMARY_EXTRACT",
+      "source_ids": [
+        "SRC-0108"
+      ],
+      "image_status": "未逐张目验",
+      "part_ii": true,
+      "part_iii": true,
+      "book_t": true,
+      "zh": true
+    },
+    {
+      "card_id": "RWS-07",
+      "record_id": "RSCH-0040",
+      "found": true,
+      "title": "RWS 战车 基础原典档案",
+      "type": "Research",
+      "status": "review_pending",
+      "translation": "not_applicable",
+      "rights": "public_domain_verified",
+      "maturity": "L2_PRIMARY_EXTRACT",
+      "source_ids": [
+        "SRC-0108"
+      ],
+      "image_status": "未逐张目验",
+      "part_ii": true,
+      "part_iii": true,
+      "book_t": true,
+      "zh": true
+    },
+    {
+      "card_id": "RWS-08",
+      "record_id": "RSCH-0041",
+      "found": true,
+      "title": "RWS 力量 基础原典档案",
+      "type": "Research",
+      "status": "review_pending",
+      "translation": "not_applicable",
+      "rights": "public_domain_verified",
+      "maturity": "L2_PRIMARY_EXTRACT",
+      "source_ids": [
+        "SRC-0108"
+      ],
+      "image_status": "未逐张目验",
+      "part_ii": true,
+      "part_iii": true,
+      "book_t": true,
+      "zh": true
+    },
+    {
+      "card_id": "RWS-09",
+      "record_id": "RSCH-0042",
+      "found": true,
+      "title": "RWS 隐士 基础原典档案",
+      "type": "Research",
+      "status": "review_pending",
+      "translation": "not_applicable",
+      "rights": "public_domain_verified",
+      "maturity": "L2_PRIMARY_EXTRACT",
+      "source_ids": [
+        "SRC-0108"
+      ],
+      "image_status": "未逐张目验",
+      "part_ii": true,
+      "part_iii": true,
+      "book_t": true,
+      "zh": true
+    },
+    {
+      "card_id": "RWS-10",
+      "record_id": "RSCH-0043",
+      "found": true,
+      "title": "RWS 命运之轮 基础原典档案",
+      "type": "Research",
+      "status": "review_pending",
+      "translation": "not_applicable",
+      "rights": "public_domain_verified",
+      "maturity": "L2_PRIMARY_EXTRACT",
+      "source_ids": [
+        "SRC-0108"
+      ],
+      "image_status": "未逐张目验",
+      "part_ii": true,
+      "part_iii": true,
+      "book_t": true,
+      "zh": true
+    },
+    {
+      "card_id": "RWS-11",
+      "record_id": "RSCH-0044",
+      "found": true,
+      "title": "RWS 正义 基础原典档案",
+      "type": "Research",
+      "status": "review_pending",
+      "translation": "not_applicable",
+      "rights": "public_domain_verified",
+      "maturity": "L2_PRIMARY_EXTRACT",
+      "source_ids": [
+        "SRC-0108"
+      ],
+      "image_status": "未逐张目验",
+      "part_ii": true,
+      "part_iii": true,
+      "book_t": true,
+      "zh": true
+    },
+    {
+      "card_id": "RWS-12",
+      "record_id": "RSCH-0031",
+      "found": true,
+      "title": "RWS 倒吊人 单牌研究档案",
+      "type": "Research",
+      "status": "review_pending",
+      "translation": "not_applicable",
+      "rights": "public_domain_verified",
+      "maturity": "L3_CARD_SECTION_ANALYZED",
+      "source_ids": [
+        "SRC-0108",
+        "SRC-0140"
+      ],
+      "image_status": "UNVERIFIED",
+      "part_ii": true,
+      "part_iii": true,
+      "book_t": true,
+      "zh": true
+    },
+    {
+      "card_id": "RWS-13",
+      "record_id": "RSCH-0045",
+      "found": true,
+      "title": "RWS 死神 基础原典档案",
+      "type": "Research",
+      "status": "review_pending",
+      "translation": "not_applicable",
+      "rights": "public_domain_verified",
+      "maturity": "L2_PRIMARY_EXTRACT",
+      "source_ids": [
+        "SRC-0108"
+      ],
+      "image_status": "未逐张目验",
+      "part_ii": true,
+      "part_iii": true,
+      "book_t": true,
+      "zh": true
+    },
+    {
+      "card_id": "RWS-14",
+      "record_id": "RSCH-0046",
+      "found": true,
+      "title": "RWS 节制 基础原典档案",
+      "type": "Research",
+      "status": "review_pending",
+      "translation": "not_applicable",
+      "rights": "public_domain_verified",
+      "maturity": "L2_PRIMARY_EXTRACT",
+      "source_ids": [
+        "SRC-0108"
+      ],
+      "image_status": "未逐张目验",
+      "part_ii": true,
+      "part_iii": true,
+      "book_t": true,
+      "zh": true
+    },
+    {
+      "card_id": "RWS-15",
+      "record_id": "RSCH-0047",
+      "found": true,
+      "title": "RWS 恶魔 基础原典档案",
+      "type": "Research",
+      "status": "review_pending",
+      "translation": "not_applicable",
+      "rights": "public_domain_verified",
+      "maturity": "L2_PRIMARY_EXTRACT",
+      "source_ids": [
+        "SRC-0108"
+      ],
+      "image_status": "未逐张目验",
+      "part_ii": true,
+      "part_iii": true,
+      "book_t": true,
+      "zh": true
+    },
+    {
+      "card_id": "RWS-16",
+      "record_id": "RSCH-0048",
+      "found": true,
+      "title": "RWS 高塔 基础原典档案",
+      "type": "Research",
+      "status": "review_pending",
+      "translation": "not_applicable",
+      "rights": "public_domain_verified",
+      "maturity": "L2_PRIMARY_EXTRACT",
+      "source_ids": [
+        "SRC-0108"
+      ],
+      "image_status": "未逐张目验",
+      "part_ii": true,
+      "part_iii": true,
+      "book_t": true,
+      "zh": true
+    },
+    {
+      "card_id": "RWS-17",
+      "record_id": "RSCH-0049",
+      "found": true,
+      "title": "RWS 星星 基础原典档案",
+      "type": "Research",
+      "status": "review_pending",
+      "translation": "not_applicable",
+      "rights": "public_domain_verified",
+      "maturity": "L2_PRIMARY_EXTRACT",
+      "source_ids": [
+        "SRC-0108"
+      ],
+      "image_status": "未逐张目验",
+      "part_ii": true,
+      "part_iii": true,
+      "book_t": true,
+      "zh": true
+    },
+    {
+      "card_id": "RWS-18",
+      "record_id": "RSCH-0050",
+      "found": true,
+      "title": "RWS 月亮 基础原典档案",
+      "type": "Research",
+      "status": "review_pending",
+      "translation": "not_applicable",
+      "rights": "public_domain_verified",
+      "maturity": "L2_PRIMARY_EXTRACT",
+      "source_ids": [
+        "SRC-0108"
+      ],
+      "image_status": "未逐张目验",
+      "part_ii": true,
+      "part_iii": true,
+      "book_t": true,
+      "zh": true
+    },
+    {
+      "card_id": "RWS-19",
+      "record_id": "RSCH-0051",
+      "found": true,
+      "title": "RWS 太阳 基础原典档案",
+      "type": "Research",
+      "status": "review_pending",
+      "translation": "not_applicable",
+      "rights": "public_domain_verified",
+      "maturity": "L2_PRIMARY_EXTRACT",
+      "source_ids": [
+        "SRC-0108"
+      ],
+      "image_status": "未逐张目验",
+      "part_ii": true,
+      "part_iii": true,
+      "book_t": true,
+      "zh": true
+    },
+    {
+      "card_id": "RWS-20",
+      "record_id": "RSCH-0052",
+      "found": true,
+      "title": "RWS 审判 基础原典档案",
+      "type": "Research",
+      "status": "review_pending",
+      "translation": "not_applicable",
+      "rights": "public_domain_verified",
+      "maturity": "L2_PRIMARY_EXTRACT",
+      "source_ids": [
+        "SRC-0108"
+      ],
+      "image_status": "未逐张目验",
+      "part_ii": true,
+      "part_iii": true,
+      "book_t": true,
+      "zh": true
+    },
+    {
+      "card_id": "RWS-21",
+      "record_id": "RSCH-0053",
+      "found": true,
+      "title": "RWS 世界 基础原典档案",
+      "type": "Research",
+      "status": "review_pending",
+      "translation": "not_applicable",
+      "rights": "public_domain_verified",
+      "maturity": "L2_PRIMARY_EXTRACT",
+      "source_ids": [
+        "SRC-0108"
+      ],
+      "image_status": "未逐张目验",
+      "part_ii": true,
+      "part_iii": true,
+      "book_t": true,
+      "zh": true
+    },
+    {
+      "card_id": "RWS-22",
+      "record_id": "RSCH-0067",
+      "found": true,
+      "title": "RWS 权杖开端/元素根源 基础原典档案",
+      "type": "Research",
+      "status": "review_pending",
+      "translation": "not_applicable",
+      "rights": "public_domain_verified",
+      "maturity": "L2_PRIMARY_EXTRACT",
+      "source_ids": [
+        "SRC-0108"
+      ],
+      "image_status": "未逐张目验",
+      "part_ii": true,
+      "part_iii": true,
+      "book_t": true,
+      "zh": true
+    },
+    {
+      "card_id": "RWS-23",
+      "record_id": "RSCH-0066",
+      "found": true,
+      "title": "RWS 权杖二元/平衡 基础原典档案",
+      "type": "Research",
+      "status": "review_pending",
+      "translation": "not_applicable",
+      "rights": "public_domain_verified",
+      "maturity": "L2_PRIMARY_EXTRACT",
+      "source_ids": [
+        "SRC-0108"
+      ],
+      "image_status": "未逐张目验",
+      "part_ii": true,
+      "part_iii": true,
+      "book_t": true,
+      "zh": true
+    },
+    {
+      "card_id": "RWS-24",
+      "record_id": "RSCH-0065",
+      "found": true,
+      "title": "RWS 权杖生成/合作 基础原典档案",
+      "type": "Research",
+      "status": "review_pending",
+      "translation": "not_applicable",
+      "rights": "public_domain_verified",
+      "maturity": "L2_PRIMARY_EXTRACT",
+      "source_ids": [
+        "SRC-0108"
+      ],
+      "image_status": "未逐张目验",
+      "part_ii": true,
+      "part_iii": true,
+      "book_t": true,
+      "zh": true
+    },
+    {
+      "card_id": "RWS-25",
+      "record_id": "RSCH-0064",
+      "found": true,
+      "title": "RWS 权杖结构/稳定 基础原典档案",
+      "type": "Research",
+      "status": "review_pending",
+      "translation": "not_applicable",
+      "rights": "public_domain_verified",
+      "maturity": "L2_PRIMARY_EXTRACT",
+      "source_ids": [
+        "SRC-0108"
+      ],
+      "image_status": "未逐张目验",
+      "part_ii": true,
+      "part_iii": true,
+      "book_t": true,
+      "zh": true
+    },
+    {
+      "card_id": "RWS-26",
+      "record_id": "RSCH-0063",
+      "found": true,
+      "title": "RWS 权杖冲突/损失 基础原典档案",
+      "type": "Research",
+      "status": "review_pending",
+      "translation": "not_applicable",
+      "rights": "public_domain_verified",
+      "maturity": "L2_PRIMARY_EXTRACT",
+      "source_ids": [
+        "SRC-0108"
+      ],
+      "image_status": "未逐张目验",
+      "part_ii": true,
+      "part_iii": true,
+      "book_t": true,
+      "zh": true
+    },
+    {
+      "card_id": "RWS-27",
+      "record_id": "RSCH-0062",
+      "found": true,
+      "title": "RWS 权杖和谐/恢复 基础原典档案",
+      "type": "Research",
+      "status": "review_pending",
+      "translation": "not_applicable",
+      "rights": "public_domain_verified",
+      "maturity": "L2_PRIMARY_EXTRACT",
+      "source_ids": [
+        "SRC-0108"
+      ],
+      "image_status": "未逐张目验",
+      "part_ii": true,
+      "part_iii": true,
+      "book_t": true,
+      "zh": true
+    },
+    {
+      "card_id": "RWS-28",
+      "record_id": "RSCH-0061",
+      "found": true,
+      "title": "RWS 权杖考验/幻想 基础原典档案",
+      "type": "Research",
+      "status": "review_pending",
+      "translation": "not_applicable",
+      "rights": "public_domain_verified",
+      "maturity": "L2_PRIMARY_EXTRACT",
+      "source_ids": [
+        "SRC-0108"
+      ],
+      "image_status": "未逐张目验",
+      "part_ii": true,
+      "part_iii": true,
+      "book_t": true,
+      "zh": true
+    },
+    {
+      "card_id": "RWS-29",
+      "record_id": "RSCH-0060",
+      "found": true,
+      "title": "RWS 权杖运动/推进 基础原典档案",
+      "type": "Research",
+      "status": "review_pending",
+      "translation": "not_applicable",
+      "rights": "public_domain_verified",
+      "maturity": "L2_PRIMARY_EXTRACT",
+      "source_ids": [
+        "SRC-0108"
+      ],
+      "image_status": "未逐张目验",
+      "part_ii": true,
+      "part_iii": true,
+      "book_t": true,
+      "zh": true
+    },
+    {
+      "card_id": "RWS-30",
+      "record_id": "RSCH-0059",
+      "found": true,
+      "title": "RWS 权杖积累/临界 基础原典档案",
+      "type": "Research",
+      "status": "review_pending",
+      "translation": "not_applicable",
+      "rights": "public_domain_verified",
+      "maturity": "L2_PRIMARY_EXTRACT",
+      "source_ids": [
+        "SRC-0108"
+      ],
+      "image_status": "未逐张目验",
+      "part_ii": true,
+      "part_iii": true,
+      "book_t": true,
+      "zh": true
+    },
+    {
+      "card_id": "RWS-31",
+      "record_id": "RSCH-0058",
+      "found": true,
+      "title": "RWS 权杖完成/重负 基础原典档案",
+      "type": "Research",
+      "status": "review_pending",
+      "translation": "not_applicable",
+      "rights": "public_domain_verified",
+      "maturity": "L2_PRIMARY_EXTRACT",
+      "source_ids": [
+        "SRC-0108"
+      ],
+      "image_status": "未逐张目验",
+      "part_ii": true,
+      "part_iii": true,
+      "book_t": true,
+      "zh": true
+    },
+    {
+      "card_id": "RWS-32",
+      "record_id": "RSCH-0057",
+      "found": true,
+      "title": "RWS 权杖侍从 基础原典档案",
+      "type": "Research",
+      "status": "review_pending",
+      "translation": "not_applicable",
+      "rights": "public_domain_verified",
+      "maturity": "L2_PRIMARY_EXTRACT",
+      "source_ids": [
+        "SRC-0108"
+      ],
+      "image_status": "未逐张目验",
+      "part_ii": true,
+      "part_iii": true,
+      "book_t": true,
+      "zh": true
+    },
+    {
+      "card_id": "RWS-33",
+      "record_id": "RSCH-0056",
+      "found": true,
+      "title": "RWS 权杖骑士 基础原典档案",
+      "type": "Research",
+      "status": "review_pending",
+      "translation": "not_applicable",
+      "rights": "public_domain_verified",
+      "maturity": "L2_PRIMARY_EXTRACT",
+      "source_ids": [
+        "SRC-0108"
+      ],
+      "image_status": "未逐张目验",
+      "part_ii": true,
+      "part_iii": true,
+      "book_t": true,
+      "zh": true
+    },
+    {
+      "card_id": "RWS-34",
+      "record_id": "RSCH-0055",
+      "found": true,
+      "title": "RWS 权杖王后 基础原典档案",
+      "type": "Research",
+      "status": "review_pending",
+      "translation": "not_applicable",
+      "rights": "public_domain_verified",
+      "maturity": "L2_PRIMARY_EXTRACT",
+      "source_ids": [
+        "SRC-0108"
+      ],
+      "image_status": "未逐张目验",
+      "part_ii": true,
+      "part_iii": true,
+      "book_t": true,
+      "zh": true
+    },
+    {
+      "card_id": "RWS-35",
+      "record_id": "RSCH-0054",
+      "found": true,
+      "title": "RWS 权杖国王 基础原典档案",
+      "type": "Research",
+      "status": "review_pending",
+      "translation": "not_applicable",
+      "rights": "public_domain_verified",
+      "maturity": "L2_PRIMARY_EXTRACT",
+      "source_ids": [
+        "SRC-0108"
+      ],
+      "image_status": "未逐张目验",
+      "part_ii": true,
+      "part_iii": true,
+      "book_t": true,
+      "zh": true
+    },
+    {
+      "card_id": "RWS-36",
+      "record_id": "RSCH-0081",
+      "found": true,
+      "title": "RWS 圣杯开端/元素根源 基础原典档案",
+      "type": "Research",
+      "status": "review_pending",
+      "translation": "not_applicable",
+      "rights": "public_domain_verified",
+      "maturity": "L2_PRIMARY_EXTRACT",
+      "source_ids": [
+        "SRC-0108"
+      ],
+      "image_status": "未逐张目验",
+      "part_ii": true,
+      "part_iii": true,
+      "book_t": true,
+      "zh": true
+    },
+    {
+      "card_id": "RWS-37",
+      "record_id": "RSCH-0080",
+      "found": true,
+      "title": "RWS 圣杯二元/平衡 基础原典档案",
+      "type": "Research",
+      "status": "review_pending",
+      "translation": "not_applicable",
+      "rights": "public_domain_verified",
+      "maturity": "L2_PRIMARY_EXTRACT",
+      "source_ids": [
+        "SRC-0108"
+      ],
+      "image_status": "未逐张目验",
+      "part_ii": true,
+      "part_iii": true,
+      "book_t": true,
+      "zh": true
+    },
+    {
+      "card_id": "RWS-38",
+      "record_id": "RSCH-0079",
+      "found": true,
+      "title": "RWS 圣杯生成/合作 基础原典档案",
+      "type": "Research",
+      "status": "review_pending",
+      "translation": "not_applicable",
+      "rights": "public_domain_verified",
+      "maturity": "L2_PRIMARY_EXTRACT",
+      "source_ids": [
+        "SRC-0108"
+      ],
+      "image_status": "未逐张目验",
+      "part_ii": true,
+      "part_iii": true,
+      "book_t": true,
+      "zh": true
+    },
+    {
+      "card_id": "RWS-39",
+      "record_id": "RSCH-0078",
+      "found": true,
+      "title": "RWS 圣杯结构/稳定 基础原典档案",
+      "type": "Research",
+      "status": "review_pending",
+      "translation": "not_applicable",
+      "rights": "public_domain_verified",
+      "maturity": "L2_PRIMARY_EXTRACT",
+      "source_ids": [
+        "SRC-0108"
+      ],
+      "image_status": "未逐张目验",
+      "part_ii": true,
+      "part_iii": true,
+      "book_t": true,
+      "zh": true
+    },
+    {
+      "card_id": "RWS-40",
+      "record_id": "RSCH-0033",
+      "found": true,
+      "title": "RWS 圣杯五 单牌研究档案",
+      "type": "Research",
+      "status": "review_pending",
+      "translation": "not_applicable",
+      "rights": "public_domain_verified",
+      "maturity": "L3_CARD_SECTION_ANALYZED",
+      "source_ids": [
+        "SRC-0108",
+        "SRC-0140"
+      ],
+      "image_status": "UNVERIFIED",
+      "part_ii": true,
+      "part_iii": true,
+      "book_t": true,
+      "zh": true
+    },
+    {
+      "card_id": "RWS-41",
+      "record_id": "RSCH-0076",
+      "found": true,
+      "title": "RWS 圣杯和谐/恢复 基础原典档案",
+      "type": "Research",
+      "status": "review_pending",
+      "translation": "not_applicable",
+      "rights": "public_domain_verified",
+      "maturity": "L2_PRIMARY_EXTRACT",
+      "source_ids": [
+        "SRC-0108"
+      ],
+      "image_status": "未逐张目验",
+      "part_ii": true,
+      "part_iii": true,
+      "book_t": true,
+      "zh": true
+    },
+    {
+      "card_id": "RWS-42",
+      "record_id": "RSCH-0075",
+      "found": true,
+      "title": "RWS 圣杯考验/幻想 基础原典档案",
+      "type": "Research",
+      "status": "review_pending",
+      "translation": "not_applicable",
+      "rights": "public_domain_verified",
+      "maturity": "L2_PRIMARY_EXTRACT",
+      "source_ids": [
+        "SRC-0108"
+      ],
+      "image_status": "未逐张目验",
+      "part_ii": true,
+      "part_iii": true,
+      "book_t": true,
+      "zh": true
+    },
+    {
+      "card_id": "RWS-43",
+      "record_id": "RSCH-0074",
+      "found": true,
+      "title": "RWS 圣杯运动/推进 基础原典档案",
+      "type": "Research",
+      "status": "review_pending",
+      "translation": "not_applicable",
+      "rights": "public_domain_verified",
+      "maturity": "L2_PRIMARY_EXTRACT",
+      "source_ids": [
+        "SRC-0108"
+      ],
+      "image_status": "未逐张目验",
+      "part_ii": true,
+      "part_iii": true,
+      "book_t": true,
+      "zh": true
+    },
+    {
+      "card_id": "RWS-44",
+      "record_id": "RSCH-0073",
+      "found": true,
+      "title": "RWS 圣杯积累/临界 基础原典档案",
+      "type": "Research",
+      "status": "review_pending",
+      "translation": "not_applicable",
+      "rights": "public_domain_verified",
+      "maturity": "L2_PRIMARY_EXTRACT",
+      "source_ids": [
+        "SRC-0108"
+      ],
+      "image_status": "未逐张目验",
+      "part_ii": true,
+      "part_iii": true,
+      "book_t": true,
+      "zh": true
+    },
+    {
+      "card_id": "RWS-45",
+      "record_id": "RSCH-0072",
+      "found": true,
+      "title": "RWS 圣杯完成/重负 基础原典档案",
+      "type": "Research",
+      "status": "review_pending",
+      "translation": "not_applicable",
+      "rights": "public_domain_verified",
+      "maturity": "L2_PRIMARY_EXTRACT",
+      "source_ids": [
+        "SRC-0108"
+      ],
+      "image_status": "未逐张目验",
+      "part_ii": true,
+      "part_iii": true,
+      "book_t": true,
+      "zh": true
+    },
+    {
+      "card_id": "RWS-46",
+      "record_id": "RSCH-0071",
+      "found": true,
+      "title": "RWS 圣杯侍从 基础原典档案",
+      "type": "Research",
+      "status": "review_pending",
+      "translation": "not_applicable",
+      "rights": "public_domain_verified",
+      "maturity": "L2_PRIMARY_EXTRACT",
+      "source_ids": [
+        "SRC-0108"
+      ],
+      "image_status": "未逐张目验",
+      "part_ii": true,
+      "part_iii": true,
+      "book_t": true,
+      "zh": true
+    },
+    {
+      "card_id": "RWS-47",
+      "record_id": "RSCH-0070",
+      "found": true,
+      "title": "RWS 圣杯骑士 基础原典档案",
+      "type": "Research",
+      "status": "review_pending",
+      "translation": "not_applicable",
+      "rights": "public_domain_verified",
+      "maturity": "L2_PRIMARY_EXTRACT",
+      "source_ids": [
+        "SRC-0108"
+      ],
+      "image_status": "未逐张目验",
+      "part_ii": true,
+      "part_iii": true,
+      "book_t": true,
+      "zh": true
+    },
+    {
+      "card_id": "RWS-48",
+      "record_id": "RSCH-0069",
+      "found": true,
+      "title": "RWS 圣杯王后 基础原典档案",
+      "type": "Research",
+      "status": "review_pending",
+      "translation": "not_applicable",
+      "rights": "public_domain_verified",
+      "maturity": "L2_PRIMARY_EXTRACT",
+      "source_ids": [
+        "SRC-0108"
+      ],
+      "image_status": "未逐张目验",
+      "part_ii": true,
+      "part_iii": true,
+      "book_t": true,
+      "zh": true
+    },
+    {
+      "card_id": "RWS-49",
+      "record_id": "RSCH-0068",
+      "found": true,
+      "title": "RWS 圣杯国王 基础原典档案",
+      "type": "Research",
+      "status": "review_pending",
+      "translation": "not_applicable",
+      "rights": "public_domain_verified",
+      "maturity": "L2_PRIMARY_EXTRACT",
+      "source_ids": [
+        "SRC-0108"
+      ],
+      "image_status": "未逐张目验",
+      "part_ii": true,
+      "part_iii": true,
+      "book_t": true,
+      "zh": true
+    },
+    {
+      "card_id": "RWS-50",
+      "record_id": "RSCH-0095",
+      "found": true,
+      "title": "RWS 宝剑开端/元素根源 基础原典档案",
+      "type": "Research",
+      "status": "review_pending",
+      "translation": "not_applicable",
+      "rights": "public_domain_verified",
+      "maturity": "L2_PRIMARY_EXTRACT",
+      "source_ids": [
+        "SRC-0108"
+      ],
+      "image_status": "未逐张目验",
+      "part_ii": true,
+      "part_iii": true,
+      "book_t": true,
+      "zh": true
+    },
+    {
+      "card_id": "RWS-51",
+      "record_id": "RSCH-0094",
+      "found": true,
+      "title": "RWS 宝剑二元/平衡 基础原典档案",
+      "type": "Research",
+      "status": "review_pending",
+      "translation": "not_applicable",
+      "rights": "public_domain_verified",
+      "maturity": "L2_PRIMARY_EXTRACT",
+      "source_ids": [
+        "SRC-0108"
+      ],
+      "image_status": "未逐张目验",
+      "part_ii": true,
+      "part_iii": true,
+      "book_t": true,
+      "zh": true
+    },
+    {
+      "card_id": "RWS-52",
+      "record_id": "RSCH-0093",
+      "found": true,
+      "title": "RWS 宝剑生成/合作 基础原典档案",
+      "type": "Research",
+      "status": "review_pending",
+      "translation": "not_applicable",
+      "rights": "public_domain_verified",
+      "maturity": "L2_PRIMARY_EXTRACT",
+      "source_ids": [
+        "SRC-0108"
+      ],
+      "image_status": "未逐张目验",
+      "part_ii": true,
+      "part_iii": true,
+      "book_t": true,
+      "zh": true
+    },
+    {
+      "card_id": "RWS-53",
+      "record_id": "RSCH-0092",
+      "found": true,
+      "title": "RWS 宝剑结构/稳定 基础原典档案",
+      "type": "Research",
+      "status": "review_pending",
+      "translation": "not_applicable",
+      "rights": "public_domain_verified",
+      "maturity": "L2_PRIMARY_EXTRACT",
+      "source_ids": [
+        "SRC-0108"
+      ],
+      "image_status": "未逐张目验",
+      "part_ii": true,
+      "part_iii": true,
+      "book_t": true,
+      "zh": true
+    },
+    {
+      "card_id": "RWS-54",
+      "record_id": "RSCH-0032",
+      "found": true,
+      "title": "RWS 宝剑五 单牌研究档案",
+      "type": "Research",
+      "status": "review_pending",
+      "translation": "not_applicable",
+      "rights": "public_domain_verified",
+      "maturity": "L3_CARD_SECTION_ANALYZED",
+      "source_ids": [
+        "SRC-0108",
+        "SRC-0140"
+      ],
+      "image_status": "UNVERIFIED",
+      "part_ii": true,
+      "part_iii": true,
+      "book_t": true,
+      "zh": true
+    },
+    {
+      "card_id": "RWS-55",
+      "record_id": "RSCH-0090",
+      "found": true,
+      "title": "RWS 宝剑和谐/恢复 基础原典档案",
+      "type": "Research",
+      "status": "review_pending",
+      "translation": "not_applicable",
+      "rights": "public_domain_verified",
+      "maturity": "L2_PRIMARY_EXTRACT",
+      "source_ids": [
+        "SRC-0108"
+      ],
+      "image_status": "未逐张目验",
+      "part_ii": true,
+      "part_iii": true,
+      "book_t": true,
+      "zh": true
+    },
+    {
+      "card_id": "RWS-56",
+      "record_id": "RSCH-0089",
+      "found": true,
+      "title": "RWS 宝剑考验/幻想 基础原典档案",
+      "type": "Research",
+      "status": "review_pending",
+      "translation": "not_applicable",
+      "rights": "public_domain_verified",
+      "maturity": "L2_PRIMARY_EXTRACT",
+      "source_ids": [
+        "SRC-0108"
+      ],
+      "image_status": "未逐张目验",
+      "part_ii": true,
+      "part_iii": true,
+      "book_t": true,
+      "zh": true
+    },
+    {
+      "card_id": "RWS-57",
+      "record_id": "RSCH-0088",
+      "found": true,
+      "title": "RWS 宝剑运动/推进 基础原典档案",
+      "type": "Research",
+      "status": "review_pending",
+      "translation": "not_applicable",
+      "rights": "public_domain_verified",
+      "maturity": "L2_PRIMARY_EXTRACT",
+      "source_ids": [
+        "SRC-0108"
+      ],
+      "image_status": "未逐张目验",
+      "part_ii": true,
+      "part_iii": true,
+      "book_t": true,
+      "zh": true
+    },
+    {
+      "card_id": "RWS-58",
+      "record_id": "RSCH-0087",
+      "found": true,
+      "title": "RWS 宝剑积累/临界 基础原典档案",
+      "type": "Research",
+      "status": "review_pending",
+      "translation": "not_applicable",
+      "rights": "public_domain_verified",
+      "maturity": "L2_PRIMARY_EXTRACT",
+      "source_ids": [
+        "SRC-0108"
+      ],
+      "image_status": "未逐张目验",
+      "part_ii": true,
+      "part_iii": true,
+      "book_t": true,
+      "zh": true
+    },
+    {
+      "card_id": "RWS-59",
+      "record_id": "RSCH-0086",
+      "found": true,
+      "title": "RWS 宝剑完成/重负 基础原典档案",
+      "type": "Research",
+      "status": "review_pending",
+      "translation": "not_applicable",
+      "rights": "public_domain_verified",
+      "maturity": "L2_PRIMARY_EXTRACT",
+      "source_ids": [
+        "SRC-0108"
+      ],
+      "image_status": "未逐张目验",
+      "part_ii": true,
+      "part_iii": true,
+      "book_t": true,
+      "zh": true
+    },
+    {
+      "card_id": "RWS-60",
+      "record_id": "RSCH-0085",
+      "found": true,
+      "title": "RWS 宝剑侍从 基础原典档案",
+      "type": "Research",
+      "status": "review_pending",
+      "translation": "not_applicable",
+      "rights": "public_domain_verified",
+      "maturity": "L2_PRIMARY_EXTRACT",
+      "source_ids": [
+        "SRC-0108"
+      ],
+      "image_status": "未逐张目验",
+      "part_ii": true,
+      "part_iii": true,
+      "book_t": true,
+      "zh": true
+    },
+    {
+      "card_id": "RWS-61",
+      "record_id": "RSCH-0084",
+      "found": true,
+      "title": "RWS 宝剑骑士 基础原典档案",
+      "type": "Research",
+      "status": "review_pending",
+      "translation": "not_applicable",
+      "rights": "public_domain_verified",
+      "maturity": "L2_PRIMARY_EXTRACT",
+      "source_ids": [
+        "SRC-0108"
+      ],
+      "image_status": "未逐张目验",
+      "part_ii": true,
+      "part_iii": true,
+      "book_t": true,
+      "zh": true
+    },
+    {
+      "card_id": "RWS-62",
+      "record_id": "RSCH-0083",
+      "found": true,
+      "title": "RWS 宝剑王后 基础原典档案",
+      "type": "Research",
+      "status": "review_pending",
+      "translation": "not_applicable",
+      "rights": "public_domain_verified",
+      "maturity": "L2_PRIMARY_EXTRACT",
+      "source_ids": [
+        "SRC-0108"
+      ],
+      "image_status": "未逐张目验",
+      "part_ii": true,
+      "part_iii": true,
+      "book_t": true,
+      "zh": true
+    },
+    {
+      "card_id": "RWS-63",
+      "record_id": "RSCH-0082",
+      "found": true,
+      "title": "RWS 宝剑国王 基础原典档案",
+      "type": "Research",
+      "status": "review_pending",
+      "translation": "not_applicable",
+      "rights": "public_domain_verified",
+      "maturity": "L2_PRIMARY_EXTRACT",
+      "source_ids": [
+        "SRC-0108"
+      ],
+      "image_status": "未逐张目验",
+      "part_ii": true,
+      "part_iii": true,
+      "book_t": true,
+      "zh": true
+    },
+    {
+      "card_id": "RWS-64",
+      "record_id": "RSCH-0109",
+      "found": true,
+      "title": "RWS 钱币开端/元素根源 基础原典档案",
+      "type": "Research",
+      "status": "review_pending",
+      "translation": "not_applicable",
+      "rights": "public_domain_verified",
+      "maturity": "L2_PRIMARY_EXTRACT",
+      "source_ids": [
+        "SRC-0108"
+      ],
+      "image_status": "未逐张目验",
+      "part_ii": true,
+      "part_iii": true,
+      "book_t": true,
+      "zh": true
+    },
+    {
+      "card_id": "RWS-65",
+      "record_id": "RSCH-0108",
+      "found": true,
+      "title": "RWS 钱币二元/平衡 基础原典档案",
+      "type": "Research",
+      "status": "review_pending",
+      "translation": "not_applicable",
+      "rights": "public_domain_verified",
+      "maturity": "L2_PRIMARY_EXTRACT",
+      "source_ids": [
+        "SRC-0108"
+      ],
+      "image_status": "未逐张目验",
+      "part_ii": true,
+      "part_iii": true,
+      "book_t": true,
+      "zh": true
+    },
+    {
+      "card_id": "RWS-66",
+      "record_id": "RSCH-0107",
+      "found": true,
+      "title": "RWS 钱币生成/合作 基础原典档案",
+      "type": "Research",
+      "status": "review_pending",
+      "translation": "not_applicable",
+      "rights": "public_domain_verified",
+      "maturity": "L2_PRIMARY_EXTRACT",
+      "source_ids": [
+        "SRC-0108"
+      ],
+      "image_status": "未逐张目验",
+      "part_ii": true,
+      "part_iii": true,
+      "book_t": true,
+      "zh": true
+    },
+    {
+      "card_id": "RWS-67",
+      "record_id": "RSCH-0106",
+      "found": true,
+      "title": "RWS 钱币结构/稳定 基础原典档案",
+      "type": "Research",
+      "status": "review_pending",
+      "translation": "not_applicable",
+      "rights": "public_domain_verified",
+      "maturity": "L2_PRIMARY_EXTRACT",
+      "source_ids": [
+        "SRC-0108"
+      ],
+      "image_status": "未逐张目验",
+      "part_ii": true,
+      "part_iii": true,
+      "book_t": true,
+      "zh": true
+    },
+    {
+      "card_id": "RWS-68",
+      "record_id": "RSCH-0105",
+      "found": true,
+      "title": "RWS 钱币冲突/损失 基础原典档案",
+      "type": "Research",
+      "status": "review_pending",
+      "translation": "not_applicable",
+      "rights": "public_domain_verified",
+      "maturity": "L2_PRIMARY_EXTRACT",
+      "source_ids": [
+        "SRC-0108"
+      ],
+      "image_status": "未逐张目验",
+      "part_ii": true,
+      "part_iii": true,
+      "book_t": true,
+      "zh": true
+    },
+    {
+      "card_id": "RWS-69",
+      "record_id": "RSCH-0104",
+      "found": true,
+      "title": "RWS 钱币和谐/恢复 基础原典档案",
+      "type": "Research",
+      "status": "review_pending",
+      "translation": "not_applicable",
+      "rights": "public_domain_verified",
+      "maturity": "L2_PRIMARY_EXTRACT",
+      "source_ids": [
+        "SRC-0108"
+      ],
+      "image_status": "未逐张目验",
+      "part_ii": true,
+      "part_iii": true,
+      "book_t": true,
+      "zh": true
+    },
+    {
+      "card_id": "RWS-70",
+      "record_id": "RSCH-0103",
+      "found": true,
+      "title": "RWS 钱币考验/幻想 基础原典档案",
+      "type": "Research",
+      "status": "review_pending",
+      "translation": "not_applicable",
+      "rights": "public_domain_verified",
+      "maturity": "L2_PRIMARY_EXTRACT",
+      "source_ids": [
+        "SRC-0108"
+      ],
+      "image_status": "未逐张目验",
+      "part_ii": true,
+      "part_iii": true,
+      "book_t": true,
+      "zh": true
+    },
+    {
+      "card_id": "RWS-71",
+      "record_id": "RSCH-0102",
+      "found": true,
+      "title": "RWS 钱币运动/推进 基础原典档案",
+      "type": "Research",
+      "status": "review_pending",
+      "translation": "not_applicable",
+      "rights": "public_domain_verified",
+      "maturity": "L2_PRIMARY_EXTRACT",
+      "source_ids": [
+        "SRC-0108"
+      ],
+      "image_status": "未逐张目验",
+      "part_ii": true,
+      "part_iii": true,
+      "book_t": true,
+      "zh": true
+    },
+    {
+      "card_id": "RWS-72",
+      "record_id": "RSCH-0101",
+      "found": true,
+      "title": "RWS 钱币积累/临界 基础原典档案",
+      "type": "Research",
+      "status": "review_pending",
+      "translation": "not_applicable",
+      "rights": "public_domain_verified",
+      "maturity": "L2_PRIMARY_EXTRACT",
+      "source_ids": [
+        "SRC-0108"
+      ],
+      "image_status": "未逐张目验",
+      "part_ii": true,
+      "part_iii": true,
+      "book_t": true,
+      "zh": true
+    },
+    {
+      "card_id": "RWS-73",
+      "record_id": "RSCH-0100",
+      "found": true,
+      "title": "RWS 钱币完成/重负 基础原典档案",
+      "type": "Research",
+      "status": "review_pending",
+      "translation": "not_applicable",
+      "rights": "public_domain_verified",
+      "maturity": "L2_PRIMARY_EXTRACT",
+      "source_ids": [
+        "SRC-0108"
+      ],
+      "image_status": "未逐张目验",
+      "part_ii": true,
+      "part_iii": true,
+      "book_t": true,
+      "zh": true
+    },
+    {
+      "card_id": "RWS-74",
+      "record_id": "RSCH-0099",
+      "found": true,
+      "title": "RWS 钱币侍从 基础原典档案",
+      "type": "Research",
+      "status": "review_pending",
+      "translation": "not_applicable",
+      "rights": "public_domain_verified",
+      "maturity": "L2_PRIMARY_EXTRACT",
+      "source_ids": [
+        "SRC-0108"
+      ],
+      "image_status": "未逐张目验",
+      "part_ii": true,
+      "part_iii": true,
+      "book_t": true,
+      "zh": true
+    },
+    {
+      "card_id": "RWS-75",
+      "record_id": "RSCH-0098",
+      "found": true,
+      "title": "RWS 钱币骑士 基础原典档案",
+      "type": "Research",
+      "status": "review_pending",
+      "translation": "not_applicable",
+      "rights": "public_domain_verified",
+      "maturity": "L2_PRIMARY_EXTRACT",
+      "source_ids": [
+        "SRC-0108"
+      ],
+      "image_status": "未逐张目验",
+      "part_ii": true,
+      "part_iii": true,
+      "book_t": true,
+      "zh": true
+    },
+    {
+      "card_id": "RWS-76",
+      "record_id": "RSCH-0097",
+      "found": true,
+      "title": "RWS 钱币王后 基础原典档案",
+      "type": "Research",
+      "status": "review_pending",
+      "translation": "not_applicable",
+      "rights": "public_domain_verified",
+      "maturity": "L2_PRIMARY_EXTRACT",
+      "source_ids": [
+        "SRC-0108"
+      ],
+      "image_status": "未逐张目验",
+      "part_ii": true,
+      "part_iii": true,
+      "book_t": true,
+      "zh": true
+    },
+    {
+      "card_id": "RWS-77",
+      "record_id": "RSCH-0096",
+      "found": true,
+      "title": "RWS 钱币国王 基础原典档案",
+      "type": "Research",
+      "status": "review_pending",
+      "translation": "not_applicable",
+      "rights": "public_domain_verified",
+      "maturity": "L2_PRIMARY_EXTRACT",
+      "source_ids": [
+        "SRC-0108"
+      ],
+      "image_status": "未逐张目验",
+      "part_ii": true,
+      "part_iii": true,
+      "book_t": true,
+      "zh": true
+    }
+  ],
+  "broken_links_count": 23,
+  "broken_links": [
+    {
+      "from": "CON-0436",
+      "target": "00_西方神秘学总图",
+      "resolved": false
+    },
+    {
+      "from": "CON-0437",
+      "target": "00_西方神秘学总图",
+      "resolved": false
+    },
+    {
+      "from": "CON-0438",
+      "target": "00_西方神秘学总图",
+      "resolved": false
+    },
+    {
+      "from": "CON-0439",
+      "target": "00_西方神秘学总图",
+      "resolved": false
+    },
+    {
+      "from": "CON-0440",
+      "target": "00_西方神秘学总图",
+      "resolved": false
+    },
+    {
+      "from": "CON-0441",
+      "target": "00_西方神秘学总图",
+      "resolved": false
+    },
+    {
+      "from": "CON-0442",
+      "target": "00_西方神秘学总图",
+      "resolved": false
+    },
+    {
+      "from": "CON-0443",
+      "target": "00_西方神秘学总图",
+      "resolved": false
+    },
+    {
+      "from": "CON-0444",
+      "target": "00_西方神秘学总图",
+      "resolved": false
+    },
+    {
+      "from": "CON-0445",
+      "target": "00_西方神秘学总图",
+      "resolved": false
+    },
+    {
+      "from": "CON-0446",
+      "target": "02_卡斯塔尼达与唐望文本体系",
+      "resolved": false
+    },
+    {
+      "from": "CON-0447",
+      "target": "02_卡斯塔尼达与唐望文本体系",
+      "resolved": false
+    },
+    {
+      "from": "CON-0448",
+      "target": "02_卡斯塔尼达与唐望文本体系",
+      "resolved": false
+    },
+    {
+      "from": "CON-0449",
+      "target": "02_卡斯塔尼达与唐望文本体系",
+      "resolved": false
+    },
+    {
+      "from": "CON-0450",
+      "target": "02_卡斯塔尼达与唐望文本体系",
+      "resolved": false
+    },
+    {
+      "from": "CON-0451",
+      "target": "02_卡斯塔尼达与唐望文本体系",
+      "resolved": false
+    },
+    {
+      "from": "CON-0452",
+      "target": "02_卡斯塔尼达与唐望文本体系",
+      "resolved": false
+    },
+    {
+      "from": "CON-0453",
+      "target": "02_卡斯塔尼达与唐望文本体系",
+      "resolved": false
+    },
+    {
+      "from": "CON-0454",
+      "target": "02_卡斯塔尼达与唐望文本体系",
+      "resolved": false
+    },
+    {
+      "from": "CON-0455",
+      "target": "02_卡斯塔尼达与唐望文本体系",
+      "resolved": false
+    },
+    {
+      "from": "CON-0456",
+      "target": "02_卡斯塔尼达与唐望文本体系",
+      "resolved": false
+    },
+    {
+      "from": "CON-0457",
+      "target": "01_墨西哥与中美洲历史宗教",
+      "resolved": false
+    },
+    {
+      "from": "WRK-0467",
+      "target": "RWS_78_IMAGE_INDEX",
+      "resolved": false
+    }
+  ],
+  "edge_broken": [],
+  "term_hits": {
+    "Golden Dawn": 6,
+    "Book T": 84,
+    "Mathers": 11,
+    "Crowley": 5,
+    "Papus": 8,
+    "Éliphas Lévi": 9,
+    "Eliphas Levi": 0,
+    "Waite": 146,
+    "Rider-Waite": 8,
+    "RWS": 91
+  },
+  "dup": []
+}

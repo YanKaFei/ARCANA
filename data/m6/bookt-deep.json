@@ -1,0 +1,112 @@
+{
+  "cards": 78,
+  "nonempty": 78,
+  "min": 32,
+  "max": 1200,
+  "truncatedAt1200": 1,
+  "cappedAt220": 1,
+  "court": 16,
+  "courtCandidates": [
+    {
+      "card_id": "RWS-32",
+      "name": "权杖侍从",
+      "text": "- Book T 原名：Knave of Wands；等级 Princess (He final)；四字神名 He final。\n- 双重元素：Earth of Fire；星象/区域：North Pole quadrant。\n- 神秘学名称：The Princess of the Shining Flame; Rose",
+      "status": "candidate_unresolved"
+    },
+    {
+      "card_id": "RWS-33",
+      "name": "权杖骑士",
+      "text": "- Book T 原名：King of Wands；等级 Prince (Vau)；四字神名 Vau。\n- 双重元素：Air of Fire；星象/区域：20° Cancer to 20° Leo。\n- 神秘学名称：The Prince of the Chariot of Fire。\n- RWS 名义对应候选：Knig",
+      "status": "candidate_unresolved"
+    },
+    {
+      "card_id": "RWS-34",
+      "name": "权杖王后",
+      "text": "- Book T 原名：Queen of Wands；等级 Queen (He)；四字神名 He。\n- 双重元素：Water of Fire；星象/区域：Pisces last decan to Aries 20°。\n- 神秘学名称：The Queen of the Thrones of Flame。\n- RWS 名义",
+      "status": "candidate_unresolved"
+    },
+    {
+      "card_id": "RWS-35",
+      "name": "权杖国王",
+      "text": "- Book T 原名：Knight of Wands；等级 King (Yod)；四字神名 Yod。\n- 双重元素：Fire of Fire；星象/区域：Scorpio 20° to Sagittarius decans 1-2。\n- 神秘学名称：The Lord of the Flame and Lightning",
+      "status": "candidate_unresolved"
+    },
+    {
+      "card_id": "RWS-46",
+      "name": "圣杯侍从",
+      "text": "- Book T 原名：Knave of Cups；等级 Princess (He final)；四字神名 He final。\n- 双重元素：Earth of Water；星象/区域：Kether quadrant。\n- 神秘学名称：The Princess of the Waters; Lotus of the Pa",
+      "status": "candidate_unresolved"
+    },
+    {
+      "card_id": "RWS-47",
+      "name": "圣杯骑士",
+      "text": "- Book T 原名：King of Cups；等级 Prince (Vau)；四字神名 Vau。\n- 双重元素：Air of Water；星象/区域：20° Libra to 20° Scorpio。\n- 神秘学名称：The Prince of the Chariot of the Waters。\n- RWS 名义",
+      "status": "candidate_unresolved"
+    },
+    {
+      "card_id": "RWS-48",
+      "name": "圣杯王后",
+      "text": "- Book T 原名：Queen of Cups；等级 Queen (He)；四字神名 He。\n- 双重元素：Water of Water；星象/区域：20° Gemini to 20° Cancer。\n- 神秘学名称：The Queen of the Thrones of the Waters。\n- RWS 名义对",
+      "status": "candidate_unresolved"
+    },
+    {
+      "card_id": "RWS-49",
+      "name": "圣杯国王",
+      "text": "- Book T 原名：Knight of Cups；等级 King (Yod)；四字神名 Yod。\n- 双重元素：Fire of Water；星象/区域：20° Aquarius to 20° Pisces。\n- 神秘学名称：The Lord of the Waves and the Waters; King of ",
+      "status": "candidate_unresolved"
+    },
+    {
+      "card_id": "RWS-60",
+      "name": "宝剑侍从",
+      "text": "- Book T 原名：Knave of Swords；等级 Princess (He final)；四字神名 He final。\n- 双重元素：Earth of Air；星象/区域：Kether quadrant。\n- 神秘学名称：The Princess of the Rushing Winds; Lotus of",
+      "status": "candidate_unresolved"
+    },
+    {
+      "card_id": "RWS-61",
+      "name": "宝剑骑士",
+      "text": "- Book T 原名：King of Swords；等级 Prince (Vau)；四字神名 Vau。\n- 双重元素：Air of Air；星象/区域：20° Capricorn to 20° Aquarius。\n- 神秘学名称：The Prince of the Chariot of the Winds。\n- RW",
+      "status": "candidate_unresolved"
+    },
+    {
+      "card_id": "RWS-62",
+      "name": "宝剑王后",
+      "text": "- Book T 原名：Queen of Swords；等级 Queen (He)；四字神名 He。\n- 双重元素：Water of Air；星象/区域：20° Virgo to 20° Libra。\n- 神秘学名称：The Queen of the Thrones of Air。\n- RWS 名义对应候选：Queen",
+      "status": "candidate_unresolved"
+    },
+    {
+      "card_id": "RWS-63",
+      "name": "宝剑国王",
+      "text": "- Book T 原名：Knight of Swords；等级 King (Yod)；四字神名 Yod。\n- 双重元素：Fire of Air；星象/区域：20° Taurus to 20° Gemini。\n- 神秘学名称：The Lord of the Wind and the Breezes; King of th",
+      "status": "candidate_unresolved"
+    },
+    {
+      "card_id": "RWS-74",
+      "name": "星币侍从",
+      "text": "- Book T 原名：Knave of Pentacles；等级 Princess (He final)；四字神名 He final。\n- 双重元素：Earth of Earth；星象/区域：North Pole of ecliptic quadrant。\n- 神秘学名称：The Princess of the Ec",
+      "status": "candidate_unresolved"
+    },
+    {
+      "card_id": "RWS-75",
+      "name": "星币骑士",
+      "text": "- Book T 原名：King of Pentacles；等级 Prince (Vau)；四字神名 Vau。\n- 双重元素：Air of Earth；星象/区域：20° Aries to 20° Taurus。\n- 神秘学名称：The Prince of the Chariot of Earth。\n- RWS 名义对",
+      "status": "candidate_unresolved"
+    },
+    {
+      "card_id": "RWS-76",
+      "name": "星币王后",
+      "text": "- Book T 原名：Queen of Pentacles；等级 Queen (He)；四字神名 He。\n- 双重元素：Water of Earth；星象/区域：20° Sagittarius to 20° Capricorn。\n- 神秘学名称：The Queen of the Thrones of Earth。\n-",
+      "status": "candidate_unresolved"
+    },
+    {
+      "card_id": "RWS-77",
+      "name": "星币国王",
+      "text": "- Book T 原名：Knight of Pentacles；等级 King (Yod)；四字神名 Yod。\n- 双重元素：Fire of Earth；星象/区域：20° Leo to 20° Virgo。\n- 神秘学名称：The Lord of the Wide and Fertile Land; King of ",
+      "status": "candidate_unresolved"
+    }
+  ],
+  "source_ids": [
+    "SRC-0108",
+    "SRC-0140"
+  ],
+  "note": "Book T 1912 witness, not full Book T and not RWS identity"
+}

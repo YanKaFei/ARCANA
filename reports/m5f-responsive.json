@@ -1,0 +1,902 @@
+[
+  {
+    "w": 375,
+    "h": 667,
+    "path": "/index",
+    "overflow": false,
+    "sw": 375,
+    "iw": 375,
+    "buttonOverflow": 0,
+    "errors": []
+  },
+  {
+    "w": 375,
+    "h": 667,
+    "path": "atlas.html",
+    "overflow": false,
+    "sw": 375,
+    "iw": 375,
+    "buttonOverflow": 1,
+    "errors": []
+  },
+  {
+    "w": 375,
+    "h": 667,
+    "path": "oracle.html?demo=1",
+    "overflow": false,
+    "sw": 375,
+    "iw": 375,
+    "buttonOverflow": 0,
+    "errors": []
+  },
+  {
+    "w": 375,
+    "h": 667,
+    "path": "journal.html",
+    "overflow": false,
+    "sw": 375,
+    "iw": 375,
+    "buttonOverflow": 0,
+    "errors": []
+  },
+  {
+    "w": 375,
+    "h": 667,
+    "path": "collection.html",
+    "overflow": false,
+    "sw": 375,
+    "iw": 375,
+    "buttonOverflow": 0,
+    "errors": []
+  },
+  {
+    "w": 375,
+    "h": 667,
+    "path": "decks.html",
+    "overflow": false,
+    "sw": 375,
+    "iw": 375,
+    "buttonOverflow": 0,
+    "errors": []
+  },
+  {
+    "w": 375,
+    "h": 667,
+    "path": "compare.html",
+    "overflow": false,
+    "sw": 375,
+    "iw": 375,
+    "buttonOverflow": 0,
+    "errors": []
+  },
+  {
+    "w": 375,
+    "h": 667,
+    "path": "constellation.html",
+    "overflow": false,
+    "sw": 375,
+    "iw": 375,
+    "buttonOverflow": 0,
+    "errors": []
+  },
+  {
+    "w": 375,
+    "h": 667,
+    "path": "timeline.html",
+    "overflow": false,
+    "sw": 375,
+    "iw": 375,
+    "buttonOverflow": 0,
+    "errors": []
+  },
+  {
+    "w": 375,
+    "h": 667,
+    "path": "settings.html",
+    "overflow": false,
+    "sw": 375,
+    "iw": 375,
+    "buttonOverflow": 0,
+    "errors": []
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "path": "/index",
+    "overflow": false,
+    "sw": 390,
+    "iw": 390,
+    "buttonOverflow": 0,
+    "errors": []
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "path": "atlas.html",
+    "overflow": false,
+    "sw": 390,
+    "iw": 390,
+    "buttonOverflow": 1,
+    "errors": []
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "path": "oracle.html?demo=1",
+    "overflow": false,
+    "sw": 390,
+    "iw": 390,
+    "buttonOverflow": 0,
+    "errors": []
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "path": "journal.html",
+    "overflow": false,
+    "sw": 390,
+    "iw": 390,
+    "buttonOverflow": 0,
+    "errors": []
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "path": "collection.html",
+    "overflow": false,
+    "sw": 390,
+    "iw": 390,
+    "buttonOverflow": 0,
+    "errors": []
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "path": "decks.html",
+    "overflow": false,
+    "sw": 390,
+    "iw": 390,
+    "buttonOverflow": 0,
+    "errors": []
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "path": "compare.html",
+    "overflow": false,
+    "sw": 390,
+    "iw": 390,
+    "buttonOverflow": 0,
+    "errors": []
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "path": "constellation.html",
+    "overflow": false,
+    "sw": 390,
+    "iw": 390,
+    "buttonOverflow": 0,
+    "errors": []
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "path": "timeline.html",
+    "overflow": false,
+    "sw": 390,
+    "iw": 390,
+    "buttonOverflow": 0,
+    "errors": []
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "path": "settings.html",
+    "overflow": false,
+    "sw": 390,
+    "iw": 390,
+    "buttonOverflow": 0,
+    "errors": []
+  },
+  {
+    "w": 430,
+    "h": 932,
+    "path": "/index",
+    "overflow": false,
+    "sw": 430,
+    "iw": 430,
+    "buttonOverflow": 0,
+    "errors": []
+  },
+  {
+    "w": 430,
+    "h": 932,
+    "path": "atlas.html",
+    "overflow": false,
+    "sw": 430,
+    "iw": 430,
+    "buttonOverflow": 1,
+    "errors": []
+  },
+  {
+    "w": 430,
+    "h": 932,
+    "path": "oracle.html?demo=1",
+    "overflow": false,
+    "sw": 430,
+    "iw": 430,
+    "buttonOverflow": 0,
+    "errors": []
+  },
+  {
+    "w": 430,
+    "h": 932,
+    "path": "journal.html",
+    "overflow": false,
+    "sw": 430,
+    "iw": 430,
+    "buttonOverflow": 0,
+    "errors": []
+  },
+  {
+    "w": 430,
+    "h": 932,
+    "path": "collection.html",
+    "overflow": false,
+    "sw": 430,
+    "iw": 430,
+    "buttonOverflow": 0,
+    "errors": []
+  },
+  {
+    "w": 430,
+    "h": 932,
+    "path": "decks.html",
+    "overflow": false,
+    "sw": 430,
+    "iw": 430,
+    "buttonOverflow": 0,
+    "errors": []
+  },
+  {
+    "w": 430,
+    "h": 932,
+    "path": "compare.html",
+    "overflow": false,
+    "sw": 430,
+    "iw": 430,
+    "buttonOverflow": 0,
+    "errors": []
+  },
+  {
+    "w": 430,
+    "h": 932,
+    "path": "constellation.html",
+    "overflow": false,
+    "sw": 430,
+    "iw": 430,
+    "buttonOverflow": 0,
+    "errors": []
+  },
+  {
+    "w": 430,
+    "h": 932,
+    "path": "timeline.html",
+    "overflow": false,
+    "sw": 430,
+    "iw": 430,
+    "buttonOverflow": 0,
+    "errors": []
+  },
+  {
+    "w": 430,
+    "h": 932,
+    "path": "settings.html",
+    "overflow": false,
+    "sw": 430,
+    "iw": 430,
+    "buttonOverflow": 0,
+    "errors": []
+  },
+  {
+    "w": 768,
+    "h": 1024,
+    "path": "/index",
+    "overflow": false,
+    "sw": 768,
+    "iw": 768,
+    "buttonOverflow": 0,
+    "errors": []
+  },
+  {
+    "w": 768,
+    "h": 1024,
+    "path": "atlas.html",
+    "overflow": false,
+    "sw": 768,
+    "iw": 768,
+    "buttonOverflow": 1,
+    "errors": []
+  },
+  {
+    "w": 768,
+    "h": 1024,
+    "path": "oracle.html?demo=1",
+    "overflow": false,
+    "sw": 768,
+    "iw": 768,
+    "buttonOverflow": 0,
+    "errors": []
+  },
+  {
+    "w": 768,
+    "h": 1024,
+    "path": "journal.html",
+    "overflow": false,
+    "sw": 768,
+    "iw": 768,
+    "buttonOverflow": 0,
+    "errors": []
+  },
+  {
+    "w": 768,
+    "h": 1024,
+    "path": "collection.html",
+    "overflow": false,
+    "sw": 768,
+    "iw": 768,
+    "buttonOverflow": 0,
+    "errors": []
+  },
+  {
+    "w": 768,
+    "h": 1024,
+    "path": "decks.html",
+    "overflow": false,
+    "sw": 768,
+    "iw": 768,
+    "buttonOverflow": 0,
+    "errors": []
+  },
+  {
+    "w": 768,
+    "h": 1024,
+    "path": "compare.html",
+    "overflow": false,
+    "sw": 768,
+    "iw": 768,
+    "buttonOverflow": 0,
+    "errors": []
+  },
+  {
+    "w": 768,
+    "h": 1024,
+    "path": "constellation.html",
+    "overflow": false,
+    "sw": 768,
+    "iw": 768,
+    "buttonOverflow": 0,
+    "errors": []
+  },
+  {
+    "w": 768,
+    "h": 1024,
+    "path": "timeline.html",
+    "overflow": false,
+    "sw": 768,
+    "iw": 768,
+    "buttonOverflow": 0,
+    "errors": []
+  },
+  {
+    "w": 768,
+    "h": 1024,
+    "path": "settings.html",
+    "overflow": false,
+    "sw": 768,
+    "iw": 768,
+    "buttonOverflow": 0,
+    "errors": []
+  },
+  {
+    "w": 1024,
+    "h": 768,
+    "path": "/index",
+    "overflow": false,
+    "sw": 1024,
+    "iw": 1024,
+    "buttonOverflow": 0,
+    "errors": []
+  },
+  {
+    "w": 1024,
+    "h": 768,
+    "path": "atlas.html",
+    "overflow": false,
+    "sw": 1024,
+    "iw": 1024,
+    "buttonOverflow": 1,
+    "errors": []
+  },
+  {
+    "w": 1024,
+    "h": 768,
+    "path": "oracle.html?demo=1",
+    "overflow": false,
+    "sw": 1024,
+    "iw": 1024,
+    "buttonOverflow": 0,
+    "errors": []
+  },
+  {
+    "w": 1024,
+    "h": 768,
+    "path": "journal.html",
+    "overflow": false,
+    "sw": 1024,
+    "iw": 1024,
+    "buttonOverflow": 0,
+    "errors": []
+  },
+  {
+    "w": 1024,
+    "h": 768,
+    "path": "collection.html",
+    "overflow": false,
+    "sw": 1024,
+    "iw": 1024,
+    "buttonOverflow": 0,
+    "errors": []
+  },
+  {
+    "w": 1024,
+    "h": 768,
+    "path": "decks.html",
+    "overflow": false,
+    "sw": 1024,
+    "iw": 1024,
+    "buttonOverflow": 0,
+    "errors": []
+  },
+  {
+    "w": 1024,
+    "h": 768,
+    "path": "compare.html",
+    "overflow": false,
+    "sw": 1024,
+    "iw": 1024,
+    "buttonOverflow": 0,
+    "errors": []
+  },
+  {
+    "w": 1024,
+    "h": 768,
+    "path": "constellation.html",
+    "overflow": false,
+    "sw": 1024,
+    "iw": 1024,
+    "buttonOverflow": 0,
+    "errors": []
+  },
+  {
+    "w": 1024,
+    "h": 768,
+    "path": "timeline.html",
+    "overflow": false,
+    "sw": 1024,
+    "iw": 1024,
+    "buttonOverflow": 0,
+    "errors": []
+  },
+  {
+    "w": 1024,
+    "h": 768,
+    "path": "settings.html",
+    "overflow": false,
+    "sw": 1024,
+    "iw": 1024,
+    "buttonOverflow": 0,
+    "errors": []
+  },
+  {
+    "w": 1280,
+    "h": 700,
+    "path": "/index",
+    "overflow": false,
+    "sw": 1280,
+    "iw": 1280,
+    "buttonOverflow": 0,
+    "errors": []
+  },
+  {
+    "w": 1280,
+    "h": 700,
+    "path": "atlas.html",
+    "overflow": false,
+    "sw": 1280,
+    "iw": 1280,
+    "buttonOverflow": 1,
+    "errors": []
+  },
+  {
+    "w": 1280,
+    "h": 700,
+    "path": "oracle.html?demo=1",
+    "overflow": false,
+    "sw": 1280,
+    "iw": 1280,
+    "buttonOverflow": 0,
+    "errors": []
+  },
+  {
+    "w": 1280,
+    "h": 700,
+    "path": "journal.html",
+    "overflow": false,
+    "sw": 1280,
+    "iw": 1280,
+    "buttonOverflow": 0,
+    "errors": []
+  },
+  {
+    "w": 1280,
+    "h": 700,
+    "path": "collection.html",
+    "overflow": false,
+    "sw": 1280,
+    "iw": 1280,
+    "buttonOverflow": 0,
+    "errors": []
+  },
+  {
+    "w": 1280,
+    "h": 700,
+    "path": "decks.html",
+    "overflow": false,
+    "sw": 1280,
+    "iw": 1280,
+    "buttonOverflow": 0,
+    "errors": []
+  },
+  {
+    "w": 1280,
+    "h": 700,
+    "path": "compare.html",
+    "overflow": false,
+    "sw": 1280,
+    "iw": 1280,
+    "buttonOverflow": 0,
+    "errors": []
+  },
+  {
+    "w": 1280,
+    "h": 700,
+    "path": "constellation.html",
+    "overflow": false,
+    "sw": 1280,
+    "iw": 1280,
+    "buttonOverflow": 0,
+    "errors": []
+  },
+  {
+    "w": 1280,
+    "h": 700,
+    "path": "timeline.html",
+    "overflow": false,
+    "sw": 1280,
+    "iw": 1280,
+    "buttonOverflow": 0,
+    "errors": []
+  },
+  {
+    "w": 1280,
+    "h": 700,
+    "path": "settings.html",
+    "overflow": false,
+    "sw": 1280,
+    "iw": 1280,
+    "buttonOverflow": 0,
+    "errors": []
+  },
+  {
+    "w": 1440,
+    "h": 900,
+    "path": "/index",
+    "overflow": false,
+    "sw": 1440,
+    "iw": 1440,
+    "buttonOverflow": 0,
+    "errors": []
+  },
+  {
+    "w": 1440,
+    "h": 900,
+    "path": "atlas.html",
+    "overflow": false,
+    "sw": 1440,
+    "iw": 1440,
+    "buttonOverflow": 1,
+    "errors": []
+  },
+  {
+    "w": 1440,
+    "h": 900,
+    "path": "oracle.html?demo=1",
+    "overflow": false,
+    "sw": 1440,
+    "iw": 1440,
+    "buttonOverflow": 0,
+    "errors": []
+  },
+  {
+    "w": 1440,
+    "h": 900,
+    "path": "journal.html",
+    "overflow": false,
+    "sw": 1440,
+    "iw": 1440,
+    "buttonOverflow": 0,
+    "errors": []
+  },
+  {
+    "w": 1440,
+    "h": 900,
+    "path": "collection.html",
+    "overflow": false,
+    "sw": 1440,
+    "iw": 1440,
+    "buttonOverflow": 0,
+    "errors": []
+  },
+  {
+    "w": 1440,
+    "h": 900,
+    "path": "decks.html",
+    "overflow": false,
+    "sw": 1440,
+    "iw": 1440,
+    "buttonOverflow": 0,
+    "errors": []
+  },
+  {
+    "w": 1440,
+    "h": 900,
+    "path": "compare.html",
+    "overflow": false,
+    "sw": 1440,
+    "iw": 1440,
+    "buttonOverflow": 0,
+    "errors": []
+  },
+  {
+    "w": 1440,
+    "h": 900,
+    "path": "constellation.html",
+    "overflow": false,
+    "sw": 1440,
+    "iw": 1440,
+    "buttonOverflow": 0,
+    "errors": []
+  },
+  {
+    "w": 1440,
+    "h": 900,
+    "path": "timeline.html",
+    "overflow": false,
+    "sw": 1440,
+    "iw": 1440,
+    "buttonOverflow": 0,
+    "errors": []
+  },
+  {
+    "w": 1440,
+    "h": 900,
+    "path": "settings.html",
+    "overflow": false,
+    "sw": 1440,
+    "iw": 1440,
+    "buttonOverflow": 0,
+    "errors": []
+  },
+  {
+    "w": 1920,
+    "h": 1080,
+    "path": "/index",
+    "overflow": false,
+    "sw": 1920,
+    "iw": 1920,
+    "buttonOverflow": 0,
+    "errors": []
+  },
+  {
+    "w": 1920,
+    "h": 1080,
+    "path": "atlas.html",
+    "overflow": false,
+    "sw": 1920,
+    "iw": 1920,
+    "buttonOverflow": 1,
+    "errors": []
+  },
+  {
+    "w": 1920,
+    "h": 1080,
+    "path": "oracle.html?demo=1",
+    "overflow": false,
+    "sw": 1920,
+    "iw": 1920,
+    "buttonOverflow": 0,
+    "errors": []
+  },
+  {
+    "w": 1920,
+    "h": 1080,
+    "path": "journal.html",
+    "overflow": false,
+    "sw": 1920,
+    "iw": 1920,
+    "buttonOverflow": 0,
+    "errors": []
+  },
+  {
+    "w": 1920,
+    "h": 1080,
+    "path": "collection.html",
+    "overflow": false,
+    "sw": 1920,
+    "iw": 1920,
+    "buttonOverflow": 0,
+    "errors": []
+  },
+  {
+    "w": 1920,
+    "h": 1080,
+    "path": "decks.html",
+    "overflow": false,
+    "sw": 1920,
+    "iw": 1920,
+    "buttonOverflow": 0,
+    "errors": []
+  },
+  {
+    "w": 1920,
+    "h": 1080,
+    "path": "compare.html",
+    "overflow": false,
+    "sw": 1920,
+    "iw": 1920,
+    "buttonOverflow": 0,
+    "errors": []
+  },
+  {
+    "w": 1920,
+    "h": 1080,
+    "path": "constellation.html",
+    "overflow": false,
+    "sw": 1920,
+    "iw": 1920,
+    "buttonOverflow": 0,
+    "errors": []
+  },
+  {
+    "w": 1920,
+    "h": 1080,
+    "path": "timeline.html",
+    "overflow": false,
+    "sw": 1920,
+    "iw": 1920,
+    "buttonOverflow": 0,
+    "errors": []
+  },
+  {
+    "w": 1920,
+    "h": 1080,
+    "path": "settings.html",
+    "overflow": false,
+    "sw": 1920,
+    "iw": 1920,
+    "buttonOverflow": 0,
+    "errors": []
+  },
+  {
+    "w": 844,
+    "h": 390,
+    "path": "/index",
+    "overflow": false,
+    "sw": 844,
+    "iw": 844,
+    "buttonOverflow": 0,
+    "errors": []
+  },
+  {
+    "w": 844,
+    "h": 390,
+    "path": "atlas.html",
+    "overflow": false,
+    "sw": 844,
+    "iw": 844,
+    "buttonOverflow": 1,
+    "errors": []
+  },
+  {
+    "w": 844,
+    "h": 390,
+    "path": "oracle.html?demo=1",
+    "overflow": false,
+    "sw": 844,
+    "iw": 844,
+    "buttonOverflow": 0,
+    "errors": []
+  },
+  {
+    "w": 844,
+    "h": 390,
+    "path": "journal.html",
+    "overflow": false,
+    "sw": 844,
+    "iw": 844,
+    "buttonOverflow": 0,
+    "errors": []
+  },
+  {
+    "w": 844,
+    "h": 390,
+    "path": "collection.html",
+    "overflow": false,
+    "sw": 844,
+    "iw": 844,
+    "buttonOverflow": 0,
+    "errors": []
+  },
+  {
+    "w": 844,
+    "h": 390,
+    "path": "decks.html",
+    "overflow": false,
+    "sw": 844,
+    "iw": 844,
+    "buttonOverflow": 0,
+    "errors": []
+  },
+  {
+    "w": 844,
+    "h": 390,
+    "path": "compare.html",
+    "overflow": false,
+    "sw": 844,
+    "iw": 844,
+    "buttonOverflow": 0,
+    "errors": []
+  },
+  {
+    "w": 844,
+    "h": 390,
+    "path": "constellation.html",
+    "overflow": false,
+    "sw": 844,
+    "iw": 844,
+    "buttonOverflow": 0,
+    "errors": []
+  },
+  {
+    "w": 844,
+    "h": 390,
+    "path": "timeline.html",
+    "overflow": false,
+    "sw": 844,
+    "iw": 844,
+    "buttonOverflow": 0,
+    "errors": []
+  },
+  {
+    "w": 844,
+    "h": 390,
+    "path": "settings.html",
+    "overflow": false,
+    "sw": 844,
+    "iw": 844,
+    "buttonOverflow": 0,
+    "errors": []
+  }
+]

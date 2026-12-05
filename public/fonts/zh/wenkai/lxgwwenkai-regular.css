@@ -1,0 +1,11 @@
+/* LXGW WenKai — one merged subset for the ARCANA character set (OFL-1.1).
+   Built from the 97 official unicode-range slices by scripts/build-wenkai-subset.py.
+   The 97 source slices remain in files/ for reproducibility, but this page
+   requests one 277 KB WOFF2 instead of 20–24 range slices. */
+@font-face {
+  font-family: 'LXGW WenKai';
+  font-style: normal;
+  font-weight: 400;
+  font-display: optional;
+  src: url('./lxgwwenkai-subset.woff2') format('woff2');
+}

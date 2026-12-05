@@ -1,0 +1,1235 @@
+{
+  "whitelist": {
+    "brand_and_technical": [
+      "ARCANA",
+      "ATLAS",
+      "M0",
+      "M1",
+      "M1.1",
+      "M2",
+      "M4",
+      "M5",
+      "L2",
+      "L3",
+      "RWS",
+      "CSS",
+      "HTML",
+      "WebGL",
+      "CST",
+      "MMXXVI",
+      "SRC",
+      "RSCH",
+      "IMG",
+      "CSP",
+      "FPS",
+      "WAAPI",
+      "AI",
+      "Noto Serif SC",
+      "Noto Sans SC",
+      "LXGW WenKai"
+    ],
+    "source_words": [
+      "A.",
+      "E.",
+      "Waite",
+      "The",
+      "Pictorial",
+      "Key",
+      "to",
+      "the",
+      "Tarot",
+      "Book",
+      "T",
+      "Equinox",
+      "Wikisource",
+      "Wikimedia",
+      "Commons",
+      "public",
+      "domain",
+      "printing",
+      "image",
+      "record",
+      "source",
+      "rights",
+      "review",
+      "pending",
+      "machine",
+      "draft",
+      "Part",
+      "II",
+      "III",
+      "Golden",
+      "Dawn",
+      "Crowley",
+      "Urim",
+      "Thummim",
+      "Tora",
+      "Mem",
+      "Scorpio",
+      "Air",
+      "Water",
+      "Mars"
+    ],
+    "card_names_latin": true,
+    "quote_blocks_allowed": true,
+    "note": "English is permitted for source titles, original quotations, historical names, Latin card names displayed as secondary text, technical identifiers and the ARCANA secondary mark. UI controls must be Chinese.",
+    "secondary_latin": [
+      "Ace of Cups",
+      "Ace of Pentacles",
+      "Ace of Swords",
+      "Ace of Wands",
+      "Atlas",
+      "Atlas coverage",
+      "Death",
+      "EMBLEMA",
+      "Eight of Cups",
+      "Eight of Pentacles",
+      "Eight of Swords",
+      "Eight of Wands",
+      "Five of Cups",
+      "Five of Pentacles",
+      "Five of Swords",
+      "Five of Wands",
+      "Four of Cups",
+      "Four of Pentacles",
+      "Four of Swords",
+      "Four of Wands",
+      "II",
+      "III",
+      "Judgment",
+      "Justice",
+      "King of Cups",
+      "King of Pentacles",
+      "King of Swords",
+      "King of Wands",
+      "Knight of Cups",
+      "Knight of Pentacles",
+      "Knight of Swords",
+      "Knight of Wands",
+      "Nine of Cups",
+      "Nine of Pentacles",
+      "Nine of Swords",
+      "Nine of Wands",
+      "OBSIDIAN RELIQUARY",
+      "Page of Cups",
+      "Page of Pentacles",
+      "Page of Swords",
+      "Page of Wands",
+      "Part",
+      "Queen of Cups",
+      "Queen of Pentacles",
+      "Queen of Swords",
+      "Queen of Wands",
+      "SUBLUNAR ENGINE",
+      "Seven of Cups",
+      "Seven of Pentacles",
+      "Seven of Swords",
+      "Seven of Wands",
+      "Six of Cups",
+      "Six of Pentacles",
+      "Six of Swords",
+      "Six of Wands",
+      "Strength",
+      "Temperance",
+      "Ten of Cups",
+      "Ten of Pentacles",
+      "Ten of Swords",
+      "Ten of Wands",
+      "The Chariot",
+      "The Devil",
+      "The Emperor",
+      "The Empress",
+      "The Equinox",
+      "The Fool",
+      "The Hanged Man",
+      "The Hermit",
+      "The Hierophant",
+      "The High Priestess",
+      "The Lovers",
+      "The Magician",
+      "The Moon",
+      "The Pictorial Key to the Tarot",
+      "The Star",
+      "The Sun",
+      "The Tower",
+      "The World",
+      "Three of Cups",
+      "Three of Pentacles",
+      "Three of Swords",
+      "Three of Wands",
+      "Two of Cups",
+      "Two of Pentacles",
+      "Two of Swords",
+      "Two of Wands",
+      "Wheel of Fortune"
+    ],
+    "roman": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V",
+      "VI",
+      "VII",
+      "VIII",
+      "IX",
+      "X",
+      "XI",
+      "XII",
+      "XIII",
+      "XIV",
+      "XV",
+      "XVI",
+      "XVII",
+      "XVIII",
+      "XIX",
+      "XX",
+      "XXI"
+    ]
+  },
+  "flaggedTotal": 0,
+  "pages": {
+    "home": {
+      "title": "秘仪 · 塔罗的注意力仪式",
+      "lines": [
+        {
+          "text": "ARCANA",
+          "context": "brand-latin"
+        },
+        {
+          "text": "II",
+          "context": ""
+        },
+        {
+          "text": "如果圣匣没有出现，浏览器未启用 WebGL。你仍可使用二维仪式。",
+          "context": ""
+        }
+      ],
+      "flagged": []
+    },
+    "atlas": {
+      "title": "秘典 · 秘仪",
+      "lines": [
+        {
+          "text": "ARCANA",
+          "context": "brand-latin"
+        },
+        {
+          "text": "一项私人研究实践的公开索引 · ATLAS",
+          "context": ""
+        },
+        {
+          "text": "本地快照 011a0a8 · 第二部分 10 / 22；观察到的 Atlas 最新 4fab990 · 22 / 22，未接入本次索引。",
+          "context": ""
+        },
+        {
+          "text": "张牌 / 公共领域 RWS",
+          "context": ""
+        },
+        {
+          "text": "0 · RWS-00",
+          "context": ""
+        },
+        {
+          "text": "The Fool",
+          "context": "zh"
+        },
+        {
+          "text": "I · RWS-01",
+          "context": ""
+        },
+        {
+          "text": "The Magician",
+          "context": "zh"
+        },
+        {
+          "text": "II · RWS-02",
+          "context": ""
+        },
+        {
+          "text": "The High Priestess",
+          "context": "zh"
+        },
+        {
+          "text": "III · RWS-03",
+          "context": ""
+        },
+        {
+          "text": "The Empress",
+          "context": "zh"
+        },
+        {
+          "text": "IV · RWS-04",
+          "context": ""
+        },
+        {
+          "text": "The Emperor",
+          "context": "zh"
+        },
+        {
+          "text": "V · RWS-05",
+          "context": ""
+        },
+        {
+          "text": "The Hierophant",
+          "context": "zh"
+        },
+        {
+          "text": "VI · RWS-06",
+          "context": ""
+        },
+        {
+          "text": "The Lovers",
+          "context": "zh"
+        },
+        {
+          "text": "VII · RWS-07",
+          "context": ""
+        },
+        {
+          "text": "The Chariot",
+          "context": "zh"
+        },
+        {
+          "text": "VIII · RWS-08",
+          "context": ""
+        },
+        {
+          "text": "Strength",
+          "context": "zh"
+        },
+        {
+          "text": "IX · RWS-09",
+          "context": ""
+        },
+        {
+          "text": "The Hermit",
+          "context": "zh"
+        },
+        {
+          "text": "X · RWS-10",
+          "context": ""
+        },
+        {
+          "text": "Wheel of Fortune",
+          "context": "zh"
+        },
+        {
+          "text": "XI · RWS-11",
+          "context": ""
+        },
+        {
+          "text": "Justice",
+          "context": "zh"
+        },
+        {
+          "text": "XII · RWS-12",
+          "context": ""
+        },
+        {
+          "text": "The Hanged Man",
+          "context": "zh"
+        },
+        {
+          "text": "XIII · RWS-13",
+          "context": ""
+        },
+        {
+          "text": "Death",
+          "context": "zh"
+        },
+        {
+          "text": "XIV · RWS-14",
+          "context": ""
+        },
+        {
+          "text": "Temperance",
+          "context": "zh"
+        },
+        {
+          "text": "XV · RWS-15",
+          "context": ""
+        },
+        {
+          "text": "The Devil",
+          "context": "zh"
+        },
+        {
+          "text": "XVI · RWS-16",
+          "context": ""
+        },
+        {
+          "text": "The Tower",
+          "context": "zh"
+        },
+        {
+          "text": "XVII · RWS-17",
+          "context": ""
+        },
+        {
+          "text": "The Star",
+          "context": "zh"
+        },
+        {
+          "text": "XVIII · RWS-18",
+          "context": ""
+        },
+        {
+          "text": "The Moon",
+          "context": "zh"
+        },
+        {
+          "text": "XIX · RWS-19",
+          "context": ""
+        },
+        {
+          "text": "The Sun",
+          "context": "zh"
+        },
+        {
+          "text": "XX · RWS-20",
+          "context": ""
+        },
+        {
+          "text": "Judgment",
+          "context": "zh"
+        },
+        {
+          "text": "XXI · RWS-21",
+          "context": ""
+        },
+        {
+          "text": "The World",
+          "context": "zh"
+        },
+        {
+          "text": "Ace · RWS-22",
+          "context": ""
+        },
+        {
+          "text": "Ace of Wands",
+          "context": "zh"
+        },
+        {
+          "text": "Two · RWS-23",
+          "context": ""
+        },
+        {
+          "text": "Two of Wands",
+          "context": "zh"
+        },
+        {
+          "text": "Three · RWS-24",
+          "context": ""
+        },
+        {
+          "text": "Three of Wands",
+          "context": "zh"
+        },
+        {
+          "text": "Four · RWS-25",
+          "context": ""
+        },
+        {
+          "text": "Four of Wands",
+          "context": "zh"
+        },
+        {
+          "text": "Five · RWS-26",
+          "context": ""
+        },
+        {
+          "text": "Five of Wands",
+          "context": "zh"
+        },
+        {
+          "text": "Six · RWS-27",
+          "context": ""
+        },
+        {
+          "text": "Six of Wands",
+          "context": "zh"
+        },
+        {
+          "text": "Seven · RWS-28",
+          "context": ""
+        },
+        {
+          "text": "Seven of Wands",
+          "context": "zh"
+        },
+        {
+          "text": "Eight · RWS-29",
+          "context": ""
+        },
+        {
+          "text": "Eight of Wands",
+          "context": "zh"
+        },
+        {
+          "text": "Nine · RWS-30",
+          "context": ""
+        },
+        {
+          "text": "Nine of Wands",
+          "context": "zh"
+        },
+        {
+          "text": "Ten · RWS-31",
+          "context": ""
+        },
+        {
+          "text": "Ten of Wands",
+          "context": "zh"
+        },
+        {
+          "text": "Page · RWS-32",
+          "context": ""
+        },
+        {
+          "text": "Page of Wands",
+          "context": "zh"
+        },
+        {
+          "text": "Knight · RWS-33",
+          "context": ""
+        },
+        {
+          "text": "Knight of Wands",
+          "context": "zh"
+        },
+        {
+          "text": "Queen · RWS-34",
+          "context": ""
+        },
+        {
+          "text": "Queen of Wands",
+          "context": "zh"
+        },
+        {
+          "text": "King · RWS-35",
+          "context": ""
+        },
+        {
+          "text": "King of Wands",
+          "context": "zh"
+        },
+        {
+          "text": "Ace · RWS-36",
+          "context": ""
+        },
+        {
+          "text": "Ace of Cups",
+          "context": "zh"
+        },
+        {
+          "text": "Two · RWS-37",
+          "context": ""
+        },
+        {
+          "text": "Two of Cups",
+          "context": "zh"
+        },
+        {
+          "text": "Three · RWS-38",
+          "context": ""
+        },
+        {
+          "text": "Three of Cups",
+          "context": "zh"
+        },
+        {
+          "text": "Four · RWS-39",
+          "context": ""
+        },
+        {
+          "text": "Four of Cups",
+          "context": "zh"
+        },
+        {
+          "text": "Five · RWS-40",
+          "context": ""
+        },
+        {
+          "text": "Five of Cups",
+          "context": "zh"
+        },
+        {
+          "text": "Six · RWS-41",
+          "context": ""
+        },
+        {
+          "text": "Six of Cups",
+          "context": "zh"
+        },
+        {
+          "text": "Seven · RWS-42",
+          "context": ""
+        },
+        {
+          "text": "Seven of Cups",
+          "context": "zh"
+        },
+        {
+          "text": "Eight · RWS-43",
+          "context": ""
+        },
+        {
+          "text": "Eight of Cups",
+          "context": "zh"
+        },
+        {
+          "text": "Nine · RWS-44",
+          "context": ""
+        },
+        {
+          "text": "Nine of Cups",
+          "context": "zh"
+        },
+        {
+          "text": "Ten · RWS-45",
+          "context": ""
+        },
+        {
+          "text": "Ten of Cups",
+          "context": "zh"
+        },
+        {
+          "text": "Page · RWS-46",
+          "context": ""
+        },
+        {
+          "text": "Page of Cups",
+          "context": "zh"
+        },
+        {
+          "text": "Knight · RWS-47",
+          "context": ""
+        },
+        {
+          "text": "Knight of Cups",
+          "context": "zh"
+        },
+        {
+          "text": "Queen · RWS-48",
+          "context": ""
+        },
+        {
+          "text": "Queen of Cups",
+          "context": "zh"
+        },
+        {
+          "text": "King · RWS-49",
+          "context": ""
+        },
+        {
+          "text": "King of Cups",
+          "context": "zh"
+        },
+        {
+          "text": "Ace · RWS-50",
+          "context": ""
+        },
+        {
+          "text": "Ace of Swords",
+          "context": "zh"
+        },
+        {
+          "text": "Two · RWS-51",
+          "context": ""
+        },
+        {
+          "text": "Two of Swords",
+          "context": "zh"
+        },
+        {
+          "text": "Three · RWS-52",
+          "context": ""
+        },
+        {
+          "text": "Three of Swords",
+          "context": "zh"
+        },
+        {
+          "text": "Four · RWS-53",
+          "context": ""
+        },
+        {
+          "text": "Four of Swords",
+          "context": "zh"
+        },
+        {
+          "text": "Five · RWS-54",
+          "context": ""
+        },
+        {
+          "text": "Five of Swords",
+          "context": "zh"
+        },
+        {
+          "text": "Six · RWS-55",
+          "context": ""
+        },
+        {
+          "text": "Six of Swords",
+          "context": "zh"
+        },
+        {
+          "text": "Seven · RWS-56",
+          "context": ""
+        },
+        {
+          "text": "Seven of Swords",
+          "context": "zh"
+        },
+        {
+          "text": "Eight · RWS-57",
+          "context": ""
+        },
+        {
+          "text": "Eight of Swords",
+          "context": "zh"
+        },
+        {
+          "text": "Nine · RWS-58",
+          "context": ""
+        },
+        {
+          "text": "Nine of Swords",
+          "context": "zh"
+        },
+        {
+          "text": "Ten · RWS-59",
+          "context": ""
+        },
+        {
+          "text": "Ten of Swords",
+          "context": "zh"
+        },
+        {
+          "text": "Page · RWS-60",
+          "context": ""
+        },
+        {
+          "text": "Page of Swords",
+          "context": "zh"
+        },
+        {
+          "text": "Knight · RWS-61",
+          "context": ""
+        },
+        {
+          "text": "Knight of Swords",
+          "context": "zh"
+        },
+        {
+          "text": "Queen · RWS-62",
+          "context": ""
+        },
+        {
+          "text": "Queen of Swords",
+          "context": "zh"
+        },
+        {
+          "text": "King · RWS-63",
+          "context": ""
+        },
+        {
+          "text": "King of Swords",
+          "context": "zh"
+        },
+        {
+          "text": "Ace · RWS-64",
+          "context": ""
+        },
+        {
+          "text": "Ace of Pentacles",
+          "context": "zh"
+        },
+        {
+          "text": "Two · RWS-65",
+          "context": ""
+        },
+        {
+          "text": "Two of Pentacles",
+          "context": "zh"
+        },
+        {
+          "text": "Three · RWS-66",
+          "context": ""
+        },
+        {
+          "text": "Three of Pentacles",
+          "context": "zh"
+        },
+        {
+          "text": "Four · RWS-67",
+          "context": ""
+        },
+        {
+          "text": "Four of Pentacles",
+          "context": "zh"
+        },
+        {
+          "text": "Five · RWS-68",
+          "context": ""
+        },
+        {
+          "text": "Five of Pentacles",
+          "context": "zh"
+        },
+        {
+          "text": "Six · RWS-69",
+          "context": ""
+        },
+        {
+          "text": "Six of Pentacles",
+          "context": "zh"
+        },
+        {
+          "text": "Seven · RWS-70",
+          "context": ""
+        },
+        {
+          "text": "Seven of Pentacles",
+          "context": "zh"
+        },
+        {
+          "text": "Eight · RWS-71",
+          "context": ""
+        },
+        {
+          "text": "Eight of Pentacles",
+          "context": "zh"
+        },
+        {
+          "text": "Nine · RWS-72",
+          "context": ""
+        },
+        {
+          "text": "Nine of Pentacles",
+          "context": "zh"
+        },
+        {
+          "text": "Ten · RWS-73",
+          "context": ""
+        },
+        {
+          "text": "Ten of Pentacles",
+          "context": "zh"
+        },
+        {
+          "text": "Page · RWS-74",
+          "context": ""
+        },
+        {
+          "text": "Page of Pentacles",
+          "context": "zh"
+        },
+        {
+          "text": "Knight · RWS-75",
+          "context": ""
+        },
+        {
+          "text": "Knight of Pentacles",
+          "context": "zh"
+        },
+        {
+          "text": "Queen · RWS-76",
+          "context": ""
+        },
+        {
+          "text": "Queen of Pentacles",
+          "context": "zh"
+        },
+        {
+          "text": "King · RWS-77",
+          "context": ""
+        },
+        {
+          "text": "King of Pentacles",
+          "context": "zh"
+        },
+        {
+          "text": "图像：RWS 1909/1910 · 公共领域",
+          "context": ""
+        }
+      ],
+      "flagged": []
+    },
+    "oracle": {
+      "title": "释读 · 秘仪",
+      "lines": [
+        {
+          "text": "ARCANA",
+          "context": "brand-latin"
+        },
+        {
+          "text": "The Fool · 正位",
+          "context": ""
+        },
+        {
+          "text": "The Hanged Man · 正位",
+          "context": ""
+        },
+        {
+          "text": "Five of Cups · 正位",
+          "context": ""
+        },
+        {
+          "text": "每张牌的 Waite 条目先于解释出现。这些是占卜条目，不是对整个传统的总结。凡秘典只有机器草稿或工作性转述之处，标签保持可见。",
+          "context": ""
+        },
+        {
+          "text": "Waite 第三部分 · 原文",
+          "context": "tag"
+        },
+        {
+          "text": "“Folly, mania, extravagance, intoxication, delirium, frenzy, bewrayment. Reversed: Negligence, absence, distribution, carelessness, apathy, nullity, vanity.”",
+          "context": "en"
+        },
+        {
+          "text": "RSCH-0029 · 基础摘录 · 待审校 · 机器草稿",
+          "context": "tag"
+        },
+        {
+          "text": "Waite 第三部分 · 原文",
+          "context": "tag"
+        },
+        {
+          "text": "“Wisdom, circumspection, discernment, trials, sacrifice, intuition, divination, prophecy. Reversed: Selfishness, the crowd, body politic.”",
+          "context": "en"
+        },
+        {
+          "text": "RSCH-0031 · 基础摘录 · 待审校 · 机器草稿",
+          "context": "tag"
+        },
+        {
+          "text": "Waite 第三部分 · 原文",
+          "context": "tag"
+        },
+        {
+          "text": "“A card of loss, but something remains over; three taken, two left; inheritance/transmission, not as expected. Reversed: news, alliances, return, false projects.”",
+          "context": "en"
+        },
+        {
+          "text": "RSCH-0033 · 基础摘录 · 待审校 · 无中文译文",
+          "context": "tag"
+        },
+        {
+          "text": "图像状态 · 已观察 · RSCH-0029",
+          "context": "tag"
+        },
+        {
+          "text": "Book T · 1912 文本见证。",
+          "context": "small"
+        },
+        {
+          "text": "本地索引没有这张牌的 Book T 摘录。",
+          "context": "small"
+        },
+        {
+          "text": "图像状态 · 已观察 · RSCH-0031",
+          "context": "tag"
+        },
+        {
+          "text": "Book T · 1912 文本见证。",
+          "context": "small"
+        },
+        {
+          "text": "12 The Hanged: The Spirit of the Mighty Waters; Mem; Water",
+          "context": "small"
+        },
+        {
+          "text": "图像状态 · 已观察 · RSCH-0033",
+          "context": "tag"
+        },
+        {
+          "text": "Book T · 1912 文本见证。",
+          "context": "small"
+        },
+        {
+          "text": "5 of Cups: Loss in Pleasure; Mars; Scorpio",
+          "context": "small"
+        },
+        {
+          "text": "Waite 把愚者描述为“寻求经验的精神”；倒吊人是“生命悬置，但仍是生命，不是死亡”；圣杯五是一张关于失去的牌，但仍有东西留下。放在一起，这个场并不要求更快的答案，而是在问：这个开始能否在被人以另一种方式看见之后继续存在。",
+          "context": ""
+        },
+        {
+          "text": "Book T 的对应（风；水/מ；天蝎座火星）属于金色黎明会的文本见证。它们被标为另一套系统，不用来覆盖 Waite 的占卜条目。",
+          "context": "small"
+        },
+        {
+          "text": "Waite 第三部分已提取",
+          "context": ""
+        },
+        {
+          "text": "Waite 第二部分全文（大牌）",
+          "context": ""
+        },
+        {
+          "text": "所有计数来自秘典覆盖报告（M51/M55）。AI 生成的记录仍为",
+          "context": "small"
+        },
+        {
+          "text": "本地快照 011a0a8 · Part II 10 / 22；观察到的 Atlas 最新 4fab990 · 22 / 22（未接入本次释读）。",
+          "context": "small snapshot-line"
+        },
+        {
+          "text": "A. E. Waite《塔罗图像之钥》（1922 年印本），Wikisource",
+          "context": "source-list"
+        },
+        {
+          "text": "SRC-0108 · B · public_domain_verified",
+          "context": "source-list"
+        },
+        {
+          "text": "Book T /《塔罗牌描述》，《春分》I:8（1912）",
+          "context": "source-list"
+        },
+        {
+          "text": "SRC-0140 · A · public_domain_verified",
+          "context": "source-list"
+        },
+        {
+          "text": "RWS 愚者，Wikimedia Commons",
+          "context": "source-list"
+        },
+        {
+          "text": "IMG-0026 · A · Public domain (US, pre-1929)",
+          "context": "source-list"
+        },
+        {
+          "text": "愚者 · RSCH-0029",
+          "context": "source-list"
+        },
+        {
+          "text": "RSCH-0029 · 本地档案 · 公共领域扫描",
+          "context": "source-list"
+        },
+        {
+          "text": "倒吊人 · RSCH-0031",
+          "context": "source-list"
+        },
+        {
+          "text": "RSCH-0031 · 本地档案 · 公共领域扫描",
+          "context": "source-list"
+        },
+        {
+          "text": "圣杯五 · RSCH-0033",
+          "context": "source-list"
+        },
+        {
+          "text": "RSCH-0033 · 本地档案 · 公共领域扫描",
+          "context": "source-list"
+        }
+      ],
+      "flagged": []
+    },
+    "lab": {
+      "title": "材质实验室 · 秘仪",
+      "lines": [
+        {
+          "text": "ARCANA",
+          "context": "brand-latin"
+        },
+        {
+          "text": "六张历史 RWS 牌面，三种材质方向，一套几何。这里用于观看，不用于生产；每个控制都是真的。",
+          "context": ""
+        },
+        {
+          "text": "The Fool",
+          "context": "lab-zh"
+        },
+        {
+          "text": "RWS 1909/1910 · 公共领域",
+          "context": ""
+        },
+        {
+          "text": "六张牌面是 M1 使用的 1909/1910 RWS 扫描；不使用现代重印本。",
+          "context": ""
+        }
+      ],
+      "flagged": []
+    },
+    "compare": {
+      "title": "六牌材质对照 · 秘仪",
+      "lines": [
+        {
+          "text": "ARCANA",
+          "context": "brand-latin"
+        },
+        {
+          "text": "同样的六张牌面，置于三种材质方向之下。没有图像生成，没有现代重印本；只有公共领域的 RWS 扫描与程序化材质系统。",
+          "context": ""
+        },
+        {
+          "text": "来源：RWS 1909/1910 · 公共领域",
+          "context": ""
+        }
+      ],
+      "flagged": []
+    },
+    "typo": {
+      "title": "字体实验室 · 秘仪",
+      "lines": [
+        {
+          "text": "ARCANA",
+          "context": "brand-latin"
+        },
+        {
+          "text": "II",
+          "context": ""
+        },
+        {
+          "text": "III",
+          "context": ""
+        },
+        {
+          "text": "IV",
+          "context": ""
+        },
+        {
+          "text": "THE FOOL · 0",
+          "context": "SPAN"
+        },
+        {
+          "text": "THE HANGED MAN · XII",
+          "context": "SPAN"
+        },
+        {
+          "text": "FIVE OF CUPS · V",
+          "context": "SPAN"
+        },
+        {
+          "text": "Waite 把愚者描述为“寻求经验的精神”；倒吊人是“生命悬置，但仍是生命，不是死亡”；圣杯五是一张关于失去的牌，但仍有东西留下。放在一起，这个场并不要求更快的答案，而是在问：这个开始能否在被人以另一种方式看见之后继续存在。",
+          "context": ""
+        },
+        {
+          "text": "“The spirit in search of experience.”",
+          "context": "BLOCKQUOTE"
+        },
+        {
+          "text": "— A. E. Waite,",
+          "context": "CITE"
+        },
+        {
+          "text": "The Pictorial Key to the Tarot",
+          "context": "CITE"
+        },
+        {
+          "text": ", 1922 · SRC-0108",
+          "context": "CITE"
+        },
+        {
+          "text": "Waite,",
+          "context": "src-line"
+        },
+        {
+          "text": "The Pictorial Key to the Tarot",
+          "context": "src-line"
+        },
+        {
+          "text": "(1922) · SRC-0108",
+          "context": "src-line"
+        },
+        {
+          "text": "Book T,",
+          "context": "src-line"
+        },
+        {
+          "text": "The Equinox",
+          "context": "src-line"
+        },
+        {
+          "text": "I:8 (1912) · SRC-0140",
+          "context": "src-line"
+        },
+        {
+          "text": "秘典快照 011a0a8 · 演示样本 · 待审校 · 78/78 Waite III · 10/22 Part II",
+          "context": ""
+        },
+        {
+          "text": "THE FOOL",
+          "context": ""
+        },
+        {
+          "text": "THE HANGED MAN",
+          "context": ""
+        },
+        {
+          "text": "FIVE OF CUPS",
+          "context": ""
+        },
+        {
+          "text": "Noto Serif SC 主标题与正文；大字疏排、居中、深色留白。它最接近“黑曜圣匣”，但长文会显得过于正式。",
+          "context": "type-notes"
+        },
+        {
+          "text": "LXGW WenKai 承担正文与批注；Noto Serif SC 做章节。它让 B 空间像一本被读过的书，但小字号需要更大的行距。",
+          "context": "type-notes"
+        },
+        {
+          "text": "Noto Sans SC 统一标题与界面；精确网格、更紧的字距、更少的装饰。它清楚，但神秘感最弱。",
+          "context": "type-notes"
+        }
+      ],
+      "flagged": []
+    },
+    "directions": {
+      "title": "三种方向 · 秘仪",
+      "lines": [
+        {
+          "text": "ARCANA",
+          "context": "brand-latin"
+        },
+        {
+          "text": "OBSIDIAN RELIQUARY",
+          "context": ""
+        },
+        {
+          "text": "EMBLEMA",
+          "context": ""
+        },
+        {
+          "text": "SUBLUNAR ENGINE",
+          "context": ""
+        }
+      ],
+      "flagged": []
+    },
+    "emblema": {
+      "title": "象征秘典 · 方向 B · 秘仪",
+      "lines": [
+        {
+          "text": "ARCANA",
+          "context": ""
+        }
+      ],
+      "flagged": []
+    },
+    "sublunar": {
+      "title": "月下引擎 · 方向 C · 秘仪",
+      "lines": [
+        {
+          "text": "ARCANA",
+          "context": ""
+        },
+        {
+          "text": "时刻 2026.11.28 / 17:18 CST",
+          "context": ""
+        },
+        {
+          "text": "RWS / 78",
+          "context": ""
+        },
+        {
+          "text": "MMXXVI",
+          "context": ""
+        }
+      ],
+      "flagged": []
+    }
+  }
+}

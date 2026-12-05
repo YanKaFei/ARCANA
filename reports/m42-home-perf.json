@@ -1,0 +1,38 @@
+{
+  "a": {
+    "dcl": 215,
+    "load": 226,
+    "fcp": 132,
+    "transfer": 14582,
+    "decoded": 14282,
+    "dom": 292,
+    "canvas": true
+  },
+  "b": {
+    "dcl": 143,
+    "load": 156,
+    "fcp": 64,
+    "transfer": 14582,
+    "decoded": 14282,
+    "dom": 292,
+    "canvas": true
+  },
+  "c": {
+    "dcl": 146,
+    "load": 155,
+    "fcp": 68,
+    "transfer": 14582,
+    "decoded": 14282,
+    "dom": 292,
+    "canvas": true
+  },
+  "base": {
+    "dcl": 140,
+    "load": 143,
+    "fcp": 60,
+    "transfer": 14582,
+    "decoded": 14282,
+    "dom": 292,
+    "canvas": true
+  }
+}

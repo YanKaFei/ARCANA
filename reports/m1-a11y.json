@@ -1,0 +1,42 @@
+{
+  "focus1": {
+    "id": "questionInput",
+    "body": "limen inquiry"
+  },
+  "focus2": {
+    "id": "sealAction",
+    "state": "IDLE"
+  },
+  "focus3": {
+    "id": "packetB",
+    "role": "slider",
+    "state": "SHUFFLING"
+  },
+  "ariaValue": "28",
+  "focus4": {
+    "id": "cutStack",
+    "state": "CUTTING"
+  },
+  "focus5": {
+    "tag": "BUTTON",
+    "cls": "frieze-card",
+    "id": "RWS-00",
+    "state": "SELECTING"
+  },
+  "arrow": {
+    "before": "RWS-00",
+    "after": "RWS-12"
+  },
+  "picked": [
+    "RWS-12"
+  ],
+  "names": {
+    "h1": 1,
+    "buttons": 86,
+    "unnamed": 0,
+    "labels": 4,
+    "landmarks": 4
+  },
+  "errors": [],
+  "pass": true
+}

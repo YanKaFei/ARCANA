@@ -1,0 +1,49 @@
+{
+  "inquiry": {
+    "state": "QUESTION",
+    "focus": "questionInput"
+  },
+  "sealed": {
+    "state": "SEALED",
+    "fallback": true,
+    "focus": "stage"
+  },
+  "shuffle": {
+    "phase": "shuffle",
+    "focus": "packetB"
+  },
+  "cut": {
+    "phase": "cut",
+    "focus": ""
+  },
+  "spread": {
+    "phase": "spread",
+    "frieze": 78,
+    "focus": "frieze-card",
+    "ritual": "SELECTING"
+  },
+  "countdown": {
+    "phase": "countdown",
+    "shown": true,
+    "focus": "countdownSkip",
+    "picked": 3
+  },
+  "tabTrap": [
+    "countdownAbort",
+    "countdownSkip"
+  ],
+  "revealed": {
+    "phase": "reveal",
+    "flipped": 3,
+    "enter": true,
+    "focus": "enterReadingBtn"
+  },
+  "reading": {
+    "url": "http://127.0.0.1:5180/oracle.html?reading=1",
+    "cards": 3,
+    "rail": true,
+    "focus": "MAIN"
+  },
+  "errors": [],
+  "pass": true
+}

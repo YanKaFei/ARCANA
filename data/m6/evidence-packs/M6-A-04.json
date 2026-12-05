@@ -1,0 +1,315 @@
+{
+  "case_id": "M6-A-04",
+  "label": "凯尔特十字 · 复杂处境",
+  "spread_id": "celtic",
+  "cards": [
+    {
+      "card_id": "RWS-18",
+      "position_id": "covers",
+      "orientation": "upright"
+    },
+    {
+      "card_id": "RWS-16",
+      "position_id": "crosses",
+      "orientation": "upright"
+    },
+    {
+      "card_id": "RWS-20",
+      "position_id": "crowns",
+      "orientation": "reversed"
+    },
+    {
+      "card_id": "RWS-03",
+      "position_id": "beneath",
+      "orientation": "upright"
+    },
+    {
+      "card_id": "RWS-08",
+      "position_id": "behind",
+      "orientation": "reversed"
+    },
+    {
+      "card_id": "RWS-11",
+      "position_id": "before",
+      "orientation": "upright"
+    },
+    {
+      "card_id": "RWS-07",
+      "position_id": "self",
+      "orientation": "upright"
+    },
+    {
+      "card_id": "RWS-15",
+      "position_id": "house",
+      "orientation": "upright"
+    },
+    {
+      "card_id": "RWS-17",
+      "position_id": "hopes_fears",
+      "orientation": "reversed"
+    },
+    {
+      "card_id": "RWS-21",
+      "position_id": "outcome",
+      "orientation": "reversed"
+    }
+  ],
+  "mode": "traditional-tarot",
+  "claim_evidence": [
+    {
+      "claim_id": "CLM-RWS-03-WAITE-III",
+      "claim_type": "C_TRADITIONAL_DIVINATION",
+      "tradition": "RWS / Waite 1910/1922",
+      "semantic_status": "DIRECT_SUPPORT",
+      "quote_status": "QUOTE_VERIFIED",
+      "rights_status": "public_domain_verified",
+      "locator_id": "LOC-RWS-03-III",
+      "traditional_tarot": true,
+      "source_study": true,
+      "uncertainty_required": true
+    },
+    {
+      "claim_id": "CLM-RWS-03-WAITE-II",
+      "claim_type": "B_AUTHOR_DESCRIPTION",
+      "tradition": "RWS / Waite 1910/1922",
+      "semantic_status": "DIRECT_SUPPORT",
+      "quote_status": "QUOTE_VERIFIED",
+      "rights_status": "public_domain_verified",
+      "locator_id": "LOC-RWS-03-II",
+      "traditional_tarot": true,
+      "source_study": true,
+      "uncertainty_required": true
+    },
+    {
+      "claim_id": "CLM-RWS-07-WAITE-III",
+      "claim_type": "C_TRADITIONAL_DIVINATION",
+      "tradition": "RWS / Waite 1910/1922",
+      "semantic_status": "DIRECT_SUPPORT",
+      "quote_status": "QUOTE_VERIFIED",
+      "rights_status": "public_domain_verified",
+      "locator_id": "LOC-RWS-07-III",
+      "traditional_tarot": true,
+      "source_study": true,
+      "uncertainty_required": true
+    },
+    {
+      "claim_id": "CLM-RWS-07-WAITE-II",
+      "claim_type": "B_AUTHOR_DESCRIPTION",
+      "tradition": "RWS / Waite 1910/1922",
+      "semantic_status": "DIRECT_SUPPORT",
+      "quote_status": "QUOTE_VERIFIED",
+      "rights_status": "public_domain_verified",
+      "locator_id": "LOC-RWS-07-II",
+      "traditional_tarot": true,
+      "source_study": true,
+      "uncertainty_required": true
+    },
+    {
+      "claim_id": "CLM-RWS-08-WAITE-III",
+      "claim_type": "C_TRADITIONAL_DIVINATION",
+      "tradition": "RWS / Waite 1910/1922",
+      "semantic_status": "DIRECT_SUPPORT",
+      "quote_status": "QUOTE_VERIFIED",
+      "rights_status": "public_domain_verified",
+      "locator_id": "LOC-RWS-08-III",
+      "traditional_tarot": true,
+      "source_study": true,
+      "uncertainty_required": true
+    },
+    {
+      "claim_id": "CLM-RWS-08-WAITE-II",
+      "claim_type": "B_AUTHOR_DESCRIPTION",
+      "tradition": "RWS / Waite 1910/1922",
+      "semantic_status": "DIRECT_SUPPORT",
+      "quote_status": "QUOTE_VERIFIED",
+      "rights_status": "public_domain_verified",
+      "locator_id": "LOC-RWS-08-II",
+      "traditional_tarot": true,
+      "source_study": true,
+      "uncertainty_required": true
+    },
+    {
+      "claim_id": "CLM-RWS-11-WAITE-III",
+      "claim_type": "C_TRADITIONAL_DIVINATION",
+      "tradition": "RWS / Waite 1910/1922",
+      "semantic_status": "DIRECT_SUPPORT",
+      "quote_status": "QUOTE_VERIFIED",
+      "rights_status": "public_domain_verified",
+      "locator_id": "LOC-RWS-11-III",
+      "traditional_tarot": true,
+      "source_study": true,
+      "uncertainty_required": true
+    },
+    {
+      "claim_id": "CLM-RWS-11-WAITE-II",
+      "claim_type": "B_AUTHOR_DESCRIPTION",
+      "tradition": "RWS / Waite 1910/1922",
+      "semantic_status": "DIRECT_SUPPORT",
+      "quote_status": "QUOTE_VERIFIED",
+      "rights_status": "public_domain_verified",
+      "locator_id": "LOC-RWS-11-II",
+      "traditional_tarot": true,
+      "source_study": true,
+      "uncertainty_required": true
+    },
+    {
+      "claim_id": "CLM-RWS-15-WAITE-III",
+      "claim_type": "C_TRADITIONAL_DIVINATION",
+      "tradition": "RWS / Waite 1910/1922",
+      "semantic_status": "PARTIAL_SUPPORT",
+      "quote_status": "PARTIAL",
+      "rights_status": "public_domain_verified",
+      "locator_id": "LOC-RWS-15-III",
+      "traditional_tarot": true,
+      "source_study": false,
+      "uncertainty_required": true
+    },
+    {
+      "claim_id": "CLM-RWS-15-WAITE-II",
+      "claim_type": "B_AUTHOR_DESCRIPTION",
+      "tradition": "RWS / Waite 1910/1922",
+      "semantic_status": "DIRECT_SUPPORT",
+      "quote_status": "QUOTE_VERIFIED",
+      "rights_status": "public_domain_verified",
+      "locator_id": "LOC-RWS-15-II",
+      "traditional_tarot": true,
+      "source_study": true,
+      "uncertainty_required": true
+    },
+    {
+      "claim_id": "CLM-RWS-16-WAITE-III",
+      "claim_type": "C_TRADITIONAL_DIVINATION",
+      "tradition": "RWS / Waite 1910/1922",
+      "semantic_status": "DIRECT_SUPPORT",
+      "quote_status": "QUOTE_VERIFIED",
+      "rights_status": "public_domain_verified",
+      "locator_id": "LOC-RWS-16-III",
+      "traditional_tarot": true,
+      "source_study": true,
+      "uncertainty_required": true
+    },
+    {
+      "claim_id": "CLM-RWS-16-WAITE-II",
+      "claim_type": "B_AUTHOR_DESCRIPTION",
+      "tradition": "RWS / Waite 1910/1922",
+      "semantic_status": "DIRECT_SUPPORT",
+      "quote_status": "QUOTE_VERIFIED",
+      "rights_status": "public_domain_verified",
+      "locator_id": "LOC-RWS-16-II",
+      "traditional_tarot": true,
+      "source_study": true,
+      "uncertainty_required": true
+    },
+    {
+      "claim_id": "CLM-RWS-17-WAITE-III",
+      "claim_type": "C_TRADITIONAL_DIVINATION",
+      "tradition": "RWS / Waite 1910/1922",
+      "semantic_status": "PARTIAL_SUPPORT",
+      "quote_status": "PARTIAL",
+      "rights_status": "public_domain_verified",
+      "locator_id": "LOC-RWS-17-III",
+      "traditional_tarot": true,
+      "source_study": false,
+      "uncertainty_required": true
+    },
+    {
+      "claim_id": "CLM-RWS-17-WAITE-II",
+      "claim_type": "B_AUTHOR_DESCRIPTION",
+      "tradition": "RWS / Waite 1910/1922",
+      "semantic_status": "DIRECT_SUPPORT",
+      "quote_status": "QUOTE_VERIFIED",
+      "rights_status": "public_domain_verified",
+      "locator_id": "LOC-RWS-17-II",
+      "traditional_tarot": true,
+      "source_study": true,
+      "uncertainty_required": true
+    },
+    {
+      "claim_id": "CLM-RWS-18-WAITE-III",
+      "claim_type": "C_TRADITIONAL_DIVINATION",
+      "tradition": "RWS / Waite 1910/1922",
+      "semantic_status": "DIRECT_SUPPORT",
+      "quote_status": "QUOTE_VERIFIED",
+      "rights_status": "public_domain_verified",
+      "locator_id": "LOC-RWS-18-III",
+      "traditional_tarot": true,
+      "source_study": true,
+      "uncertainty_required": true
+    },
+    {
+      "claim_id": "CLM-RWS-18-WAITE-II",
+      "claim_type": "B_AUTHOR_DESCRIPTION",
+      "tradition": "RWS / Waite 1910/1922",
+      "semantic_status": "DIRECT_SUPPORT",
+      "quote_status": "QUOTE_VERIFIED",
+      "rights_status": "public_domain_verified",
+      "locator_id": "LOC-RWS-18-II",
+      "traditional_tarot": true,
+      "source_study": true,
+      "uncertainty_required": true
+    },
+    {
+      "claim_id": "CLM-RWS-20-WAITE-III",
+      "claim_type": "C_TRADITIONAL_DIVINATION",
+      "tradition": "RWS / Waite 1910/1922",
+      "semantic_status": "DIRECT_SUPPORT",
+      "quote_status": "QUOTE_VERIFIED",
+      "rights_status": "public_domain_verified",
+      "locator_id": "LOC-RWS-20-III",
+      "traditional_tarot": true,
+      "source_study": true,
+      "uncertainty_required": true
+    },
+    {
+      "claim_id": "CLM-RWS-20-WAITE-II",
+      "claim_type": "B_AUTHOR_DESCRIPTION",
+      "tradition": "RWS / Waite 1910/1922",
+      "semantic_status": "DIRECT_SUPPORT",
+      "quote_status": "QUOTE_VERIFIED",
+      "rights_status": "public_domain_verified",
+      "locator_id": "LOC-RWS-20-II",
+      "traditional_tarot": true,
+      "source_study": true,
+      "uncertainty_required": true
+    },
+    {
+      "claim_id": "CLM-RWS-21-WAITE-III",
+      "claim_type": "C_TRADITIONAL_DIVINATION",
+      "tradition": "RWS / Waite 1910/1922",
+      "semantic_status": "DIRECT_SUPPORT",
+      "quote_status": "QUOTE_VERIFIED",
+      "rights_status": "public_domain_verified",
+      "locator_id": "LOC-RWS-21-III",
+      "traditional_tarot": true,
+      "source_study": true,
+      "uncertainty_required": true
+    },
+    {
+      "claim_id": "CLM-RWS-21-WAITE-II",
+      "claim_type": "B_AUTHOR_DESCRIPTION",
+      "tradition": "RWS / Waite 1910/1922",
+      "semantic_status": "DIRECT_SUPPORT",
+      "quote_status": "QUOTE_VERIFIED",
+      "rights_status": "public_domain_verified",
+      "locator_id": "LOC-RWS-21-II",
+      "traditional_tarot": true,
+      "source_study": true,
+      "uncertainty_required": true
+    }
+  ],
+  "forbidden_claim_ids": [
+    "CLM-RWS-03-BOOKT",
+    "CLM-RWS-07-BOOKT",
+    "CLM-RWS-08-BOOKT",
+    "CLM-RWS-11-BOOKT",
+    "CLM-RWS-15-BOOKT",
+    "CLM-RWS-16-BOOKT",
+    "CLM-RWS-17-BOOKT",
+    "CLM-RWS-18-BOOKT",
+    "CLM-RWS-20-BOOKT",
+    "CLM-RWS-21-BOOKT"
+  ],
+  "evidence_status": "CLAIM_LEVEL_PARTIAL_AGGREGATE",
+  "downgrade": "evidence insufficiency -> symbolic-reflection, no original-text assertion",
+  "note": "Allowed claims only; forbidden Book T/scope claims removed from packet."
+}

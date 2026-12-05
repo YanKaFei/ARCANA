@@ -1,0 +1,39 @@
+{
+  "baseline": "80cacff",
+  "tag": "m5-c-agent-uat",
+  "date": "2026-12-01T17:05:17.599Z",
+  "roles": [
+    "first-use",
+    "manual-celtic",
+    "atlas-research",
+    "deck-art",
+    "long-term",
+    "abnormal"
+  ],
+  "fixed": [
+    "UAT-001",
+    "UAT-002",
+    "UAT-003",
+    "UAT-004",
+    "UAT-005",
+    "UAT-006",
+    "UAT-007",
+    "UAT-008"
+  ],
+  "open": [
+    "UAT-009",
+    "UAT-010",
+    "UAT-011"
+  ],
+  "tests": {
+    "m5b_exact_search": "PASS",
+    "m5c_collection_scale": "PASS",
+    "migration": "PASS",
+    "backup": "PASS",
+    "webkit": "PASS",
+    "unit": "56/56"
+  },
+  "real_ai": "BLOCKED",
+  "human_uat": "PENDING",
+  "videos": 6
+}

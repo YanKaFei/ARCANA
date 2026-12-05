@@ -1,0 +1,16 @@
+{
+  "engine": "Playwright WebKit 2203",
+  "viewport": "1280x800",
+  "hasTouch": true,
+  "inquiryOpenedByEnter": true,
+  "manualMode": true,
+  "friezeCards": 78,
+  "state": {"ritual": "SELECTING", "table": "spread"},
+  "fontLoaded": true,
+  "scrollWidth": 1280,
+  "innerWidth": 1280,
+  "muteClicked": true,
+  "errors": [],
+  "screenshot": "docs/assets/m1.2/webkit-manual.png",
+  "note": "Focused manual test with 5 skip cycles; earlier combined script checked too early, so this file is the authoritative manual result."
+}

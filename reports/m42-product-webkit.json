@@ -1,0 +1,28 @@
+{
+  "home": {
+    "body": "limen home-b inquiry",
+    "state": "QUESTION",
+    "sw": 1280,
+    "iw": 1280,
+    "errors": []
+  },
+  "homeA": {
+    "body": "limen home-a inquiry",
+    "state": "QUESTION",
+    "sw": 1280,
+    "iw": 1280,
+    "errors": []
+  },
+  "homeC": {
+    "body": "limen home-c inquiry",
+    "state": "QUESTION",
+    "sw": 1280,
+    "iw": 1280,
+    "errors": []
+  },
+  "auto": {
+    "url": "http://127.0.0.1:5180/oracle.html?reading=1",
+    "cards": 3,
+    "errors": []
+  }
+}

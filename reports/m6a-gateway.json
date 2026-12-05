@@ -1,0 +1,57 @@
+{
+  "health": {
+    "ok": true,
+    "service": "arcana-m4-gateway",
+    "allow_cloud": false,
+    "allowed_snapshot": "7c4fc15",
+    "ai_min_evidence": "QUOTE_VERIFIED",
+    "providers": {
+      "mock": {
+        "configured": true,
+        "kind": "local-mock"
+      },
+      "deepseek": {
+        "configured": false,
+        "kind": "openai-compatible"
+      },
+      "openai": {
+        "configured": false,
+        "kind": "openai-compatible"
+      },
+      "anthropic": {
+        "configured": false,
+        "kind": "anthropic"
+      },
+      "ollama": {
+        "configured": false,
+        "kind": "openai-compatible"
+      },
+      "lmstudio": {
+        "configured": false,
+        "kind": "openai-compatible"
+      }
+    }
+  },
+  "noOrigin": {
+    "status": 403,
+    "body": {
+      "status": "ORIGIN_DENIED",
+      "message": "origin not allowed"
+    }
+  },
+  "badOrigin": {
+    "status": 403,
+    "body": {
+      "status": "ORIGIN_DENIED",
+      "message": "origin not allowed"
+    }
+  },
+  "evidenceGate": {
+    "status": 403,
+    "body": {
+      "status": "EVIDENCE_GATE",
+      "message": "evidence gate: one or more cards are below QUOTE_VERIFIED"
+    }
+  },
+  "real_calls": 0
+}

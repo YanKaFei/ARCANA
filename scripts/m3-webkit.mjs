@@ -1,0 +1,6 @@
+import {webkit} from 'playwright'; import fs from 'node:fs'; const b=await webkit.launch(); const out={};
+async function page(url){const c=await b.newContext({viewport:{width:1280,height:800}});const p=await c.newPage();const errs=[];p.on('pageerror',e=>errs.push(String(e)));p.on('console',m=>{if(m.type()==='error')errs.push(m.text())});await p.goto(url,{waitUntil:'networkidle'});await p.waitForTimeout(900);return {c,p,errs};}
+{const {c,p,errs}=await page('http://127.0.0.1:5180/atlas.html');out.atlas=await p.evaluate(()=>({cards:document.querySelectorAll('.tile').length,sw:document.documentElement.scrollWidth,iw:innerWidth}));out.atlas.errors=errs;await c.close();}
+{const {c,p,errs}=await page('http://127.0.0.1:5180/lab/knowledge/');out.lab=await p.evaluate(()=>({rows:document.querySelectorAll('#coverageBody tr').length,sw:document.documentElement.scrollWidth,iw:innerWidth}));out.lab.errors=errs;await c.close();}
+{const {c,p,errs}=await page('http://127.0.0.1:5180/oracle.html?demo=1');out.reading=await p.evaluate(()=>({cards:document.querySelectorAll('.draw-card').length,packet:!!document.querySelector('#evidencePacket'),sw:document.documentElement.scrollWidth,iw:innerWidth}));out.reading.errors=errs;await c.close();}
+await b.close();fs.writeFileSync('reports/m3-webkit.json',JSON.stringify(out,null,2));console.log(JSON.stringify(out,null,2));

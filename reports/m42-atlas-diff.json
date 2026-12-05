@@ -1,0 +1,198 @@
+{
+  "generated_at": "2026-11-29T13:41:20.339Z",
+  "old": {
+    "id": "7c4fc15",
+    "records": 1227,
+    "sources": 152,
+    "edges": 764,
+    "tar_sha256": "4dc231b3082b99919dbe6d663809f9750d1409f28bdd9b8c4e58df321c59eef2",
+    "coverage": {
+      "identity": 78,
+      "image_asset": 78,
+      "waite_part_ii": 22,
+      "waite_part_iii": 78,
+      "chinese_part_iii": 78,
+      "chinese_part_ii": 22,
+      "image_analysis": 3,
+      "book_t": 78,
+      "court_structure": 16,
+      "human_reviewed": 0,
+      "deep_dossier": 5
+    }
+  },
+  "new": {
+    "id": "c30bc5e",
+    "records": 1231,
+    "sources": 152,
+    "edges": 764,
+    "tar_sha256": "b71e62154f9642f393ff98600d6feda788fcc74a738558d1d7d4b192336aef99",
+    "coverage": {
+      "identity": 78,
+      "image_asset": 78,
+      "waite_part_ii": 22,
+      "waite_part_iii": 78,
+      "chinese_part_iii": 78,
+      "chinese_part_ii": 22,
+      "image_analysis": 3,
+      "book_t": 78,
+      "court_structure": 16,
+      "human_reviewed": 0,
+      "deep_dossier": 5
+    }
+  },
+  "added_records": [
+    {
+      "record_id": "RSCH-0123",
+      "kind": "Research",
+      "title": "Waite Part I §2 完整翻译（22/22）",
+      "rights_status": "public_domain_verified"
+    },
+    {
+      "record_id": "RSCH-0124",
+      "kind": "Research",
+      "title": "Waite Part I §4 塔罗历史翻译",
+      "rights_status": "public_domain_verified"
+    },
+    {
+      "record_id": "RSCH-0125",
+      "kind": "Research",
+      "title": "Waite Bibliography 完整翻译",
+      "rights_status": "public_domain_verified"
+    },
+    {
+      "record_id": "RSCH-0126",
+      "kind": "Research",
+      "title": "Book T 1912 范围与结构核验",
+      "rights_status": "public_domain_verified"
+    }
+  ],
+  "removed_records": [],
+  "changed_cards": [
+    {
+      "card_id": "RWS-01",
+      "locator_old": "1. The Magician / 魔术师",
+      "locator_new": "1. The Magus / Magician / Juggler",
+      "translation_record_old": "RSCH-0110",
+      "translation_record_new": "RSCH-0123"
+    },
+    {
+      "card_id": "RWS-02",
+      "locator_old": "2. The High Priestess / 女祭司",
+      "locator_new": "2. The High Priestess / Pope Joan",
+      "translation_record_old": "RSCH-0110",
+      "translation_record_new": "RSCH-0123"
+    },
+    {
+      "card_id": "RWS-03",
+      "locator_old": "3. The Empress / 女皇",
+      "locator_new": "3. The Empress",
+      "translation_record_old": "RSCH-0110",
+      "translation_record_new": "RSCH-0123"
+    },
+    {
+      "card_id": "RWS-04",
+      "locator_old": "4. The Emperor / 皇帝",
+      "locator_new": "4. The Emperor",
+      "translation_record_old": "RSCH-0110",
+      "translation_record_new": "RSCH-0123"
+    },
+    {
+      "card_id": "RWS-05",
+      "locator_old": "5. The Hierophant / 教皇",
+      "locator_new": "5. The High Priest / Hierophant",
+      "translation_record_old": "RSCH-0110",
+      "translation_record_new": "RSCH-0123"
+    },
+    {
+      "card_id": "RWS-06",
+      "locator_old": "6. The Lovers / 恋人",
+      "locator_new": "6. The Lovers / Marriage",
+      "translation_record_old": "RSCH-0110",
+      "translation_record_new": "RSCH-0123"
+    },
+    {
+      "card_id": "RWS-07",
+      "locator_old": "7. The Chariot / 战车",
+      "locator_new": "7. The Chariot",
+      "translation_record_old": "RSCH-0110",
+      "translation_record_new": "RSCH-0123"
+    },
+    {
+      "card_id": "RWS-09",
+      "locator_old": "9. The Hermit / 隐士",
+      "locator_new": "9. The Hermit",
+      "translation_record_old": "RSCH-0110",
+      "translation_record_new": "RSCH-0123"
+    },
+    {
+      "card_id": "RWS-10",
+      "locator_old": "10. Wheel of Fortune / 命运之轮",
+      "locator_new": "10. Wheel of Fortune",
+      "translation_record_old": "RSCH-0110",
+      "translation_record_new": "RSCH-0123"
+    },
+    {
+      "card_id": "RWS-11",
+      "locator_old": "11. Justice / 正义",
+      "locator_new": "11. Justice",
+      "translation_record_old": "RSCH-0110",
+      "translation_record_new": "RSCH-0123"
+    },
+    {
+      "card_id": "RWS-12",
+      "locator_old": "12. The Hanged Man / 倒吊人",
+      "locator_new": "12. The Hanged Man",
+      "translation_record_old": "RSCH-0110",
+      "translation_record_new": "RSCH-0123"
+    },
+    {
+      "card_id": "RWS-13",
+      "locator_old": "13. Death / 死神",
+      "locator_new": "13. Death",
+      "translation_record_old": "RSCH-0110",
+      "translation_record_new": "RSCH-0123"
+    },
+    {
+      "card_id": "RWS-14",
+      "locator_old": "14. Temperance / 节制",
+      "locator_new": "14. Temperance",
+      "translation_record_old": "RSCH-0110",
+      "translation_record_new": "RSCH-0123"
+    },
+    {
+      "card_id": "RWS-15",
+      "locator_old": "15. The Devil / 恶魔",
+      "locator_new": "15. The Devil",
+      "translation_record_old": "RSCH-0110",
+      "translation_record_new": "RSCH-0123"
+    },
+    {
+      "card_id": "RWS-18",
+      "locator_old": "18. The Moon / 月亮",
+      "locator_new": "18. The Moon",
+      "translation_record_old": "RSCH-0110",
+      "translation_record_new": "RSCH-0123"
+    },
+    {
+      "card_id": "RWS-19",
+      "locator_old": "19. The Sun / 太阳",
+      "locator_new": "19. The Sun",
+      "translation_record_old": "RSCH-0110",
+      "translation_record_new": "RSCH-0123"
+    }
+  ],
+  "summary": {
+    "added": 4,
+    "removed": 0,
+    "changed_cards": 16,
+    "human_reviewed_new": 0,
+    "book_t_translation": "0/7 (M66)",
+    "waite_label": "FULL_SECTION_COVERAGE_MACHINE_DRAFT, not full literal"
+  },
+  "added_records_note": "Compiler public records；Atlas M66 报告口径 1231 records / 151 SourceDocument，索引 manifest 记录 152 sources；本报告以 manifest 为准。",
+  "publication": {
+    "status": "REJECTED",
+    "current_snapshot": "7c4fc15",
+    "reason": "16 cards changed to RSCH-0123 but their quote/translation are from Part III (RSCH-0110/RSCH-003x); locator does not support content. c30 remains a candidate for research."
+  }
+}

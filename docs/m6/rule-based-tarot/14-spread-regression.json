@@ -1,0 +1,128 @@
+[
+  {
+    "spread": "single",
+    "name": "单牌之镜",
+    "count": 1,
+    "cards": 1,
+    "strategies": true,
+    "sections": 8,
+    "pass": true
+  },
+  {
+    "spread": "three",
+    "name": "三牌阵",
+    "count": 3,
+    "cards": 3,
+    "strategies": true,
+    "sections": 8,
+    "pass": true
+  },
+  {
+    "spread": "time",
+    "name": "时间之流",
+    "count": 3,
+    "cards": 3,
+    "strategies": true,
+    "sections": 8,
+    "pass": true
+  },
+  {
+    "spread": "situation",
+    "name": "处境之钥",
+    "count": 3,
+    "cards": 3,
+    "strategies": true,
+    "sections": 8,
+    "pass": true
+  },
+  {
+    "spread": "relationship",
+    "name": "关系之镜",
+    "count": 5,
+    "cards": 5,
+    "strategies": true,
+    "sections": 8,
+    "pass": true
+  },
+  {
+    "spread": "choice",
+    "name": "双重选择",
+    "count": 6,
+    "cards": 6,
+    "strategies": true,
+    "sections": 8,
+    "pass": true
+  },
+  {
+    "spread": "star",
+    "name": "五芒之星",
+    "count": 5,
+    "cards": 5,
+    "strategies": true,
+    "sections": 8,
+    "pass": true
+  },
+  {
+    "spread": "shadow",
+    "name": "内在阴影",
+    "count": 5,
+    "cards": 5,
+    "strategies": true,
+    "sections": 8,
+    "pass": true
+  },
+  {
+    "spread": "creative",
+    "name": "创造之路",
+    "count": 6,
+    "cards": 6,
+    "strategies": true,
+    "sections": 8,
+    "pass": true
+  },
+  {
+    "spread": "celtic",
+    "name": "凯尔特十字·韦特十位版",
+    "count": 10,
+    "cards": 10,
+    "strategies": true,
+    "sections": 8,
+    "pass": true
+  },
+  {
+    "spread": "seven",
+    "name": "七星之阵",
+    "count": 7,
+    "cards": 7,
+    "strategies": true,
+    "sections": 8,
+    "pass": true
+  },
+  {
+    "spread": "lunar",
+    "name": "月相之轮",
+    "count": 8,
+    "cards": 8,
+    "strategies": true,
+    "sections": 8,
+    "pass": true
+  },
+  {
+    "spread": "year",
+    "name": "年度之轮",
+    "count": 12,
+    "cards": 12,
+    "strategies": true,
+    "sections": 8,
+    "pass": true
+  },
+  {
+    "spread": "five",
+    "name": "五牌阵（M1 基础）",
+    "count": 5,
+    "cards": 5,
+    "strategies": true,
+    "sections": 8,
+    "pass": true
+  }
+]

@@ -1,0 +1,139 @@
+/* B · EMBLEMA — the knowledge and reading space. Parchment, ink, cinnabar. */
+body.folio{background:
+  radial-gradient(80% 58% at 72% 0%,#F1E8D6 0%,#E7DECA 42%,#DED2B9 100%);
+  color:#15120F;min-height:100vh}
+body.folio::before{content:"";position:fixed;inset:0;z-index:60;pointer-events:none;opacity:.35;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.72' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.14'/%3E%3C/svg%3E");mix-blend-mode:multiply}
+body.folio .grain{opacity:.26;mix-blend-mode:multiply}
+body.folio .vignette{background:radial-gradient(120% 94% at 50% 30%,transparent 25%,rgba(74,48,28,.08) 72%,rgba(50,32,18,.22) 100%)}
+body.folio .hairline{background:rgba(21,18,15,.16)}
+body.folio .header{border-bottom:1px solid rgba(21,18,15,.22);background:linear-gradient(180deg,rgba(231,222,202,.94),rgba(231,222,202,.55))}
+body.folio .brand .word{color:#15120F}
+body.folio .brand .cn{color:#8E2F2A}
+body.folio .nav a,body.folio .nav span{color:rgba(21,18,15,.56)}
+body.folio .nav a:hover,body.folio .nav a[aria-current="page"]{color:#15120F}
+body.folio .nav a::after{background:#8E2F2A}
+body.folio .mute{border-color:rgba(21,18,15,.25)}
+body.folio .mute svg{stroke:#15120F}
+body.folio .mute:hover{border-color:#8E2F2A;background:rgba(142,47,42,.06)}
+
+/* Atlas */
+body.folio.atlas{background:radial-gradient(80% 55% at 72% 0%,#F1E8D6,#E7DECA 50%,#DED1B8 100%)}
+body.folio.atlas .atlas-shell{padding-top:142px}
+body.folio.atlas .atlas-hero{border-bottom-color:rgba(21,18,15,.3)}
+body.folio.atlas .eyebrow{color:#8E2F2A}
+body.folio.atlas .eyebrow::before{background:#8E2F2A}
+body.folio.atlas h1{color:#15120F}
+body.folio.atlas h1 .outline{color:transparent;-webkit-text-stroke:1px #8E2F2A;opacity:.75}
+body.folio.atlas .cn{color:#8E2F2A}
+body.folio.atlas .atlas-intro{color:rgba(21,18,15,.7)}
+body.folio.atlas .atlas-stats{background:rgba(21,18,15,.22);border-color:rgba(21,18,15,.28)}
+body.folio.atlas .stat{background:#EDE3CF}
+body.folio.atlas .stat b{color:#15120F}
+body.folio.atlas .stat span{color:rgba(21,18,15,.55)}
+body.folio.atlas .stat i{color:#8E2F2A}
+body.folio.atlas .filter{border-color:rgba(21,18,15,.24);color:rgba(21,18,15,.62)}
+body.folio.atlas .filter:hover{color:#15120F;border-color:rgba(21,18,15,.5)}
+body.folio.atlas .filter.on{color:#8E2F2A;border-color:#8E2F2A;background:rgba(142,47,42,.06)}
+body.folio.atlas .search{border-color:rgba(21,18,15,.3)}
+body.folio.atlas .search span{color:#8E2F2A}
+body.folio.atlas .search input{color:#15120F}
+body.folio.atlas .search input::placeholder{color:rgba(21,18,15,.38)}
+body.folio.atlas .count{color:rgba(21,18,15,.55)}
+body.folio.atlas .tile{background:#EFE5D0;border-color:rgba(21,18,15,.18)}
+body.folio.atlas .tile::before{background:linear-gradient(135deg,rgba(142,47,42,.08),transparent 55%)}
+body.folio.atlas .tile:hover{border-color:#8E2F2A;background:#F4EBD9}
+body.folio.atlas .tile img{filter:saturate(.92) contrast(1.02) sepia(.04)}
+body.folio.atlas .tile .no{color:#8E2F2A}
+body.folio.atlas .tile .no i{color:rgba(21,18,15,.45)}
+body.folio.atlas .tile h3{color:#15120F}
+body.folio.atlas .tile .zh{color:rgba(21,18,15,.52)}
+body.folio.atlas .tile .status{color:rgba(21,18,15,.5)}
+body.folio.atlas .dot.deep{background:#8E2F2A}
+body.folio.atlas .dot.base{background:#9c8d76}
+body.folio.atlas .dot.observed{background:#3d6a50}
+body.folio.atlas .legend{color:rgba(21,18,15,.52)}
+body.folio.atlas .drawer{background:#EDE3CF;border-left-color:rgba(21,18,15,.32);box-shadow:-30px 0 80px rgba(30,20,12,.18)}
+body.folio.atlas .drawer-close{border-color:rgba(21,18,15,.3);color:#15120F}
+body.folio.atlas .drawer-close:hover{border-color:#8E2F2A;color:#8E2F2A}
+body.folio.atlas .drawer h2{color:#15120F}
+body.folio.atlas .drawer .sub{color:#8E2F2A}
+body.folio.atlas .drawer .fields{background:rgba(21,18,15,.2);border-color:rgba(21,18,15,.2)}
+body.folio.atlas .field{background:#E7DECA}
+body.folio.atlas .field span{color:rgba(21,18,15,.48)}
+body.folio.atlas .field b{color:#15120F}
+body.folio.atlas .drawer h3{color:#8E2F2A}
+body.folio.atlas .drawer p{color:rgba(21,18,15,.72)}
+body.folio.atlas .drawer .warn{background:rgba(142,47,42,.07);border-color:rgba(142,47,42,.45);color:rgba(21,18,15,.72)}
+body.folio.atlas .drawer .src{color:rgba(21,18,15,.52)}
+body.folio.atlas .drawer .link{color:#8E2F2A;border-color:#8E2F2A}
+body.folio.atlas .quote .en{color:rgba(21,18,15,.8)}
+body.folio.atlas .quote .zh{color:#8E2F2A}
+body.folio.atlas .quote .tag{color:rgba(21,18,15,.5)}
+body.folio.atlas .drawer-bg{background:rgba(65,45,28,.4)}
+
+/* Reading */
+body.folio.reading{background:radial-gradient(75% 55% at 72% 0%,#F2E9D7,#E7DECA 52%,#DED1B8 100%)}
+body.folio.reading .reading-shell{padding-top:142px}
+body.folio.reading .reading-hero{border-bottom-color:rgba(21,18,15,.3)}
+body.folio.reading .reading-kicker{color:#8E2F2A}
+body.folio.reading h1{color:#15120F}
+body.folio.reading h1 .outline{color:transparent;-webkit-text-stroke:1px #8E2F2A;opacity:.72}
+body.folio.reading .reading-hero .cn{color:#8E2F2A}
+body.folio.reading .reading-meta{color:rgba(21,18,15,.52)}
+body.folio.reading .reading-meta strong{color:#15120F}
+body.folio.reading .reading-meta .seed{color:#8E2F2A}
+body.folio.reading .draw-card{background:rgba(245,236,218,.6);border-color:rgba(21,18,15,.22)}
+body.folio.reading .draw-card img{border-color:rgba(21,18,15,.25);filter:saturate(.9) contrast(1.03)}
+body.folio.reading .draw-card .cap b{color:#15120F}
+body.folio.reading .draw-card .cap span{color:#8E2F2A}
+body.folio.reading .draw-card .pos{color:rgba(21,18,15,.55)}
+body.folio.reading .draw-card .pos em{color:#8E2F2A;filter:none}
+body.folio.reading .layer{border-top-color:rgba(21,18,15,.16)}
+body.folio.reading .layer:first-of-type{border-top-color:rgba(21,18,15,.3)}
+body.folio.reading .layer-no{color:#8E2F2A}
+body.folio.reading .layer h2{color:#15120F}
+body.folio.reading .layer h3{color:#8E2F2A}
+body.folio.reading .layer p{color:rgba(21,18,15,.78)}
+body.folio.reading .layer p strong{color:#15120F}
+body.folio.reading .layer .small{color:rgba(21,18,15,.58)}
+body.folio.reading .quote{border-left-color:#8E2F2A}
+body.folio.reading .quote .en{color:rgba(21,18,15,.76)}
+body.folio.reading .quote .zh{color:#6e211e}
+body.folio.reading .quote .tag{color:rgba(21,18,15,.48)}
+body.folio.reading .card-facts{background:rgba(21,18,15,.18);border-color:rgba(21,18,15,.18)}
+body.folio.reading .fact{background:#E7DECA}
+body.folio.reading .fact span{color:rgba(21,18,15,.48)}
+body.folio.reading .fact b{color:#15120F}
+body.folio.reading .fact i{color:#8E2F2A}
+body.folio.reading .reflect li{border-bottom-color:rgba(21,18,15,.14);color:#15120F}
+body.folio.reading .reflect li::before{color:#8E2F2A}
+body.folio.reading .aside-box{border-top-color:rgba(21,18,15,.3)}
+body.folio.reading .aside-box h4{color:#8E2F2A}
+body.folio.reading .aside-box p{color:rgba(21,18,15,.56)}
+body.folio.reading .coverage-row{color:rgba(21,18,15,.56)}
+body.folio.reading .coverage-row b{color:#15120F}
+body.folio.reading .bar{background:rgba(21,18,15,.12)}
+body.folio.reading .bar i{background:#8E2F2A}
+body.folio.reading .source-list a{color:rgba(21,18,15,.76);border-bottom-color:rgba(21,18,15,.16)}
+body.folio.reading .source-list a:hover{color:#8E2F2A;border-color:#8E2F2A}
+body.folio.reading .source-list span{color:rgba(21,18,15,.46)}
+body.folio.reading .notice{border-color:rgba(142,47,42,.3);color:rgba(21,18,15,.58);background:rgba(142,47,42,.035)}
+body.folio.reading .reading-footer{border-top-color:rgba(21,18,15,.2);color:rgba(21,18,15,.5)}
+body.folio.reading .reading-footer a{color:#8E2F2A!important}
+body.folio.reading .header{position:absolute}
+body.folio.reading .draw-strip{gap:14px}
+body.folio.reading .draw-card{padding:10px}
+body.folio.reading .draw-card .cap b{font-size:18px}
+body.folio.reading .draw-card .cap span{font-size:7px}
+
+/* reading-room entry curtain */
+.folio-curtain{position:fixed;inset:0;z-index:200;background:#E7DECA;display:grid;place-items:center;transform:translateY(-100%);transition:transform 1s cubic-bezier(.7,0,.2,1);pointer-events:none}
+.folio-curtain span{font-family:var(--caps);font-size:18px;letter-spacing:.4em;color:#8E2F2A;opacity:0;transition:opacity .35s}
+html.from-ritual .folio-curtain{transform:translateY(0)}
+html.from-ritual .folio-curtain span{opacity:1}
+html.from-ritual .folio-curtain.leaving{transform:translateY(-100%)}
+@media(max-width:980px){body.folio.atlas .atlas-shell,body.folio.reading .reading-shell{padding-top:112px}}
+@media(max-width:620px){body.folio.reading .draw-card .cap b{font-size:16px}}
+.draw-strip.five{grid-template-columns:repeat(5,1fr)}
+.draw-strip.single{grid-template-columns:minmax(0,320px);justify-content:center}
+@media(max-width:620px){.draw-strip.five{grid-template-columns:1fr}.draw-strip.single{grid-template-columns:1fr}}

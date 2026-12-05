@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0.0",
+  "categories": [
+    {"id":"self","name_zh":"自我探索","spread":"three","reason":"用一个已成形的问题看见来临、所问与未显。","alternatives":["single","shadow"]},
+    {"id":"relationship","name_zh":"情感关系","spread":"relationship","reason":"关系之镜把两个人之间的场与未说出的暗流分开。","alternatives":["choice","three"]},
+    {"id":"choice","name_zh":"人生选择","spread":"choice","reason":"双重选择同时看见两条路各自要求什么、收取什么。","alternatives":["situation","celtic"]},
+    {"id":"career","name_zh":"事业发展","spread":"situation","reason":"处境、阻碍与方向适合一个正在卡住的工作问题。","alternatives":["creative","celtic"]},
+    {"id":"creative","name_zh":"艺术创作","spread":"creative","reason":"创造之路从种子、材料、阻力到显现与守护。","alternatives":["star","situation"]},
+    {"id":"present","name_zh":"当下处境","spread":"situation","reason":"先把处境、阻碍与方向分开，不急于解释。","alternatives":["three","time"]},
+    {"id":"reflection","name_zh":"内在反思","spread":"shadow","reason":"内在阴影观看被隐藏、被否认、被支付与被整合的部分。","alternatives":["star","seven"]},
+    {"id":"long_cycle","name_zh":"长周期探索","spread":"year","reason":"年度之轮把十二个月作为长周期的十二个位置。","alternatives":["lunar","celtic"]},
+    {"id":"custom","name_zh":"自定义问题","spread":"three","reason":"没有预设时，三牌阵保留最大的解释空间。","alternatives":["single","five"]}
+  ],
+  "rules": "显式分类映射；不使用关键词匹配，不使用语言模型。用户始终可以忽略推荐。"
+}

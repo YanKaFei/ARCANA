@@ -1,0 +1,23 @@
+{
+  "version": 3,
+  "stores": [
+    "archives",
+    "collections",
+    "comparisons",
+    "meta",
+    "notes",
+    "prefs",
+    "reflections",
+    "relations",
+    "topics"
+  ],
+  "rows": [
+    {
+      "id": "ARC-MIG-1",
+      "title": "迁移档案"
+    }
+  ],
+  "uiRows": 1,
+  "empty": false,
+  "pass": true
+}

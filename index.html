@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>秘仪 · 塔罗的注意力仪式</title>
+<meta name="description" content="秘仪是一场关于注意力的塔罗仪式：进入黑曜圣匣，问询、洗牌、切牌、择牌、翻牌，并进入释读空间。" />
+<meta name="theme-color" content="#0B0B10" />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="preload" href="/fonts/zh/noto-serif/NotoSerifSC-400.subset.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/zh/noto-sans/NotoSansSC-400.subset.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/src/styles/fonts-zh.css" /><link rel="stylesheet" href="/src/styles/tokens.css" />
+<link rel="stylesheet" href="/src/styles/base.css" /><link rel="stylesheet" href="/src/styles/zh.css" />
+<link rel="stylesheet" href="/src/styles/limen.css" />
+<link rel="stylesheet" href="/src/styles/threshold.css" />
+<link rel="stylesheet" href="/src/styles/gate.css" />
+<link rel="stylesheet" href="/src/styles/ritual-m1.css" />
+<link rel="stylesheet" href="/src/styles/home-variants.css" />
+</head>
+<body class="limen">
+<a class="sr" href="#main">跳到正文</a>
+<div class="grain" aria-hidden="true"></div>
+<div class="vignette" aria-hidden="true"></div>
+<i class="hairline" style="left:5.5vw"></i><i class="hairline" style="right:5.5vw"></i>
+
+<header class="header">
+  <a class="brand" href="/"><span class="brand-wordmark"><span>秘</span><span>仪</span></span><span class="brand-latin">ARCANA</span></a>
+  <nav class="nav" aria-label="主导航">
+    <a href="/" aria-current="page">首页</a>
+    <a href="#table">仪式</a>
+    <a href="/atlas.html">秘典</a>
+    <a href="/oracle.html?demo=1">释读</a>
+    <a href="/journal.html">手记</a><a href="/collection.html">收藏</a><a href="/settings.html">设置</a>
+    <button class="mute" id="mute" type="button" aria-label="静音" aria-pressed="false">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><g class="on"><path d="M4 9.5v5h3.5L12 18V6L7.5 9.5z"/><path d="M15.5 9.2a4 4 0 0 1 0 5.6"/><path d="M18.2 6.8a7.5 7.5 0 0 1 0 10.4"/></g><g class="off"><path d="M4 9.5v5h3.5L12 18V6L7.5 9.5z"/><path d="m15.5 9.5 5 5m0-5-5 5"/></g></svg>
+    </button>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="ritual-gate" id="threshold" aria-labelledby="gateTitle">
+    <canvas class="gate-sky" id="gateSky" aria-hidden="true"></canvas>
+    <div class="gate-veil" aria-hidden="true"></div>
+    <div class="gate-astrolabe" aria-hidden="true">
+      <svg viewBox="0 0 800 800" role="presentation">
+        <defs>
+          <radialGradient id="gateGlow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#c8af79" stop-opacity=".08"/><stop offset="1" stop-color="#c8af79" stop-opacity="0"/></radialGradient>
+          <linearGradient id="gateLine" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c8af79" stop-opacity=".02"/><stop offset=".5" stop-color="#c8af79" stop-opacity=".42"/><stop offset="1" stop-color="#c8af79" stop-opacity=".02"/></linearGradient>
+        </defs>
+        <circle cx="400" cy="400" r="326" fill="url(#gateGlow)"/>
+        <g class="gate-rotate-slow" fill="none" stroke="url(#gateLine)" stroke-width=".8">
+          <circle cx="400" cy="400" r="300"/><circle cx="400" cy="400" r="288" stroke-opacity=".55"/>
+          <circle cx="400" cy="400" r="246"/><circle cx="400" cy="400" r="238" stroke-opacity=".4"/>
+          <circle cx="400" cy="400" r="178"/><circle cx="400" cy="400" r="170" stroke-opacity=".35"/>
+        </g>
+        <g class="gate-rotate" fill="none" stroke="#c8af79" stroke-opacity=".34" stroke-width=".7">
+          <path d="M400 100v600M100 400h600M188 188l424 424M612 188L188 612"/>
+          <path d="M400 124v18M400 658v18M124 400h18M658 400h18" stroke-width="1.3"/>
+        </g>
+        <g class="gate-zodiac" fill="#c8af79" font-family="Cormorant Garamond, Times New Roman, serif" font-size="14" text-anchor="middle" opacity=".62">
+          <text x="400" y="82">I</text><text x="520" y="112">II</text><text x="624" y="188">III</text><text x="690" y="300">IV</text><text x="716" y="412">V</text><text x="686" y="528">VI</text><text x="608" y="626">VII</text><text x="510" y="690">VIII</text><text x="390" y="716">IX</text><text x="278" y="686">X</text><text x="182" y="610">XI</text><text x="112" y="510">XII</text>
+        </g>
+        <g class="gate-ticks" stroke="#c8af79" stroke-opacity=".45">
+          <path d="M400 100v8"/><path d="M400 692v8"/><path d="M100 400h8"/><path d="M692 400h8"/>
+        </g>
+      </svg>
+    </div>
+    <div class="gate-content">
+      <p class="gate-kicker">ARCANA · TAROT</p>
+      <h1 id="gateTitle"><span>在尚未命名的</span><em>时刻</em></h1>
+      <p class="gate-sub">七十八张牌 · 一次关于注意力的仪式</p>
+      <button class="gate-entry" id="sealAction" type="button"><span>开启秘密仪式</span><i aria-hidden="true">→</i></button>
+    </div>
+    <div class="gate-meta"><span>78 CARDS</span><i></i><span>14 SPREADS</span><i></i><span>NO ACCOUNT</span></div>
+  </section>
+  <div class="stage-wrap" id="seal">
+    <canvas id="stage" tabindex="0" aria-label="封印的秘仪牌匣。开启问询，然后拖动火漆，或按回车。"></canvas>
+  </div>
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-copy">
+      <p class="eyebrow">一场关于注意力的秘仪 · 七十八张牌</p>
+      <h1 class="display" id="hero-title"><span>帷幕</span><span class="outline">记得</span></h1>
+      <p class="cn-title">秘仪 · 在尚未命名的时刻</p>
+      <p class="lede">不是预言。它是一面朝向你已经隐约知道之处的桌面。提出问题，让桌面替你抽取；也可以亲手完成洗牌、切牌与择牌。</p>
+      <div class="hero-actions">
+        <button class="primary" data-legacy-seal type="button">开启秘仪 <span class="arrow">→</span></button>
+        <a class="quiet-link" href="/atlas.html">进入秘典</a>
+        <a class="quiet-link" id="resumeReading" href="/oracle.html?reading=1" hidden>继续上次释读</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sealed-caption" id="sealedCaption" aria-hidden="true"><p class="eyebrow">问题已被封存</p><p>拖动火漆，或按回车。<br><span>在你破封之前，一切尚未被决定。</span></p></section>
+
+  <div class="home-ambient" aria-hidden="true"><i class="home-beam"></i><i class="home-dust a"></i><i class="home-dust b"></i><i class="home-dust c"></i></div>
+  <div class="home-plate-frame" aria-hidden="true"></div>
+  <aside class="home-catalogue" aria-hidden="true"><span class="hc-no">PLATE I</span><span class="hc-rule"></span><span class="hc-cn">注意力与象征 · 馆藏第一号</span></aside>
+  <aside class="side-meta" aria-hidden="true">
+    <span>材质 / 纸 · 金 · 蜡</span><i class="dot"></i>
+    <span>第 001 号 / 已封存</span>
+    <span id="seedLabel">演示种子 000</span>
+  </aside>
+
+  <section class="inquiry-panel" id="inquiryPanel" aria-hidden="true" aria-labelledby="inquiryTitle">
+    <div class="inq-copy">
+      <p class="eyebrow">问询</p>
+      <h2 id="inquiryTitle">你要把什么<br><em>带到桌面上？</em></h2>
+      <p>你不需要正确的措辞。问题是一种注意力的方向，不是对裁决的要求。</p>
+      <p class="inq-privacy">你的问题只留在这个浏览器里。<br>不需要姓名、出生时间或账号。</p>
+      <button class="no-question" id="inquiryBack" type="button" style="margin-top:22px">返回门槛</button>
+    </div>
+    <form class="inquiry-form" id="inquiryForm" novalidate>
+      <label class="form-label" for="questionInput">你的问题 · 可选</label>
+      <textarea id="questionInput" maxlength="280" rows="3" placeholder="只问那些你愿意与之共处的事。"></textarea>
+      <div class="question-count"><span id="questionCount">0</span> / 280</div>
+      <div class="prompt-row" role="group" aria-label="提问提示">
+        <button class="prompt" type="button" data-prompt="我尚未看见的是：">自我</button>
+        <button class="prompt" type="button" data-prompt="我与……之间正在发生什么：">关系</button>
+        <button class="prompt" type="button" data-prompt="在工作里，下一步诚实的动作是：">工作</button>
+        <button class="prompt" type="button" data-prompt="藏在……之下的真正选择是：">选择</button>
+        <button class="prompt" type="button" data-prompt="">不命名</button>
+      </div>
+      <fieldset class="mode-fieldset">
+        <legend>占卜方式</legend>
+        <div class="mode-options">
+          <label class="spread-option mode-option"><input type="radio" name="mode" value="random" checked /><span><b>随机占卜 <em>推荐</em></b><i>桌面替你完成开启、洗牌、抽取与翻牌</i></span></label>
+          <label class="spread-option mode-option"><input type="radio" name="mode" value="manual" /><span><b>自主择牌</b><i>亲手破封、洗牌、切牌，并从七十八张牌背中选出</i></span></label>
+        </div>
+        <p class="mode-note" id="modeNote">随机占卜：除问题、牌阵与开始外，不需要重复操作。动画可跳过，结果不会改变。</p>
+      </fieldset>
+      <fieldset class="category-fieldset">
+        <legend>问题类型</legend>
+        <select id="categorySelect" class="form-select"></select>
+      </fieldset>
+      <fieldset class="spread-fieldset">
+        <legend>牌阵</legend>
+        <div class="recommendation" id="recommendation">
+          <div class="rec-head"><span>推荐 · 确定性规则</span><b id="recName">三牌阵</b><i id="recMeta"></i></div>
+          <p id="recReason">先看一个已成形的问题。</p>
+          <div class="rec-schematic" id="recSchematic" aria-hidden="true"></div>
+          <button class="rec-apply" id="applyRecommendation" type="button">采用推荐</button>
+        </div>
+        <label class="form-label" for="spreadSelect">选择牌阵</label>
+        <select id="spreadSelect" class="form-select spread-select"></select>
+        <p class="spread-detail" id="spreadDetail"></p>
+        <div id="spreadRadios" class="sr-only" aria-hidden="true"></div>
+      </fieldset>
+      <div class="form-actions">
+        <button class="seal-question" id="submitQuestion" type="submit">开启占卜 <span aria-hidden="true">→</span></button>
+        <button class="no-question" type="button" id="noQuestion">不带着问题抽牌</button>
+      </div>
+    </form>
+  </section>
+
+  <section class="table-phase" id="tablePhase" data-phase="shuffle" aria-hidden="true" aria-label="仪式桌面">
+    <div class="table-head">
+      <div class="table-step"><span id="stepIndex">II</span><span id="stepLabel">洗牌</span></div>
+      <p class="table-q" id="tableQuestion">没有命名的问题。桌面仍在倾听。</p>
+      <div class="table-meta"><span id="tableSpread">三牌阵</span><button class="fast-toggle" id="fastToggle" type="button" aria-pressed="false">极速</button></div>
+    </div>
+    <div class="table-board">
+      <p class="auto-phase" id="autoPhase" hidden><span>—</span><b>—</b></p>
+      <div class="deck-stage" id="deckStage">
+        <div class="shuffle-row" id="shuffleRow">
+          <div class="packet left" id="packetA" aria-hidden="true"><span class="packet-label">左半</span></div>
+          <div class="shuffle-guide" aria-hidden="true"></div>
+          <div class="packet" id="packetB" role="slider" tabindex="0" aria-label="拖动右半叠向左侧，完成洗牌" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span class="packet-label">右半</span></div>
+        </div>
+        <p class="shuffle-caption" id="shuffleCaption">拖动右半叠向左侧 · 或跳过这个动作</p>
+        <div class="shuffle-progress" aria-hidden="true"><i id="shuffleProgress"></i></div>
+      </div>
+      <div class="cut-stage" id="cutStage">
+        <div class="cut-stack" id="cutStack" role="slider" tabindex="0" aria-label="拖动上半叠到一侧，完成切牌" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+          <div class="mini-card lower"></div><div class="mini-card lower"></div><div class="mini-card lower"></div><div class="mini-card lower"></div>
+          <div class="mini-card upper"></div><div class="mini-card upper"></div><div class="mini-card upper"></div><div class="mini-card upper"></div>
+        </div>
+        <p class="cut-caption" id="cutCaption">把上半叠拖到一侧。切牌是你的。</p>
+      </div>
+      <div class="spread-stage" id="spreadStage">
+        <div class="spread-board" id="spreadBoard" aria-live="polite"></div>
+        <div class="frieze-wrap" id="friezeWrap"><div class="frieze" id="frieze" role="group" aria-label="七十八张背面朝上的牌"></div></div>
+      </div>
+    </div>
+    <div class="table-foot">
+      <p class="table-hint" id="tableHint"><b>洗牌。</b>你的手势会驱动一次真实的交错洗牌；选牌之后不会重新随机。</p>
+      <div class="table-actions">
+        <button class="table-action" id="autoDrawBtn" type="button" hidden aria-label="从已洗好的牌序中随机抽取并翻开">自动抽牌</button>
+        <button class="table-action" id="skipAutoBtn" type="button" hidden>跳过仪式</button>
+        <button class="table-action" id="abortBtn" type="button" hidden>中止占卜</button>
+        <button class="table-action" id="undoBtn" type="button" hidden>撤销上一张</button>
+        <button class="table-action" id="skipBtn" type="button">跳过动作</button>
+        <button class="table-action" id="turnAllBtn" type="button" hidden>全部翻牌</button>
+        <button class="table-action" id="enterReadingBtn" type="button" hidden>进入释读 →</button>
+      </div>
+    </div>
+    <div class="countdown-overlay" id="manualCountdown" hidden role="dialog" aria-modal="true" aria-labelledby="countdownLabel">
+      <div class="countdown-inner">
+        <p class="countdown-kicker" id="countdownLabel">牌阵已定 · 让意义落下</p>
+        <div class="countdown-number" id="countdownNumber" aria-live="assertive">3</div>
+        <p class="countdown-note">牌不会改变。只是给注意力三秒钟。</p>
+        <div class="countdown-actions"><button class="countdown-skip" id="countdownSkip" type="button">跳过读秒，直接揭示</button><button class="countdown-skip quiet" id="countdownAbort" type="button">中止占卜</button></div>
+      </div>
+    </div>
+    <div class="reading-wipe" id="readingWipe" aria-hidden="true"><span>秘仪</span></div>
+  </section>
+
+  <div class="auto-cinema" id="autoCinema" hidden aria-hidden="true"><div class="auto-cinema-frame"></div><p class="auto-cinema-kicker">自动秘仪 · 不操作</p><p class="auto-cinema-title">让桌面<br>替你完成</p><div class="auto-cinema-index"><span>牌匣</span><i></i><span>解构</span><i></i><span>聚合</span><i></i><span>显现</span></div><p class="auto-cinema-note">结果不会改变 · 可随时跳过</p></div>
+  <div class="fallback" id="fallback" role="region" aria-label="二维备用仪式">
+    <p class="eyebrow">三维场景不可用 · 二维仪式</p>
+    <h2>桌面仍然在这里。</h2>
+    <p>圣匣的三维场景未能启动。你仍然可以问询、洗牌、切牌、择牌与释读；失去的只是材质展示。</p>
+    <button class="reveal-btn" id="fallbackContinue" type="button" style="margin-top:24px">继续进入桌面</button>
+    <p style="margin-top:28px"><a class="quiet-link" href="/oracle.html?demo=1">打开演示释读 →</a></p>
+  </div>
+  <p class="fallback-note" id="fallbackNote">如果圣匣没有出现，浏览器未启用 WebGL。你仍可使用二维仪式。</p>
+</main>
+
+<footer class="footer">
+  <div class="seal-meter" aria-hidden="true"><span class="meter-label" id="meterLabel">封印完整度</span><div class="meter-track"><i class="meter-fill" id="meterFill"></i></div><span class="meter-value" id="meterValue">100</span></div>
+  <p class="hint" id="hint"><b>开启秘仪</b> &nbsp;或按回车</p>
+  <button class="skip-opening" id="breakSealFallback" type="button" hidden>破封</button>
+  <button class="skip-opening" id="skipOpening" type="button" hidden>跳过开匣</button>
+</footer>
+
+<div class="loading" id="loading"><div class="mark">秘仪</div><div class="line"><i></i></div><p>正在准备封印</p></div>
+
+<div class="card-lightbox" id="cardLightbox" role="dialog" aria-modal="true" aria-label="牌面细看">
+  <button class="lightbox-close" id="lightboxClose" type="button" aria-label="关闭">×</button>
+  <div class="lightbox-inner"><img id="lightboxImg" src="/brand/wordmark-dark.svg" alt="牌面细看" /><div class="lightbox-copy"><h3 id="lightboxTitle"></h3><p class="zh" id="lightboxZh"></p><p id="lightboxText"></p><p class="table-hint" id="lightboxMeta" style="margin-top:16px"></p></div></div>
+</div>
+
+<script type="module" src="/src/main.js"></script>
+<script type="module" src="/src/home-gate.js"></script>
+</body>
+</html>

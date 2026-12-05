@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://arcana.local/m6/evidence-record.schema.json",
+  "title": "ARCANA Claim Evidence Record",
+  "type": "object",
+  "required": ["claim_id","snapshot_id","tradition","claim_type","source_status","locator_status","quote_status","semantic_status","review_status","rights_status","conflict_status"],
+  "properties": {
+    "claim_id": {"type":"string"},
+    "snapshot_id": {"type":"string"},
+    "tradition": {"type":"string"},
+    "claim_type": {"enum":["A_IMAGE_OBSERVATION","B_AUTHOR_DESCRIPTION","C_TRADITIONAL_DIVINATION","D_ESOTERIC_CORRESPONDENCE","E_IMAGE_ANALYSIS","F_ACADEMIC_INTERPRETATION","G_SYSTEM_DERIVED","H_PERSONAL","I_AI_HYPOTHESIS"]},
+    "source_status": {"enum":["SOURCE_VERIFIED","PARTIAL","UNVERIFIED"]},
+    "locator_status": {"enum":["LOCATOR_VERIFIED","PARTIAL","UNVERIFIED"]},
+    "quote_status": {"enum":["QUOTE_VERIFIED","PARTIAL","CONFLICTED","UNVERIFIED"]},
+    "semantic_status": {"enum":["DIRECT_SUPPORT","PARTIAL_SUPPORT","INDIRECT_INFERENCE","CONTRADICTED","NOT_SUPPORTED","NOT_REVIEWED"]},
+    "review_status": {"enum":["DETERMINISTIC_CHECK","AGENT_REVIEWED","HUMAN_REVIEWED","NOT_REVIEWED"]},
+    "rights_status": {"enum":["public_domain_verified","open_license_verified","metadata_only","restricted","personal"]},
+    "conflict_status": {"enum":["NONE","CANDIDATE_UNRESOLVED","TRADITION_SCOPE_ONLY","CONFLICTED"]},
+    "aggregate_level": {"enum":["SOURCE_VERIFIED","LOCATOR_VERIFIED","QUOTE_VERIFIED","SEMANTIC_SUPPORTED","HUMAN_REVIEWED","PARTIAL","UNVERIFIED","CONFLICTED","RESTRICTED"]}
+  },
+  "additionalProperties": true
+}

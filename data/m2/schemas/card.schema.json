@@ -1,0 +1,131 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://arcana.local/schemas/card.schema.json",
+  "title": "Tarot Card",
+  "type": "object",
+  "required": [
+    "card_id",
+    "deck_id",
+    "tradition_id",
+    "arcana_type",
+    "name_zh",
+    "name_original",
+    "image_asset_id",
+    "card_back_id",
+    "schema_version"
+  ],
+  "properties": {
+    "card_id": {
+      "type": "string",
+      "pattern": "^[A-Z0-9][A-Z0-9-]{1,31}$"
+    },
+    "deck_id": {
+      "type": "string",
+      "minLength": 2
+    },
+    "tradition_id": {
+      "type": "string",
+      "minLength": 2
+    },
+    "arcana_type": {
+      "enum": [
+        "major",
+        "minor"
+      ]
+    },
+    "major_number": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 21
+    },
+    "suit": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        "Wands",
+        "Cups",
+        "Swords",
+        "Pentacles",
+        null
+      ]
+    },
+    "rank": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "court_rank": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        "Page",
+        "Knight",
+        "Queen",
+        "King",
+        null
+      ]
+    },
+    "name_zh": {
+      "type": "string",
+      "minLength": 1
+    },
+    "name_original": {
+      "type": "string",
+      "minLength": 1
+    },
+    "alternative_names": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "image_asset_id": {
+      "type": "string"
+    },
+    "card_back_id": {
+      "type": "string"
+    },
+    "knowledge_refs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "source_refs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "research_status": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "court_mapping_status": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "court_mapping_refs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "additionalProperties": true
+}

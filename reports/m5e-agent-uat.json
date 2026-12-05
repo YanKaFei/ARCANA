@@ -1,0 +1,40 @@
+{
+  "baseline": "cdf148e",
+  "tag": "m5-e-personal-sanctum",
+  "prefs": {
+    "mode": [
+      "auto",
+      "manual"
+    ],
+    "reading": true,
+    "collection": true,
+    "constellation": true,
+    "timeline": true
+  },
+  "actual": {
+    "prefs_persist": true,
+    "cross_tab_prefs": true,
+    "backup_restore": true,
+    "selective_export": true,
+    "delete_all": true,
+    "health_normal": true,
+    "health_corrupt_detects": true,
+    "legacy_backup_100": true,
+    "legacy_backup_110": true,
+    "legacy_backup_120": true,
+    "concurrent_saves": 2,
+    "duplicate_import_conflict": true,
+    "settings_mobile": true
+  },
+  "not_run": [
+    "real_quota_exhaustion",
+    "upgrade_blocked_two_windows",
+    "same_note_concurrent_last_write",
+    "real_device",
+    "IME",
+    "screen_reader",
+    "human_uat"
+  ],
+  "real_ai": "BLOCKED",
+  "human_uat": "PENDING"
+}

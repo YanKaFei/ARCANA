@@ -1,0 +1,199 @@
+{
+  "generated_at": "2026-11-29T13:24:52.625Z",
+  "auto": [
+    {
+      "spread": "single",
+      "expected": 1,
+      "got": 1,
+      "ms": 48,
+      "ok": true,
+      "url": "http://127.0.0.1:5180/oracle.html?reading=1&direct=1",
+      "kicker": "释读 · 直接结果 · 规则引擎"
+    },
+    {
+      "spread": "three",
+      "expected": 3,
+      "got": 3,
+      "ms": 40,
+      "ok": true,
+      "url": "http://127.0.0.1:5180/oracle.html?reading=1&direct=1",
+      "kicker": "释读 · 直接结果 · 规则引擎"
+    },
+    {
+      "spread": "time",
+      "expected": 3,
+      "got": 3,
+      "ms": 72,
+      "ok": true,
+      "url": "http://127.0.0.1:5180/oracle.html?reading=1&direct=1",
+      "kicker": "释读 · 直接结果 · 规则引擎"
+    },
+    {
+      "spread": "situation",
+      "expected": 3,
+      "got": 3,
+      "ms": 39,
+      "ok": true,
+      "url": "http://127.0.0.1:5180/oracle.html?reading=1&direct=1",
+      "kicker": "释读 · 直接结果 · 规则引擎"
+    },
+    {
+      "spread": "relationship",
+      "expected": 5,
+      "got": 5,
+      "ms": 58,
+      "ok": true,
+      "url": "http://127.0.0.1:5180/oracle.html?reading=1&direct=1",
+      "kicker": "释读 · 直接结果 · 规则引擎"
+    },
+    {
+      "spread": "choice",
+      "expected": 6,
+      "got": 6,
+      "ms": 66,
+      "ok": true,
+      "url": "http://127.0.0.1:5180/oracle.html?reading=1&direct=1",
+      "kicker": "释读 · 直接结果 · 规则引擎"
+    },
+    {
+      "spread": "star",
+      "expected": 5,
+      "got": 5,
+      "ms": 56,
+      "ok": true,
+      "url": "http://127.0.0.1:5180/oracle.html?reading=1&direct=1",
+      "kicker": "释读 · 直接结果 · 规则引擎"
+    },
+    {
+      "spread": "shadow",
+      "expected": 5,
+      "got": 5,
+      "ms": 43,
+      "ok": true,
+      "url": "http://127.0.0.1:5180/oracle.html?reading=1&direct=1",
+      "kicker": "释读 · 直接结果 · 规则引擎"
+    },
+    {
+      "spread": "creative",
+      "expected": 6,
+      "got": 6,
+      "ms": 42,
+      "ok": true,
+      "url": "http://127.0.0.1:5180/oracle.html?reading=1&direct=1",
+      "kicker": "释读 · 直接结果 · 规则引擎"
+    },
+    {
+      "spread": "celtic",
+      "expected": 10,
+      "got": 10,
+      "ms": 41,
+      "ok": true,
+      "url": "http://127.0.0.1:5180/oracle.html?reading=1&direct=1",
+      "kicker": "释读 · 直接结果 · 规则引擎"
+    },
+    {
+      "spread": "seven",
+      "expected": 7,
+      "got": 7,
+      "ms": 80,
+      "ok": true,
+      "url": "http://127.0.0.1:5180/oracle.html?reading=1&direct=1",
+      "kicker": "释读 · 直接结果 · 规则引擎"
+    },
+    {
+      "spread": "lunar",
+      "expected": 8,
+      "got": 8,
+      "ms": 62,
+      "ok": true,
+      "url": "http://127.0.0.1:5180/oracle.html?reading=1&direct=1",
+      "kicker": "释读 · 直接结果 · 规则引擎"
+    },
+    {
+      "spread": "year",
+      "expected": 12,
+      "got": 12,
+      "ms": 61,
+      "ok": true,
+      "url": "http://127.0.0.1:5180/oracle.html?reading=1&direct=1",
+      "kicker": "释读 · 直接结果 · 规则引擎"
+    },
+    {
+      "spread": "five",
+      "expected": 5,
+      "got": 5,
+      "ms": 46,
+      "ok": true,
+      "url": "http://127.0.0.1:5180/oracle.html?reading=1&direct=1",
+      "kicker": "释读 · 直接结果 · 规则引擎"
+    }
+  ],
+  "manual": {
+    "start": {
+      "phase": "countdown",
+      "countdown": true,
+      "number": "3",
+      "picked": [
+        "RWS-00",
+        "RWS-12",
+        "RWS-40"
+      ]
+    },
+    "after": {
+      "phase": "reveal",
+      "countdown": false,
+      "flipped": 3,
+      "picked": [
+        "RWS-00",
+        "RWS-12",
+        "RWS-40"
+      ],
+      "enter": true
+    },
+    "timerCounts": true,
+    "ok": true
+  },
+  "desktop": {
+    "rail": {
+      "links": [
+        "01桌面",
+        "02原典",
+        "03位置",
+        "AI深度释读 开发 Mock",
+        "08反思"
+      ],
+      "sticky": "sticky",
+      "state": "开发 Mock 可用",
+      "settings": true
+    },
+    "lb": {
+      "open": true,
+      "title": "愚者"
+    },
+    "lbClosed": true,
+    "ai": {
+      "status": "MOCK_PASS · PASS · mock · tokens 0 · cost 0",
+      "output": true,
+      "state": "开发 Mock 可用"
+    },
+    "ok": true
+  },
+  "mobile": {
+    "sw": 390,
+    "iw": 390,
+    "grid": true,
+    "slots": 10,
+    "rail": 346,
+    "railClient": 346,
+    "ok": true
+  },
+  "a11y": {
+    "bad": [],
+    "headings": [
+      "帷幕记得"
+    ],
+    "buttons": 25
+  },
+  "errors": [],
+  "pass": true
+}

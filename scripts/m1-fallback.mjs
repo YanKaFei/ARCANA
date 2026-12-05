@@ -1,0 +1,12 @@
+import puppeteer from 'puppeteer-core';
+import fs from 'node:fs';
+const b=await puppeteer.launch({headless:'new',executablePath:'/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',args:['--no-sandbox','--disable-webgl','--disable-3d-apis','--hide-scrollbars'],defaultViewport:{width:1280,height:800}});
+const p=await b.newPage(); const errs=[]; p.on('pageerror',e=>errs.push(String(e))); p.on('console',m=>{if(m.type()==='error')errs.push(m.text())});
+await p.goto('http://127.0.0.1:5180/?specimen=1&fast=1',{waitUntil:'networkidle2'}); await new Promise(r=>setTimeout(r,1800));
+const fallback=await p.evaluate(()=>({noWebgl:document.body.classList.contains('no-webgl'),fallback:!document.querySelector('#fallback').hidden,continue:!!document.querySelector('#fallbackContinue')}));
+await p.screenshot({path:'research/_evidence/m1/09-fallback.png'});
+await p.evaluate(()=>document.querySelector('#fallbackContinue').click()); await new Promise(r=>setTimeout(r,300));
+await p.evaluate(()=>window.__ARCANA__.beginInquiry()); await new Promise(r=>setTimeout(r,250)); await p.evaluate(()=>document.querySelector('#noQuestion').click()); await new Promise(r=>setTimeout(r,250)); await p.evaluate(()=>document.querySelector('#breakSealFallback').click()); await new Promise(r=>setTimeout(r,1200));
+const state=await p.evaluate(()=>({state:window.__ARCANA__.state(),table:!!document.querySelector('#tablePhase'),body:document.body.className}));
+const out={fallback,state,errors:errs,pass:fallback.noWebgl&&state.state.ritual==='SHUFFLING'};
+fs.writeFileSync('reports/m1-fallback.json',JSON.stringify(out,null,2)); console.log(JSON.stringify(out,null,2)); await b.close(); process.exit(out.pass?0:1);

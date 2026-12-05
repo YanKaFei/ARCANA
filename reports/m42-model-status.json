@@ -1,0 +1,53 @@
+{
+  "generated_at": "2026-11-29T13:44:00.142Z",
+  "env": {
+    "DEEPSEEK_API_KEY": false,
+    "OPENAI_API_KEY": false,
+    "ANTHROPIC_API_KEY": false,
+    "OLLAMA_BASE_URL": false,
+    "LMSTUDIO_BASE_URL": false
+  },
+  "health": {
+    "ok": true,
+    "service": "arcana-m4-gateway",
+    "allow_cloud": false,
+    "providers": {
+      "mock": {
+        "configured": true,
+        "kind": "local-mock"
+      },
+      "deepseek": {
+        "configured": false,
+        "kind": "openai-compatible"
+      },
+      "openai": {
+        "configured": false,
+        "kind": "openai-compatible"
+      },
+      "anthropic": {
+        "configured": false,
+        "kind": "anthropic"
+      },
+      "ollama": {
+        "configured": false,
+        "kind": "openai-compatible"
+      },
+      "lmstudio": {
+        "configured": false,
+        "kind": "openai-compatible"
+      }
+    }
+  },
+  "probe": {
+    "status": 503,
+    "body": {
+      "status": "MODEL_BLOCKED",
+      "message": "cloud calls are disabled; set M4_ALLOW_CLOUD=1 explicitly"
+    }
+  },
+  "status": "BLOCKED",
+  "real_calls": 0,
+  "real_reports": 0,
+  "mock_reports": 15,
+  "reason": "No real provider credentials and no local model service; no cloud call was made."
+}

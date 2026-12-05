@@ -1,0 +1,16 @@
+{
+  "first": [
+    "世界",
+    "魔术师",
+    "宝剑王牌"
+  ],
+  "back": "http://127.0.0.1:5180/",
+  "forward": "http://127.0.0.1:5180/oracle.html?reading=1",
+  "second": [
+    "世界",
+    "魔术师",
+    "宝剑王牌"
+  ],
+  "same": true,
+  "pass": true
+}

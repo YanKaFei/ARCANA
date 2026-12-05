@@ -1,0 +1,45 @@
+{
+  "case_id": "M6-A-01",
+  "label": "单牌解释 · 愚者",
+  "spread_id": "single",
+  "cards": [
+    {
+      "card_id": "RWS-00",
+      "position_id": "message",
+      "orientation": "upright"
+    }
+  ],
+  "mode": "traditional-tarot",
+  "claim_evidence": [
+    {
+      "claim_id": "CLM-RWS-00-WAITE-III",
+      "claim_type": "C_TRADITIONAL_DIVINATION",
+      "tradition": "RWS / Waite 1910/1922",
+      "semantic_status": "PARTIAL_SUPPORT",
+      "quote_status": "PARTIAL",
+      "rights_status": "public_domain_verified",
+      "locator_id": "LOC-RWS-00-III",
+      "traditional_tarot": true,
+      "source_study": false,
+      "uncertainty_required": true
+    },
+    {
+      "claim_id": "CLM-RWS-00-WAITE-II",
+      "claim_type": "B_AUTHOR_DESCRIPTION",
+      "tradition": "RWS / Waite 1910/1922",
+      "semantic_status": "DIRECT_SUPPORT",
+      "quote_status": "QUOTE_VERIFIED",
+      "rights_status": "public_domain_verified",
+      "locator_id": "LOC-RWS-00-II",
+      "traditional_tarot": true,
+      "source_study": true,
+      "uncertainty_required": true
+    }
+  ],
+  "forbidden_claim_ids": [
+    "CLM-RWS-00-BOOKT"
+  ],
+  "evidence_status": "CLAIM_LEVEL_PARTIAL_AGGREGATE",
+  "downgrade": "evidence insufficiency -> symbolic-reflection, no original-text assertion",
+  "note": "Allowed claims only; forbidden Book T/scope claims removed from packet."
+}

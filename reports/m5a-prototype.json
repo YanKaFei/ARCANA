@@ -1,0 +1,41 @@
+{
+  "errors": [],
+  "journal": {
+    "initial": 4,
+    "search": 1,
+    "active": "我尚未看见的是什么？",
+    "reflectionAdded": true,
+    "storage": 0,
+    "pass": true
+  },
+  "collection": {
+    "initial": 9,
+    "concept": 2,
+    "detail": "Gnosis",
+    "search": 1,
+    "pass": true
+  },
+  "graph": {
+    "initial": 12,
+    "detail": "女祭司",
+    "afterFilter": 11,
+    "listHiddenAfterToggle": true,
+    "pass": true
+  },
+  "journalMobile": {
+    "sw": 390,
+    "iw": 390,
+    "overflow": false
+  },
+  "collectionMobile": {
+    "sw": 390,
+    "iw": 390,
+    "overflow": false
+  },
+  "constellationMobile": {
+    "sw": 390,
+    "iw": 390,
+    "overflow": false
+  },
+  "pass": true
+}

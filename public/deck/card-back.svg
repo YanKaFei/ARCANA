@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 1000" width="600" height="1000">
+  <defs>
+    <radialGradient id="field" cx="50%" cy="46%" r="72%">
+      <stop offset="0" stop-color="#17141b"/>
+      <stop offset=".58" stop-color="#0d0c11"/>
+      <stop offset="1" stop-color="#07070a"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d3ba83"/>
+      <stop offset=".45" stop-color="#a98e58"/>
+      <stop offset="1" stop-color="#6e5a37"/>
+    </linearGradient>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency=".82" numOctaves="3" seed="11" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".16"/></feComponentTransfer>
+      <feBlend in="SourceGraphic" mode="multiply"/>
+    </filter>
+    <filter id="soft"><feGaussianBlur stdDeviation="1.1"/></filter>
+    <mask id="veilMask">
+      <rect width="600" height="1000" fill="#000"/>
+      <path d="M300 178 C 418 300 418 700 300 822 C 182 700 182 300 300 178Z" fill="#fff"/>
+    </mask>
+  </defs>
+  <rect width="600" height="1000" fill="url(#field)"/>
+  <g opacity=".14" filter="url(#grain)"><rect width="600" height="1000"/></g>
+  <!-- frame -->
+  <rect x="26" y="26" width="548" height="948" fill="none" stroke="url(#gold)" stroke-width="2.2"/>
+  <rect x="40" y="40" width="520" height="920" fill="none" stroke="#a98e58" stroke-width=".75" opacity=".85"/>
+  <rect x="52" y="52" width="496" height="896" fill="none" stroke="#a98e58" stroke-width=".35" opacity=".4"/>
+  <!-- crimson thread / axis -->
+  <path d="M300 72V928" stroke="#632c37" stroke-width="2" opacity=".75"/>
+  <path d="M300 72V928" stroke="#c8af79" stroke-width=".55" opacity=".55" stroke-dasharray="1 7"/>
+  <!-- central vesica: two arcs -->
+  <path d="M300 178 C 418 300 418 700 300 822 C 182 700 182 300 300 178Z" fill="none" stroke="url(#gold)" stroke-width="1.6"/>
+  <path d="M300 198 C 400 312 400 688 300 802 C 200 688 200 312 300 198Z" fill="none" stroke="#a98e58" stroke-width=".55" opacity=".55"/>
+  <!-- veil lines inside the mandorla -->
+  <g stroke="#c8af79" stroke-width=".6" opacity=".58" mask="url(#veilMask)">
+    <path d="M224 300 C 264 286 336 286 376 300"/>
+    <path d="M208 366 C 256 346 344 346 392 366"/>
+    <path d="M196 432 C 250 408 350 408 404 432"/>
+    <path d="M190 500 C 248 474 352 474 410 500"/>
+    <path d="M196 568 C 250 592 350 592 404 568"/>
+    <path d="M208 634 C 256 654 344 654 392 634"/>
+    <path d="M224 700 C 264 714 336 714 376 700"/>
+  </g>
+  <!-- central wax node / axis diamond -->
+  <g transform="translate(300 500)">
+    <path d="M0 -30 24 0 0 30 -24 0Z" fill="none" stroke="#c8af79" stroke-width="1.1"/>
+    <path d="M0 -16 12 0 0 16 -12 0Z" fill="#632c37" stroke="#c8af79" stroke-width=".8"/>
+    <circle cx="0" cy="0" r="3.2" fill="#e0c48c"/>
+  </g>
+  <!-- top and bottom nodes, mirrored -->
+  <g fill="none" stroke="#c8af79" stroke-width="1">
+    <circle cx="300" cy="122" r="16"/><circle cx="300" cy="122" r="5"/>
+    <path d="M300 96v10M300 138v10M284 122h-10M326 122h10"/>
+    <circle cx="300" cy="878" r="16"/><circle cx="300" cy="878" r="5"/>
+    <path d="M300 852v10M300 894v10M284 878h-10M326 878h10"/>
+  </g>
+  <!-- four corner lozenges / stars, rotationally symmetric -->
+  <g fill="none" stroke="#a98e58" stroke-width="1" opacity=".9">
+    <g transform="translate(116 160)"><path d="M0 -22 22 0 0 22 -22 0Z"/><path d="M0 -11 11 0 0 11 -11 0Z"/><circle cx="0" cy="0" r="2.5" fill="#c8af79"/></g>
+    <g transform="translate(484 160)"><path d="M0 -22 22 0 0 22 -22 0Z"/><path d="M0 -11 11 0 0 11 -11 0Z"/><circle cx="0" cy="0" r="2.5" fill="#c8af79"/></g>
+    <g transform="translate(116 840)"><path d="M0 -22 22 0 0 22 -22 0Z"/><path d="M0 -11 11 0 0 11 -11 0Z"/><circle cx="0" cy="0" r="2.5" fill="#c8af79"/></g>
+    <g transform="translate(484 840)"><path d="M0 -22 22 0 0 22 -22 0Z"/><path d="M0 -11 11 0 0 11 -11 0Z"/><circle cx="0" cy="0" r="2.5" fill="#c8af79"/></g>
+  </g>
+  <!-- tiny runs on the frame, mirrored -->
+  <g stroke="#c8af79" stroke-width=".6" opacity=".55">
+    <path d="M70 92h28M502 92h28M70 908h28M502 908h28"/>
+    <path d="M64 82v20M536 82v20M64 898v20M536 898v20"/>
+  </g>
+</svg>

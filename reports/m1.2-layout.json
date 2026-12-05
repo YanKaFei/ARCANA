@@ -1,0 +1,106 @@
+{
+  "five-final": {
+    "state": {
+      "ritual": "SPREAD",
+      "table": "reveal",
+      "picked": [
+        "RWS-53",
+        "RWS-57",
+        "RWS-63",
+        "RWS-39",
+        "RWS-32"
+      ],
+      "revealed": true
+    },
+    "cards": 5,
+    "flipped": 5,
+    "ids": [
+      "RWS-53",
+      "RWS-57",
+      "RWS-63",
+      "RWS-39",
+      "RWS-32"
+    ],
+    "sw": 1440,
+    "iw": 1440,
+    "autoPhase": "V\n凝视",
+    "errors": []
+  },
+  "five-short-final": {
+    "state": {
+      "ritual": "SPREAD",
+      "table": "reveal",
+      "picked": [
+        "RWS-27",
+        "RWS-31",
+        "RWS-41",
+        "RWS-72",
+        "RWS-77"
+      ],
+      "revealed": true
+    },
+    "cards": 5,
+    "flipped": 5,
+    "ids": [
+      "RWS-27",
+      "RWS-31",
+      "RWS-41",
+      "RWS-72",
+      "RWS-77"
+    ],
+    "sw": 1280,
+    "iw": 1280,
+    "autoPhase": "V\n凝视",
+    "errors": []
+  },
+  "13b-mobile-five": {
+    "state": {
+      "ritual": "SPREAD",
+      "table": "reveal",
+      "picked": [
+        "RWS-47",
+        "RWS-50",
+        "RWS-26",
+        "RWS-33",
+        "RWS-21"
+      ],
+      "revealed": true
+    },
+    "cards": 5,
+    "flipped": 5,
+    "ids": [
+      "RWS-47",
+      "RWS-50",
+      "RWS-26",
+      "RWS-33",
+      "RWS-21"
+    ],
+    "sw": 390,
+    "iw": 390,
+    "autoPhase": "V\n凝视",
+    "errors": []
+  },
+  "13-mobile-auto": {
+    "state": {
+      "ritual": "SPREAD",
+      "table": "reveal",
+      "picked": [
+        "RWS-70",
+        "RWS-33",
+        "RWS-02"
+      ],
+      "revealed": true
+    },
+    "cards": 3,
+    "flipped": 3,
+    "ids": [
+      "RWS-70",
+      "RWS-33",
+      "RWS-02"
+    ],
+    "sw": 390,
+    "iw": 390,
+    "autoPhase": "V\n凝视",
+    "errors": []
+  }
+}

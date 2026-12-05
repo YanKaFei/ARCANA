@@ -1,0 +1,26 @@
+{
+  "stage": "M6-A2",
+  "status": "PARTIAL",
+  "arcana_commit": "e2023fb",
+  "atlas_commit": "b205508",
+  "production_snapshot": "7c4fc15",
+  "candidate_snapshot": "atlas-b205508",
+  "candidate_published": false,
+  "locators": 102,
+  "locator_exact": 92,
+  "locator_normalized": 1,
+  "locator_partial": 9,
+  "claims": 197,
+  "semantic": {
+    "DIRECT_SUPPORT": 170,
+    "PARTIAL_SUPPORT": 10,
+    "INDIRECT_INFERENCE": 16,
+    "CONTRADICTED": 1
+  },
+  "human_reviewed": 0,
+  "review_queue": 197,
+  "ai_cases": 15,
+  "real_ai": "BLOCKED",
+  "real_calls": 0,
+  "human_uat": "PENDING"
+}

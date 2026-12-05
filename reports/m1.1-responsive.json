@@ -1,0 +1,403 @@
+{
+  "home-1920": {
+    "scrollW": 1920,
+    "innerW": 1920,
+    "overflowEls": 0,
+    "bad": [],
+    "smallText": 4,
+    "small": [
+      "8px",
+      "8px",
+      "8px",
+      "8px"
+    ],
+    "title": "秘仪 · 塔罗的注意力仪式",
+    "h1": "帷幕\n记得"
+  },
+  "atlas-1920": {
+    "scrollW": 1920,
+    "innerW": 1920,
+    "overflowEls": 0,
+    "bad": [],
+    "smallText": 1,
+    "small": [
+      "8px"
+    ],
+    "title": "秘典 · 秘仪",
+    "h1": "秘典"
+  },
+  "oracle-1920": {
+    "scrollW": 1920,
+    "innerW": 1920,
+    "overflowEls": 0,
+    "bad": [],
+    "smallText": 4,
+    "small": [
+      "8px",
+      "8px",
+      "8px",
+      "8px"
+    ],
+    "title": "释读 · 秘仪",
+    "h1": "释读"
+  },
+  "typo-1920": {
+    "scrollW": 1920,
+    "innerW": 1920,
+    "overflowEls": 0,
+    "bad": [],
+    "smallText": 4,
+    "small": [
+      "8px",
+      "7px",
+      "7px",
+      "7px"
+    ],
+    "title": "字体实验室 · 秘仪",
+    "h1": "字体之书"
+  },
+  "lab-1920": {
+    "scrollW": 1920,
+    "innerW": 1920,
+    "overflowEls": 0,
+    "bad": [],
+    "smallText": 6,
+    "small": [
+      "8px",
+      "7px",
+      "8px",
+      "7px",
+      "7px",
+      "7px"
+    ],
+    "title": "材质实验室 · 秘仪",
+    "h1": "材质之书"
+  },
+  "home-1440": {
+    "scrollW": 1440,
+    "innerW": 1440,
+    "overflowEls": 0,
+    "bad": [],
+    "smallText": 4,
+    "small": [
+      "8px",
+      "8px",
+      "8px",
+      "8px"
+    ],
+    "title": "秘仪 · 塔罗的注意力仪式",
+    "h1": "帷幕\n记得"
+  },
+  "atlas-1440": {
+    "scrollW": 1440,
+    "innerW": 1440,
+    "overflowEls": 0,
+    "bad": [],
+    "smallText": 1,
+    "small": [
+      "8px"
+    ],
+    "title": "秘典 · 秘仪",
+    "h1": "秘典"
+  },
+  "oracle-1440": {
+    "scrollW": 1440,
+    "innerW": 1440,
+    "overflowEls": 0,
+    "bad": [],
+    "smallText": 4,
+    "small": [
+      "8px",
+      "8px",
+      "8px",
+      "8px"
+    ],
+    "title": "释读 · 秘仪",
+    "h1": "释读"
+  },
+  "typo-1440": {
+    "scrollW": 1440,
+    "innerW": 1440,
+    "overflowEls": 0,
+    "bad": [],
+    "smallText": 4,
+    "small": [
+      "8px",
+      "7px",
+      "7px",
+      "7px"
+    ],
+    "title": "字体实验室 · 秘仪",
+    "h1": "字体之书"
+  },
+  "lab-1440": {
+    "scrollW": 1440,
+    "innerW": 1440,
+    "overflowEls": 0,
+    "bad": [],
+    "smallText": 6,
+    "small": [
+      "8px",
+      "7px",
+      "8px",
+      "7px",
+      "7px",
+      "7px"
+    ],
+    "title": "材质实验室 · 秘仪",
+    "h1": "材质之书"
+  },
+  "home-1280": {
+    "scrollW": 1280,
+    "innerW": 1280,
+    "overflowEls": 0,
+    "bad": [],
+    "smallText": 4,
+    "small": [
+      "8px",
+      "8px",
+      "8px",
+      "8px"
+    ],
+    "title": "秘仪 · 塔罗的注意力仪式",
+    "h1": "帷幕\n记得"
+  },
+  "atlas-1280": {
+    "scrollW": 1280,
+    "innerW": 1280,
+    "overflowEls": 0,
+    "bad": [],
+    "smallText": 1,
+    "small": [
+      "8px"
+    ],
+    "title": "秘典 · 秘仪",
+    "h1": "秘典"
+  },
+  "oracle-1280": {
+    "scrollW": 1280,
+    "innerW": 1280,
+    "overflowEls": 0,
+    "bad": [],
+    "smallText": 4,
+    "small": [
+      "8px",
+      "8px",
+      "8px",
+      "8px"
+    ],
+    "title": "释读 · 秘仪",
+    "h1": "释读"
+  },
+  "typo-1280": {
+    "scrollW": 1280,
+    "innerW": 1280,
+    "overflowEls": 0,
+    "bad": [],
+    "smallText": 4,
+    "small": [
+      "8px",
+      "7px",
+      "7px",
+      "7px"
+    ],
+    "title": "字体实验室 · 秘仪",
+    "h1": "字体之书"
+  },
+  "lab-1280": {
+    "scrollW": 1280,
+    "innerW": 1280,
+    "overflowEls": 0,
+    "bad": [],
+    "smallText": 6,
+    "small": [
+      "8px",
+      "7px",
+      "8px",
+      "7px",
+      "7px",
+      "7px"
+    ],
+    "title": "材质实验室 · 秘仪",
+    "h1": "材质之书"
+  },
+  "home-768": {
+    "scrollW": 768,
+    "innerW": 768,
+    "overflowEls": 0,
+    "bad": [],
+    "smallText": 3,
+    "small": [
+      "8px",
+      "8px",
+      "8px"
+    ],
+    "title": "秘仪 · 塔罗的注意力仪式",
+    "h1": "帷幕\n记得"
+  },
+  "atlas-768": {
+    "scrollW": 768,
+    "innerW": 768,
+    "overflowEls": 0,
+    "bad": [],
+    "smallText": 1,
+    "small": [
+      "8px"
+    ],
+    "title": "秘典 · 秘仪",
+    "h1": "秘典"
+  },
+  "oracle-768": {
+    "scrollW": 768,
+    "innerW": 768,
+    "overflowEls": 0,
+    "bad": [],
+    "smallText": 4,
+    "small": [
+      "8px",
+      "8px",
+      "8px",
+      "8px"
+    ],
+    "title": "释读 · 秘仪",
+    "h1": "释读"
+  },
+  "typo-768": {
+    "scrollW": 768,
+    "innerW": 768,
+    "overflowEls": 0,
+    "bad": [],
+    "smallText": 5,
+    "small": [
+      "8px",
+      "8px",
+      "7px",
+      "7px",
+      "7px"
+    ],
+    "title": "字体实验室 · 秘仪",
+    "h1": "字体之书"
+  },
+  "lab-768": {
+    "scrollW": 768,
+    "innerW": 768,
+    "overflowEls": 0,
+    "bad": [],
+    "smallText": 6,
+    "small": [
+      "8px",
+      "7px",
+      "8px",
+      "7px",
+      "7px",
+      "7px"
+    ],
+    "title": "材质实验室 · 秘仪",
+    "h1": "材质之书"
+  },
+  "home-390": {
+    "scrollW": 390,
+    "innerW": 390,
+    "overflowEls": 0,
+    "bad": [],
+    "smallText": 0,
+    "small": [],
+    "title": "秘仪 · 塔罗的注意力仪式",
+    "h1": "帷幕\n记得"
+  },
+  "atlas-390": {
+    "scrollW": 390,
+    "innerW": 390,
+    "overflowEls": 0,
+    "bad": [],
+    "smallText": 0,
+    "small": [],
+    "title": "秘典 · 秘仪",
+    "h1": "秘典"
+  },
+  "oracle-390": {
+    "scrollW": 390,
+    "innerW": 390,
+    "overflowEls": 0,
+    "bad": [],
+    "smallText": 0,
+    "small": [],
+    "title": "释读 · 秘仪",
+    "h1": "释读"
+  },
+  "typo-390": {
+    "scrollW": 390,
+    "innerW": 390,
+    "overflowEls": 0,
+    "bad": [],
+    "smallText": 0,
+    "small": [],
+    "title": "字体实验室 · 秘仪",
+    "h1": "字体之书"
+  },
+  "lab-390": {
+    "scrollW": 390,
+    "innerW": 390,
+    "overflowEls": 0,
+    "bad": [],
+    "smallText": 0,
+    "small": [],
+    "title": "材质实验室 · 秘仪",
+    "h1": "材质之书"
+  },
+  "home-375": {
+    "scrollW": 375,
+    "innerW": 375,
+    "overflowEls": 0,
+    "bad": [],
+    "smallText": 0,
+    "small": [],
+    "title": "秘仪 · 塔罗的注意力仪式",
+    "h1": "帷幕\n记得"
+  },
+  "atlas-375": {
+    "scrollW": 375,
+    "innerW": 375,
+    "overflowEls": 0,
+    "bad": [],
+    "smallText": 0,
+    "small": [],
+    "title": "秘典 · 秘仪",
+    "h1": "秘典"
+  },
+  "oracle-375": {
+    "scrollW": 375,
+    "innerW": 375,
+    "overflowEls": 0,
+    "bad": [],
+    "smallText": 0,
+    "small": [],
+    "title": "释读 · 秘仪",
+    "h1": "释读"
+  },
+  "typo-375": {
+    "scrollW": 375,
+    "innerW": 375,
+    "overflowEls": 0,
+    "bad": [],
+    "smallText": 4,
+    "small": [
+      "8px",
+      "7px",
+      "7px",
+      "7px"
+    ],
+    "title": "字体实验室 · 秘仪",
+    "h1": "字体之书"
+  },
+  "lab-375": {
+    "scrollW": 375,
+    "innerW": 375,
+    "overflowEls": 0,
+    "bad": [],
+    "smallText": 0,
+    "small": [],
+    "title": "材质实验室 · 秘仪",
+    "h1": "材质之书"
+  }
+}

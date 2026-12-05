@@ -1,0 +1,131 @@
+{
+  "generated_at": "2026-11-29T06:49:02.869Z",
+  "pass": true,
+  "checks": [
+    {
+      "name": "deck",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "name": "spreads",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "name": "session",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "name": "reading-input",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "name": "78 unique card ids",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "name": "22 major",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "name": "14 Wands",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "name": "14 Cups",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "name": "14 Swords",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "name": "14 Pentacles",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "name": "spread single positions/layout",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "name": "spread three positions/layout",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "name": "spread time positions/layout",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "name": "spread situation positions/layout",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "name": "spread relationship positions/layout",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "name": "spread choice positions/layout",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "name": "spread star positions/layout",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "name": "spread shadow positions/layout",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "name": "spread creative positions/layout",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "name": "spread celtic positions/layout",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "name": "spread seven positions/layout",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "name": "spread lunar positions/layout",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "name": "spread year positions/layout",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "name": "spread five positions/layout",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "name": "12 official + legacy",
+      "ok": true,
+      "errors": []
+    }
+  ]
+}

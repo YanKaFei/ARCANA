@@ -1,0 +1,19 @@
+body.directions{background:#09090c;min-height:100vh;overflow-x:hidden}
+.dir-shell{max-width:1400px;margin:0 auto;padding:150px 42px 100px}
+.dir-hero h1{font-family:var(--display);font-weight:300;font-size:clamp(72px,10vw,156px);line-height:.82;letter-spacing:-.04em;margin:22px 0 0}
+.dir-hero h1 .outline{color:transparent;-webkit-text-stroke:1px rgba(179,154,101,.5)}
+.dir-hero p{max-width:58ch;font-family:var(--display);font-size:18px;line-height:1.7;color:rgba(223,210,182,.72)}
+.dir-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:54px}
+.dir-card{display:flex;flex-direction:column;border:1px solid var(--line-soft);background:#0d0c11;transition:border-color .5s,transform .5s var(--ease)}
+.dir-card:hover{border-color:var(--gold);transform:translateY(-6px)}
+.dir-card img{width:100%;aspect-ratio:4/3;object-fit:cover;filter:saturate(.85)}
+.dir-card .body{padding:20px;display:flex;flex-direction:column;flex:1}
+.dir-card .tag{font-family:var(--mono);font-size:8px;letter-spacing:.18em;color:var(--gold);text-transform:uppercase}
+.dir-card h2{font-family:var(--display);font-size:34px;font-weight:300;margin:8px 0 2px;letter-spacing:-.01em}
+.dir-card .cn{font-family:var(--display);font-size:13px;color:var(--muted);letter-spacing:.18em;margin-bottom:14px}
+.dir-card p{font-family:var(--sans);font-size:11px;line-height:1.7;color:rgba(223,210,182,.65);margin:0 0 14px}
+.dir-card ul{list-style:none;padding:0;margin:0 0 18px;display:flex;flex-direction:column;gap:5px}
+.dir-card li{font-family:var(--mono);font-size:7px;letter-spacing:.1em;color:var(--muted);text-transform:uppercase}
+.dir-card .go{margin-top:auto;font-family:var(--mono);font-size:8px;letter-spacing:.16em;color:var(--gold-bright);border-bottom:1px solid var(--gold);padding-bottom:4px;align-self:flex-start;text-transform:uppercase}
+.swatches{display:flex;gap:4px;margin-bottom:16px}.swatches i{width:20px;height:20px;border:1px solid rgba(255,255,255,.12)}
+@media(max-width:980px){.dir-shell{padding:118px 22px 80px}.dir-grid{grid-template-columns:1fr}.dir-card{display:grid;grid-template-columns:1fr 1fr}.dir-card img{height:100%;aspect-ratio:auto}.dir-card .body{padding:18px}}@media(max-width:620px){.dir-card{grid-template-columns:1fr}}

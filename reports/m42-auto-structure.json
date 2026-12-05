@@ -1,0 +1,1031 @@
+{
+  "pass": true,
+  "spreads": [
+    {
+      "spread": "single",
+      "count": 1,
+      "got": 1,
+      "unique": 1,
+      "positions": [
+        {
+          "position_id": "threshold",
+          "name_zh": "门槛",
+          "name_original": null,
+          "function_zh": "与问题相遇的那一张图像",
+          "order": 1,
+          "id": "threshold",
+          "name": "门槛",
+          "meaning": "与问题相遇的那一张图像"
+        }
+      ],
+      "orientations": [
+        "upright"
+      ],
+      "ok": true
+    },
+    {
+      "spread": "three",
+      "count": 3,
+      "got": 3,
+      "unique": 3,
+      "positions": [
+        {
+          "position_id": "arriving",
+          "name_zh": "来临",
+          "name_original": null,
+          "function_zh": "正在形成、靠近问题的条件",
+          "order": 1,
+          "id": "arriving",
+          "name": "来临",
+          "meaning": "正在形成、靠近问题的条件"
+        },
+        {
+          "position_id": "asked",
+          "name_zh": "所问",
+          "name_original": null,
+          "function_zh": "情境对提问者的要求",
+          "order": 2,
+          "id": "asked",
+          "name": "所问",
+          "meaning": "情境对提问者的要求"
+        },
+        {
+          "position_id": "withheld",
+          "name_zh": "未显",
+          "name_original": null,
+          "function_zh": "尚未被纳入、被避开或尚未说出的部分",
+          "order": 3,
+          "id": "withheld",
+          "name": "未显",
+          "meaning": "尚未被纳入、被避开或尚未说出的部分"
+        }
+      ],
+      "orientations": [
+        "reversed",
+        "reversed",
+        "reversed"
+      ],
+      "ok": true
+    },
+    {
+      "spread": "time",
+      "count": 3,
+      "got": 3,
+      "unique": 3,
+      "positions": [
+        {
+          "position_id": "past",
+          "name_zh": "过去",
+          "name_original": null,
+          "function_zh": "已经发生、仍在影响现在的条件",
+          "order": 1,
+          "id": "past",
+          "name": "过去",
+          "meaning": "已经发生、仍在影响现在的条件"
+        },
+        {
+          "position_id": "present",
+          "name_zh": "现在",
+          "name_original": null,
+          "function_zh": "此刻最需要被看见的回应",
+          "order": 2,
+          "id": "present",
+          "name": "现在",
+          "meaning": "此刻最需要被看见的回应"
+        },
+        {
+          "position_id": "future",
+          "name_zh": "未来",
+          "name_original": null,
+          "function_zh": "若条件延续，正在形成的倾向",
+          "order": 3,
+          "id": "future",
+          "name": "未来",
+          "meaning": "若条件延续，正在形成的倾向"
+        }
+      ],
+      "orientations": [
+        "reversed",
+        "reversed",
+        "reversed"
+      ],
+      "ok": true
+    },
+    {
+      "spread": "situation",
+      "count": 3,
+      "got": 3,
+      "unique": 3,
+      "positions": [
+        {
+          "position_id": "situation",
+          "name_zh": "处境",
+          "name_original": null,
+          "function_zh": "问题实际所处的场",
+          "order": 1,
+          "id": "situation",
+          "name": "处境",
+          "meaning": "问题实际所处的场"
+        },
+        {
+          "position_id": "obstacle",
+          "name_zh": "阻碍",
+          "name_original": null,
+          "function_zh": "阻碍或需要被承重的力量",
+          "order": 2,
+          "id": "obstacle",
+          "name": "阻碍",
+          "meaning": "阻碍或需要被承重的力量"
+        },
+        {
+          "position_id": "direction",
+          "name_zh": "方向",
+          "name_original": null,
+          "function_zh": "可行动的象征方向，不是命令",
+          "order": 3,
+          "id": "direction",
+          "name": "方向",
+          "meaning": "可行动的象征方向，不是命令"
+        }
+      ],
+      "orientations": [
+        "reversed",
+        "reversed",
+        "reversed"
+      ],
+      "ok": true
+    },
+    {
+      "spread": "relationship",
+      "count": 5,
+      "got": 5,
+      "unique": 5,
+      "positions": [
+        {
+          "position_id": "self",
+          "name_zh": "己位",
+          "name_original": null,
+          "function_zh": "提问者此刻的姿态",
+          "order": 1,
+          "id": "self",
+          "name": "己位",
+          "meaning": "提问者此刻的姿态"
+        },
+        {
+          "position_id": "other",
+          "name_zh": "彼位",
+          "name_original": null,
+          "function_zh": "对方或关系场呈现出的姿态",
+          "order": 2,
+          "id": "other",
+          "name": "彼位",
+          "meaning": "对方或关系场呈现出的姿态"
+        },
+        {
+          "position_id": "between",
+          "name_zh": "之间",
+          "name_original": null,
+          "function_zh": "两人之间正在流动的东西",
+          "order": 3,
+          "id": "between",
+          "name": "之间",
+          "meaning": "两人之间正在流动的东西"
+        },
+        {
+          "position_id": "unseen",
+          "name_zh": "暗流",
+          "name_original": null,
+          "function_zh": "未被说出、未被承认的条件",
+          "order": 4,
+          "id": "unseen",
+          "name": "暗流",
+          "meaning": "未被说出、未被承认的条件"
+        },
+        {
+          "position_id": "opening",
+          "name_zh": "转机",
+          "name_original": null,
+          "function_zh": "可能出现的移动，不是保证",
+          "order": 5,
+          "id": "opening",
+          "name": "转机",
+          "meaning": "可能出现的移动，不是保证"
+        }
+      ],
+      "orientations": [
+        "upright",
+        "reversed",
+        "upright",
+        "upright",
+        "reversed"
+      ],
+      "ok": true
+    },
+    {
+      "spread": "choice",
+      "count": 6,
+      "got": 6,
+      "unique": 6,
+      "positions": [
+        {
+          "position_id": "crossroads",
+          "name_zh": "歧路",
+          "name_original": null,
+          "function_zh": "选择本身的结构",
+          "order": 1,
+          "id": "crossroads",
+          "name": "歧路",
+          "meaning": "选择本身的结构"
+        },
+        {
+          "position_id": "path_a",
+          "name_zh": "甲路",
+          "name_original": null,
+          "function_zh": "路径 A 的邀请",
+          "order": 2,
+          "id": "path_a",
+          "name": "甲路",
+          "meaning": "路径 A 的邀请"
+        },
+        {
+          "position_id": "path_b",
+          "name_zh": "乙路",
+          "name_original": null,
+          "function_zh": "路径 B 的邀请",
+          "order": 3,
+          "id": "path_b",
+          "name": "乙路",
+          "meaning": "路径 B 的邀请"
+        },
+        {
+          "position_id": "cost_a",
+          "name_zh": "甲之代价",
+          "name_original": null,
+          "function_zh": "路径 A 可能要求的代价",
+          "order": 4,
+          "id": "cost_a",
+          "name": "甲之代价",
+          "meaning": "路径 A 可能要求的代价"
+        },
+        {
+          "position_id": "cost_b",
+          "name_zh": "乙之代价",
+          "name_original": null,
+          "function_zh": "路径 B 可能要求的代价",
+          "order": 5,
+          "id": "cost_b",
+          "name": "乙之代价",
+          "meaning": "路径 B 可能要求的代价"
+        },
+        {
+          "position_id": "counsel",
+          "name_zh": "劝言",
+          "name_original": null,
+          "function_zh": "不被命令化的象征性方向",
+          "order": 6,
+          "id": "counsel",
+          "name": "劝言",
+          "meaning": "不被命令化的象征性方向"
+        }
+      ],
+      "orientations": [
+        "reversed",
+        "reversed",
+        "upright",
+        "upright",
+        "reversed",
+        "reversed"
+      ],
+      "ok": true
+    },
+    {
+      "spread": "star",
+      "count": 5,
+      "got": 5,
+      "unique": 5,
+      "positions": [
+        {
+          "position_id": "center",
+          "name_zh": "中心",
+          "name_original": null,
+          "function_zh": "事情的核心图像",
+          "order": 1,
+          "id": "center",
+          "name": "中心",
+          "meaning": "事情的核心图像"
+        },
+        {
+          "position_id": "will",
+          "name_zh": "意志",
+          "name_original": null,
+          "function_zh": "想推动什么",
+          "order": 2,
+          "id": "will",
+          "name": "意志",
+          "meaning": "想推动什么"
+        },
+        {
+          "position_id": "feeling",
+          "name_zh": "情感",
+          "name_original": null,
+          "function_zh": "身体与情绪的反应",
+          "order": 3,
+          "id": "feeling",
+          "name": "情感",
+          "meaning": "身体与情绪的反应"
+        },
+        {
+          "position_id": "thought",
+          "name_zh": "思想",
+          "name_original": null,
+          "function_zh": "正在使用的叙述与观念",
+          "order": 4,
+          "id": "thought",
+          "name": "思想",
+          "meaning": "正在使用的叙述与观念"
+        },
+        {
+          "position_id": "foundation",
+          "name_zh": "根基",
+          "name_original": null,
+          "function_zh": "支撑这一切的底层条件",
+          "order": 5,
+          "id": "foundation",
+          "name": "根基",
+          "meaning": "支撑这一切的底层条件"
+        }
+      ],
+      "orientations": [
+        "upright",
+        "reversed",
+        "upright",
+        "upright",
+        "reversed"
+      ],
+      "ok": true
+    },
+    {
+      "spread": "shadow",
+      "count": 5,
+      "got": 5,
+      "unique": 5,
+      "positions": [
+        {
+          "position_id": "center",
+          "name_zh": "中心",
+          "name_original": null,
+          "function_zh": "此刻的自我图像",
+          "order": 1,
+          "id": "center",
+          "name": "中心",
+          "meaning": "此刻的自我图像"
+        },
+        {
+          "position_id": "hidden",
+          "name_zh": "被隐藏",
+          "name_original": null,
+          "function_zh": "不在前台、却在起作用的部分",
+          "order": 2,
+          "id": "hidden",
+          "name": "被隐藏",
+          "meaning": "不在前台、却在起作用的部分"
+        },
+        {
+          "position_id": "denied",
+          "name_zh": "被否认",
+          "name_original": null,
+          "function_zh": "不愿承认的需要或限制",
+          "order": 3,
+          "id": "denied",
+          "name": "被否认",
+          "meaning": "不愿承认的需要或限制"
+        },
+        {
+          "position_id": "cost",
+          "name_zh": "代价",
+          "name_original": null,
+          "function_zh": "维持隐藏所支付的成本",
+          "order": 4,
+          "id": "cost",
+          "name": "代价",
+          "meaning": "维持隐藏所支付的成本"
+        },
+        {
+          "position_id": "integration",
+          "name_zh": "整合",
+          "name_original": null,
+          "function_zh": "可以带回关系中的一小步",
+          "order": 5,
+          "id": "integration",
+          "name": "整合",
+          "meaning": "可以带回关系中的一小步"
+        }
+      ],
+      "orientations": [
+        "upright",
+        "reversed",
+        "upright",
+        "upright",
+        "reversed"
+      ],
+      "ok": true
+    },
+    {
+      "spread": "creative",
+      "count": 6,
+      "got": 6,
+      "unique": 6,
+      "positions": [
+        {
+          "position_id": "seed",
+          "name_zh": "种子",
+          "name_original": null,
+          "function_zh": "还没有形状的冲动",
+          "order": 1,
+          "id": "seed",
+          "name": "种子",
+          "meaning": "还没有形状的冲动"
+        },
+        {
+          "position_id": "material",
+          "name_zh": "材料",
+          "name_original": null,
+          "function_zh": "可用的素材、限制与条件",
+          "order": 2,
+          "id": "material",
+          "name": "材料",
+          "meaning": "可用的素材、限制与条件"
+        },
+        {
+          "position_id": "obstacle",
+          "name_zh": "阻力",
+          "name_original": null,
+          "function_zh": "让创作停滞的东西",
+          "order": 3,
+          "id": "obstacle",
+          "name": "阻力",
+          "meaning": "让创作停滞的东西"
+        },
+        {
+          "position_id": "craft",
+          "name_zh": "工艺",
+          "name_original": null,
+          "function_zh": "需要练习、修改或等待的动作",
+          "order": 4,
+          "id": "craft",
+          "name": "工艺",
+          "meaning": "需要练习、修改或等待的动作"
+        },
+        {
+          "position_id": "emergence",
+          "name_zh": "显现",
+          "name_original": null,
+          "function_zh": "作品开始成为它自己",
+          "order": 5,
+          "id": "emergence",
+          "name": "显现",
+          "meaning": "作品开始成为它自己"
+        },
+        {
+          "position_id": "protector",
+          "name_zh": "守护",
+          "name_original": null,
+          "function_zh": "让过程继续的边界或支持",
+          "order": 6,
+          "id": "protector",
+          "name": "守护",
+          "meaning": "让过程继续的边界或支持"
+        }
+      ],
+      "orientations": [
+        "reversed",
+        "reversed",
+        "upright",
+        "upright",
+        "reversed",
+        "reversed"
+      ],
+      "ok": true
+    },
+    {
+      "spread": "celtic",
+      "count": 10,
+      "got": 10,
+      "unique": 10,
+      "positions": [
+        {
+          "position_id": "covers",
+          "name_zh": "覆盖他",
+          "name_original": null,
+          "function_zh": "影响所问之人/事的总体氛围",
+          "order": 1,
+          "id": "covers",
+          "name": "覆盖他",
+          "meaning": "影响所问之人/事的总体氛围"
+        },
+        {
+          "position_id": "crosses",
+          "name_zh": "横阻他",
+          "name_original": null,
+          "function_zh": "障碍或反向作用",
+          "order": 2,
+          "relation_ids": [
+            "crosses"
+          ],
+          "id": "crosses",
+          "name": "横阻他",
+          "meaning": "障碍或反向作用"
+        },
+        {
+          "position_id": "crowns",
+          "name_zh": "加冕他",
+          "name_original": null,
+          "function_zh": "目标、理想，或条件下最好的可能",
+          "order": 3,
+          "id": "crowns",
+          "name": "加冕他",
+          "meaning": "目标、理想，或条件下最好的可能"
+        },
+        {
+          "position_id": "beneath",
+          "name_zh": "在他下面",
+          "name_original": null,
+          "function_zh": "已经进入现实的基础",
+          "order": 4,
+          "id": "beneath",
+          "name": "在他下面",
+          "meaning": "已经进入现实的基础"
+        },
+        {
+          "position_id": "behind",
+          "name_zh": "在他后面",
+          "name_original": null,
+          "function_zh": "刚过去、正在退去的影响",
+          "order": 5,
+          "id": "behind",
+          "name": "在他后面",
+          "meaning": "刚过去、正在退去的影响"
+        },
+        {
+          "position_id": "before",
+          "name_zh": "在他前面",
+          "name_original": null,
+          "function_zh": "正在进入作用、近期的趋向",
+          "order": 6,
+          "id": "before",
+          "name": "在他前面",
+          "meaning": "正在进入作用、近期的趋向"
+        },
+        {
+          "position_id": "self",
+          "name_zh": "他自己",
+          "name_original": null,
+          "function_zh": "问卜者/所问之物的位置与态度",
+          "order": 7,
+          "id": "self",
+          "name": "他自己",
+          "meaning": "问卜者/所问之物的位置与态度"
+        },
+        {
+          "position_id": "house",
+          "name_zh": "他的家",
+          "name_original": null,
+          "function_zh": "环境、近亲与生活条件",
+          "order": 8,
+          "id": "house",
+          "name": "他的家",
+          "meaning": "环境、近亲与生活条件"
+        },
+        {
+          "position_id": "hopes_fears",
+          "name_zh": "希望或恐惧",
+          "name_original": null,
+          "function_zh": "期待与畏惧的双面",
+          "order": 9,
+          "id": "hopes_fears",
+          "name": "希望或恐惧",
+          "meaning": "期待与畏惧的双面"
+        },
+        {
+          "position_id": "outcome",
+          "name_zh": "将要来者",
+          "name_original": null,
+          "function_zh": "其他牌共同形成的趋向，不是事件保证",
+          "order": 10,
+          "id": "outcome",
+          "name": "将要来者",
+          "meaning": "其他牌共同形成的趋向，不是事件保证"
+        }
+      ],
+      "orientations": [
+        "upright",
+        "reversed",
+        "upright",
+        "reversed",
+        "upright",
+        "reversed",
+        "upright",
+        "reversed",
+        "upright",
+        "upright"
+      ],
+      "ok": true
+    },
+    {
+      "spread": "seven",
+      "count": 7,
+      "got": 7,
+      "unique": 7,
+      "positions": [
+        {
+          "position_id": "center",
+          "name_zh": "中心",
+          "name_original": null,
+          "function_zh": "事情的核心",
+          "order": 1,
+          "id": "center",
+          "name": "中心",
+          "meaning": "事情的核心"
+        },
+        {
+          "position_id": "origin",
+          "name_zh": "来源",
+          "name_original": null,
+          "function_zh": "已经形成此事的起点",
+          "order": 2,
+          "id": "origin",
+          "name": "来源",
+          "meaning": "已经形成此事的起点"
+        },
+        {
+          "position_id": "support",
+          "name_zh": "支持",
+          "name_original": null,
+          "function_zh": "可依靠的条件",
+          "order": 3,
+          "id": "support",
+          "name": "支持",
+          "meaning": "可依靠的条件"
+        },
+        {
+          "position_id": "resistance",
+          "name_zh": "阻力",
+          "name_original": null,
+          "function_zh": "需要承重的反对力量",
+          "order": 4,
+          "id": "resistance",
+          "name": "阻力",
+          "meaning": "需要承重的反对力量"
+        },
+        {
+          "position_id": "inner",
+          "name_zh": "内在",
+          "name_original": null,
+          "function_zh": "未被说出的内在状态",
+          "order": 5,
+          "id": "inner",
+          "name": "内在",
+          "meaning": "未被说出的内在状态"
+        },
+        {
+          "position_id": "outer",
+          "name_zh": "外在",
+          "name_original": null,
+          "function_zh": "外部环境与关系",
+          "order": 6,
+          "id": "outer",
+          "name": "外在",
+          "meaning": "外部环境与关系"
+        },
+        {
+          "position_id": "direction",
+          "name_zh": "趋向",
+          "name_original": null,
+          "function_zh": "条件延续时的方向",
+          "order": 7,
+          "id": "direction",
+          "name": "趋向",
+          "meaning": "条件延续时的方向"
+        }
+      ],
+      "orientations": [
+        "upright",
+        "reversed",
+        "upright",
+        "reversed",
+        "upright",
+        "reversed",
+        "upright"
+      ],
+      "ok": true
+    },
+    {
+      "spread": "lunar",
+      "count": 8,
+      "got": 8,
+      "unique": 8,
+      "positions": [
+        {
+          "position_id": "new",
+          "name_zh": "新月",
+          "name_original": null,
+          "function_zh": "尚未显形的种子",
+          "order": 1,
+          "id": "new",
+          "name": "新月",
+          "meaning": "尚未显形的种子"
+        },
+        {
+          "position_id": "waxing_crescent",
+          "name_zh": "眉月",
+          "name_original": null,
+          "function_zh": "第一次试探",
+          "order": 2,
+          "id": "waxing_crescent",
+          "name": "眉月",
+          "meaning": "第一次试探"
+        },
+        {
+          "position_id": "first_quarter",
+          "name_zh": "上弦",
+          "name_original": null,
+          "function_zh": "需要作出的行动",
+          "order": 3,
+          "id": "first_quarter",
+          "name": "上弦",
+          "meaning": "需要作出的行动"
+        },
+        {
+          "position_id": "waxing_gibbous",
+          "name_zh": "盈凸",
+          "name_original": null,
+          "function_zh": "接近成熟但仍有缺口",
+          "order": 4,
+          "id": "waxing_gibbous",
+          "name": "盈凸",
+          "meaning": "接近成熟但仍有缺口"
+        },
+        {
+          "position_id": "full",
+          "name_zh": "满月",
+          "name_original": null,
+          "function_zh": "被看见的顶点",
+          "order": 5,
+          "id": "full",
+          "name": "满月",
+          "meaning": "被看见的顶点"
+        },
+        {
+          "position_id": "waning_gibbous",
+          "name_zh": "亏凸",
+          "name_original": null,
+          "function_zh": "开始分享与回落",
+          "order": 6,
+          "id": "waning_gibbous",
+          "name": "亏凸",
+          "meaning": "开始分享与回落"
+        },
+        {
+          "position_id": "last_quarter",
+          "name_zh": "下弦",
+          "name_original": null,
+          "function_zh": "需要释放的东西",
+          "order": 7,
+          "id": "last_quarter",
+          "name": "下弦",
+          "meaning": "需要释放的东西"
+        },
+        {
+          "position_id": "waning_crescent",
+          "name_zh": "残月",
+          "name_original": null,
+          "function_zh": "回到沉默与前夜",
+          "order": 8,
+          "id": "waning_crescent",
+          "name": "残月",
+          "meaning": "回到沉默与前夜"
+        }
+      ],
+      "orientations": [
+        "reversed",
+        "reversed",
+        "reversed",
+        "reversed",
+        "upright",
+        "reversed",
+        "upright",
+        "reversed"
+      ],
+      "ok": true
+    },
+    {
+      "spread": "year",
+      "count": 12,
+      "got": 12,
+      "unique": 12,
+      "positions": [
+        {
+          "position_id": "m01",
+          "name_zh": "1 月",
+          "name_original": null,
+          "function_zh": "第 1 个月的条件、任务或问题",
+          "order": 1,
+          "id": "m01",
+          "name": "1 月",
+          "meaning": "第 1 个月的条件、任务或问题"
+        },
+        {
+          "position_id": "m02",
+          "name_zh": "2 月",
+          "name_original": null,
+          "function_zh": "第 2 个月的条件、任务或问题",
+          "order": 2,
+          "id": "m02",
+          "name": "2 月",
+          "meaning": "第 2 个月的条件、任务或问题"
+        },
+        {
+          "position_id": "m03",
+          "name_zh": "3 月",
+          "name_original": null,
+          "function_zh": "第 3 个月的条件、任务或问题",
+          "order": 3,
+          "id": "m03",
+          "name": "3 月",
+          "meaning": "第 3 个月的条件、任务或问题"
+        },
+        {
+          "position_id": "m04",
+          "name_zh": "4 月",
+          "name_original": null,
+          "function_zh": "第 4 个月的条件、任务或问题",
+          "order": 4,
+          "id": "m04",
+          "name": "4 月",
+          "meaning": "第 4 个月的条件、任务或问题"
+        },
+        {
+          "position_id": "m05",
+          "name_zh": "5 月",
+          "name_original": null,
+          "function_zh": "第 5 个月的条件、任务或问题",
+          "order": 5,
+          "id": "m05",
+          "name": "5 月",
+          "meaning": "第 5 个月的条件、任务或问题"
+        },
+        {
+          "position_id": "m06",
+          "name_zh": "6 月",
+          "name_original": null,
+          "function_zh": "第 6 个月的条件、任务或问题",
+          "order": 6,
+          "id": "m06",
+          "name": "6 月",
+          "meaning": "第 6 个月的条件、任务或问题"
+        },
+        {
+          "position_id": "m07",
+          "name_zh": "7 月",
+          "name_original": null,
+          "function_zh": "第 7 个月的条件、任务或问题",
+          "order": 7,
+          "id": "m07",
+          "name": "7 月",
+          "meaning": "第 7 个月的条件、任务或问题"
+        },
+        {
+          "position_id": "m08",
+          "name_zh": "8 月",
+          "name_original": null,
+          "function_zh": "第 8 个月的条件、任务或问题",
+          "order": 8,
+          "id": "m08",
+          "name": "8 月",
+          "meaning": "第 8 个月的条件、任务或问题"
+        },
+        {
+          "position_id": "m09",
+          "name_zh": "9 月",
+          "name_original": null,
+          "function_zh": "第 9 个月的条件、任务或问题",
+          "order": 9,
+          "id": "m09",
+          "name": "9 月",
+          "meaning": "第 9 个月的条件、任务或问题"
+        },
+        {
+          "position_id": "m10",
+          "name_zh": "10 月",
+          "name_original": null,
+          "function_zh": "第 10 个月的条件、任务或问题",
+          "order": 10,
+          "id": "m10",
+          "name": "10 月",
+          "meaning": "第 10 个月的条件、任务或问题"
+        },
+        {
+          "position_id": "m11",
+          "name_zh": "11 月",
+          "name_original": null,
+          "function_zh": "第 11 个月的条件、任务或问题",
+          "order": 11,
+          "id": "m11",
+          "name": "11 月",
+          "meaning": "第 11 个月的条件、任务或问题"
+        },
+        {
+          "position_id": "m12",
+          "name_zh": "12 月",
+          "name_original": null,
+          "function_zh": "第 12 个月的条件、任务或问题",
+          "order": 12,
+          "id": "m12",
+          "name": "12 月",
+          "meaning": "第 12 个月的条件、任务或问题"
+        }
+      ],
+      "orientations": [
+        "reversed",
+        "upright",
+        "upright",
+        "reversed",
+        "upright",
+        "upright",
+        "reversed",
+        "reversed",
+        "upright",
+        "upright",
+        "upright",
+        "reversed"
+      ],
+      "ok": true
+    },
+    {
+      "spread": "five",
+      "count": 5,
+      "got": 5,
+      "unique": 5,
+      "positions": [
+        {
+          "position_id": "behind",
+          "name_zh": "退去",
+          "name_original": null,
+          "function_zh": "正在退出的部分",
+          "order": 1,
+          "id": "behind",
+          "name": "退去",
+          "meaning": "正在退出的部分"
+        },
+        {
+          "position_id": "below",
+          "name_zh": "根基",
+          "name_original": null,
+          "function_zh": "被埋没的前提",
+          "order": 2,
+          "id": "below",
+          "name": "根基",
+          "meaning": "被埋没的前提"
+        },
+        {
+          "position_id": "centre",
+          "name_zh": "中心",
+          "name_original": null,
+          "function_zh": "事情的核心",
+          "order": 3,
+          "id": "centre",
+          "name": "中心",
+          "meaning": "事情的核心"
+        },
+        {
+          "position_id": "above",
+          "name_zh": "显意识",
+          "name_original": null,
+          "function_zh": "已知且被承认的部分",
+          "order": 4,
+          "id": "above",
+          "name": "显意识",
+          "meaning": "已知且被承认的部分"
+        },
+        {
+          "position_id": "before",
+          "name_zh": "将临",
+          "name_original": null,
+          "function_zh": "正在出现的可能",
+          "order": 5,
+          "id": "before",
+          "name": "将临",
+          "meaning": "正在出现的可能"
+        }
+      ],
+      "orientations": [
+        "upright",
+        "reversed",
+        "upright",
+        "upright",
+        "reversed"
+      ],
+      "ok": true
+    }
+  ]
+}

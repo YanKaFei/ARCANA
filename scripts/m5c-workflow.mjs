@@ -1,0 +1,16 @@
+import puppeteer from 'puppeteer-core';import fs from 'node:fs';const b=await puppeteer.launch({headless:'new',executablePath:'/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',args:['--no-sandbox'],defaultViewport:{width:1280,height:900}});const ctx=await b.createBrowserContext();const p=await ctx.newPage();p.on('dialog',d=>d.accept());const errs=[];p.on('pageerror',e=>errs.push(String(e)));const w=ms=>new Promise(r=>setTimeout(r,ms));const out={errors:errs};
+// save archive
+await p.goto('http://127.0.0.1:5180/?home=b',{waitUntil:'networkidle2'});await w(400);await p.click('#sealAction');await w(200);await p.click('#noQuestion');await p.waitForFunction(()=>location.pathname.endsWith('/oracle.html'),{timeout:18000});await w(400);await p.click('#saveJournalBtn');await w(150);await p.type('#saveTitle','收藏测试手记');await p.click('#saveJournalConfirm');await w(600);const href=await p.evaluate(()=>document.querySelector('#journalLink')?.href);await p.goto(href,{waitUntil:'networkidle2'});await w(500);
+// collect archive from journal
+await p.click('#jCollect');await w(400);out.journalCollect=await p.$eval('#jCollect',e=>e.textContent);
+// deck card collect
+await p.goto('http://127.0.0.1:5180/decks.html?card=RWS-03',{waitUntil:'networkidle2'});await w(400);await p.click('#dkCollect');await w(300);out.deckCollect=await p.$eval('#dkStatus',e=>e.textContent);
+// collection
+await p.goto('http://127.0.0.1:5180/collection.html',{waitUntil:'networkidle2'});await w(500);out.initial={rows:await p.$$eval('.col-item',x=>x.length),count:await p.$eval('#colCount',x=>x.textContent)};await p.screenshot({path:'docs/assets/m5/m5c-collection-populated.png'});
+// create topic A/B
+for(const name of ['专题 A','专题 B']){await p.click('#newTopic');await w(150);await p.type('#topicName',name);await p.click('#topicCreate');await w(300);}out.topics=await p.$$eval('.topic-row b',x=>x.map(y=>y.textContent));await p.click('.col-item');await w(300);const checks=await p.$$('#colDetail [data-topic]');for(const c of checks)await c.click();await w(300);out.topicChecks=await p.$$eval('#colDetail [data-topic]',x=>x.map(y=>y.checked));
+// delete topic A, other relation should remain
+await p.keyboard.press('Escape');await w(150);const del=await p.$('[data-del-topic]');if(del){await del.click();await w(400);}out.topicsAfterDelete=await p.$$eval('.topic-row b',x=>x.map(y=>y.textContent));
+// remove collection from detail
+await p.click('.col-item');await w(200);await p.click('#colRemove');await w(400);out.afterRemove={rows:await p.$$eval('.col-item',x=>x.length)};await p.goto(href,{waitUntil:'networkidle2'});await w(400);out.journalAfterRemove=await p.evaluate(()=>({rows:document.querySelectorAll('.j-row').length,exists:!!document.querySelector('#jDetail h2')}));
+out.pass=out.initial.rows>=2&&out.journalCollect.includes('已收入')&&out.deckCollect.includes('已收入')&&out.topics.length===3&&out.topicChecks.every(Boolean)&&out.topicsAfterDelete.length===2&&out.afterRemove.rows===1&&out.journalAfterRemove.rows===1;fs.writeFileSync('reports/m5c-workflow.json',JSON.stringify(out,null,2));console.log(JSON.stringify(out,null,2));await p.close();await ctx.close();await b.close();process.exit(out.pass?0:1);

@@ -1,0 +1,12 @@
+{
+  "spread": "celtic",
+  "mode": "manual",
+  "cards": 10,
+  "flipped": 10,
+  "slots": 10,
+  "frieze": 78,
+  "horizontal_position": "crosses",
+  "viewport": [1440, 900],
+  "result": "PASS",
+  "note": "Manual 10-card selection and turn-all completed; no duplicate, no horizontal overflow."
+}

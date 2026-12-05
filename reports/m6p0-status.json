@@ -1,0 +1,22 @@
+{
+  "stage": "M6-P0",
+  "status": "LOCAL_PILOT_BLOCKED",
+  "reason": "Ollama.app and ~/.ollama (including incomplete Qwen2.5-14B) were deleted at user request. No usable model; no real call.",
+  "case_id": "M6-A-02",
+  "provider": null,
+  "model": "qwen2.5:14b-instruct-q4_K_M",
+  "calls": 0,
+  "mock_calls": 0,
+  "cloud_calls": 0,
+  "real_generation": false,
+  "tag_created": false,
+  "candidate_published": false,
+  "production_snapshot": "7c4fc15",
+  "atlas_commit": "1dbf8b8",
+  "authorized": true,
+  "ollama_installed": false,
+  "model_status": "DELETED",
+  "model_downloaded_bytes": 0,
+  "model_total_bytes": 9663676416,
+  "model_percent": 0
+}

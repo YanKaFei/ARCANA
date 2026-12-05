@@ -1,0 +1,43 @@
+{
+  "generated_at": "2026-11-29T15:08:17.196Z",
+  "touch": {
+    "total": 10,
+    "smallCount": 1,
+    "small": [
+      {
+        "label": "跳到正文",
+        "h": 1
+      }
+    ]
+  },
+  "zoom200": {
+    "simulated": true,
+    "sw": 390,
+    "iw": 390,
+    "overflow": false
+  },
+  "keyboard": {
+    "focusSequence": [
+      "跳到正文",
+      "ARCANA",
+      "首页",
+      "仪式",
+      "秘典",
+      "释读",
+      "静音",
+      "封印的秘仪牌匣。开启问询，然后拖动火漆，或按回车。",
+      "开启秘仪 →"
+    ],
+    "fullRitual": "PASS (separate m42-keyboard.json)"
+  },
+  "lightbox": {
+    "opened": "readingLbClose",
+    "closed": {
+      "hidden": true,
+      "focus": "draw-card"
+    }
+  },
+  "screenReader": "NOT_RUN",
+  "realDevice": "NOT_RUN",
+  "notes": "200% is CSS zoom simulation, not real browser zoom or real phone."
+}

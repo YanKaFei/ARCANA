@@ -1,0 +1,25 @@
+{
+  "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M2 Max, Unspecified Version)",
+  "intro": {
+    "fps": 60.166871655326005,
+    "p95": 16.700000000000728,
+    "frames": 181
+  },
+  "spread": {
+    "fps": 60.08298755139171,
+    "p95": 16.799999999999272,
+    "frames": 181
+  },
+  "reveal": {
+    "fps": 60.26102010896314,
+    "p95": 16.700000000000728,
+    "frames": 181
+  },
+  "mem": {
+    "heap": 8413435,
+    "dom": 320,
+    "resources": 41
+  },
+  "viewport": "1440x900",
+  "note": "Chrome headless, Apple M2 Max, dev server; CSS 78-card frieze; not a low-end phone test."
+}

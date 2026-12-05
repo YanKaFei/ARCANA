@@ -1,0 +1,68 @@
+{
+  "desktop": {
+    "hit": {
+      "cta": "sealAction",
+      "loading": "none",
+      "footer": "none",
+      "rect": {
+        "x": 86.390625,
+        "y": 771.5,
+        "width": 132.515625,
+        "height": 52,
+        "top": 771.5,
+        "right": 218.90625,
+        "bottom": 823.5,
+        "left": 86.390625
+      }
+    },
+    "state": "QUESTION",
+    "pass": true
+  },
+  "laptop": {
+    "hit": {
+      "cta": "sealAction",
+      "loading": "none",
+      "footer": "none",
+      "rect": {
+        "x": 61.4375,
+        "y": 650.734375,
+        "width": 132.515625,
+        "height": 52,
+        "top": 650.734375,
+        "right": 193.953125,
+        "bottom": 702.734375,
+        "left": 61.4375
+      }
+    },
+    "state": "QUESTION",
+    "pass": true
+  },
+  "touch": {
+    "hit": {
+      "cta": "sealAction",
+      "loading": "none",
+      "footer": "none",
+      "rect": {
+        "x": 18,
+        "y": 357.03125,
+        "width": 354,
+        "height": 48.390625,
+        "top": 357.03125,
+        "right": 372,
+        "bottom": 405.421875,
+        "left": 18
+      }
+    },
+    "state": "QUESTION",
+    "pass": true
+  },
+  "Enter": {
+    "state": "QUESTION",
+    "pass": true
+  },
+  "Space": {
+    "state": "QUESTION",
+    "pass": true
+  },
+  "pass": true
+}

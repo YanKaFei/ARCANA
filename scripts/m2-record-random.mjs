@@ -1,0 +1,12 @@
+import puppeteer from 'puppeteer-core'; import fs from 'node:fs';
+const dir='frames-m2-random'; fs.rmSync(dir,{recursive:true,force:true}); fs.mkdirSync(dir,{recursive:true});
+const b=await puppeteer.launch({headless:'new',executablePath:'/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',args:['--no-sandbox','--hide-scrollbars','--mute-audio'],defaultViewport:{width:1440,height:900}});
+const p=await b.newPage(); const client=await p.target().createCDPSession(); let n=0;
+client.on('Page.screencastFrame',async e=>{n++;fs.writeFileSync(`${dir}/${String(n).padStart(6,'0')}.jpg`,Buffer.from(e.data,'base64'));await client.send('Page.screencastFrameAck',{sessionId:e.sessionId}).catch(()=>{});});
+await p.goto('http://127.0.0.1:5180/?hold=1',{waitUntil:'networkidle2'}); await new Promise(r=>setTimeout(r,2200));
+await client.send('Page.startScreencast',{format:'jpeg',quality:84,maxWidth:1440,maxHeight:900,everyNthFrame:4}); await new Promise(r=>setTimeout(r,800));
+await p.evaluate(()=>window.__ARCANA__.beginInquiry()); await new Promise(r=>setTimeout(r,500));
+await p.select('#spreadSelect','celtic'); await new Promise(r=>setTimeout(r,600)); await p.evaluate(()=>window.__ARCANA__.sealQuestion(''));
+await new Promise(r=>setTimeout(r,19000));
+await client.send('Page.stopScreencast').catch(()=>{}); await new Promise(r=>setTimeout(r,600));
+console.log('frames',n,'state',await p.evaluate(()=>window.__ARCANA__.state())); await b.close(); process.exit(0);

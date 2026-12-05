@@ -1,0 +1,23 @@
+{
+  "tablet768": {
+    "iw": 768,
+    "sw": 768,
+    "overflow": false,
+    "font": "17px",
+    "line": "34px",
+    "rail": "sticky"
+  },
+  "tablet1024": {
+    "iw": 1024,
+    "sw": 1024,
+    "overflow": false,
+    "font": "17px",
+    "line": "34px",
+    "rail": "sticky"
+  },
+  "boardTouch": {
+    "css": "touch-action: pan-x; overscroll-behavior-x: contain",
+    "tested": "CSS; no physical touch device"
+  },
+  "status": "PARTIAL"
+}

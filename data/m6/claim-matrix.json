@@ -1,0 +1,945 @@
+{
+  "counts": {
+    "total": 197,
+    "by_semantic": {
+      "PARTIAL_SUPPORT": 11,
+      "DIRECT_SUPPORT": 170,
+      "INDIRECT_INFERENCE": 16
+    },
+    "by_type": {
+      "C_TRADITIONAL_DIVINATION": 78,
+      "B_AUTHOR_DESCRIPTION": 22,
+      "D_ESOTERIC_CORRESPONDENCE": 94,
+      "A_IMAGE_OBSERVATION": 3
+    },
+    "human": 0,
+    "agent": 181,
+    "not_reviewed": 16
+  },
+  "matrix": {
+    "RWS-00": {
+      "card_id": "RWS-00",
+      "claims": [
+        "CLM-RWS-00-WAITE-III",
+        "CLM-RWS-00-WAITE-II",
+        "CLM-RWS-00-BOOKT"
+      ],
+      "counts": {
+        "C_TRADITIONAL_DIVINATION": 1,
+        "B_AUTHOR_DESCRIPTION": 1,
+        "D_ESOTERIC_CORRESPONDENCE": 1
+      }
+    },
+    "RWS-01": {
+      "card_id": "RWS-01",
+      "claims": [
+        "CLM-RWS-01-WAITE-III",
+        "CLM-RWS-01-WAITE-II",
+        "CLM-RWS-01-BOOKT"
+      ],
+      "counts": {
+        "C_TRADITIONAL_DIVINATION": 1,
+        "B_AUTHOR_DESCRIPTION": 1,
+        "D_ESOTERIC_CORRESPONDENCE": 1
+      }
+    },
+    "RWS-02": {
+      "card_id": "RWS-02",
+      "claims": [
+        "CLM-RWS-02-WAITE-III",
+        "CLM-RWS-02-WAITE-II",
+        "CLM-RWS-02-BOOKT"
+      ],
+      "counts": {
+        "C_TRADITIONAL_DIVINATION": 1,
+        "B_AUTHOR_DESCRIPTION": 1,
+        "D_ESOTERIC_CORRESPONDENCE": 1
+      }
+    },
+    "RWS-03": {
+      "card_id": "RWS-03",
+      "claims": [
+        "CLM-RWS-03-WAITE-III",
+        "CLM-RWS-03-WAITE-II",
+        "CLM-RWS-03-BOOKT"
+      ],
+      "counts": {
+        "C_TRADITIONAL_DIVINATION": 1,
+        "B_AUTHOR_DESCRIPTION": 1,
+        "D_ESOTERIC_CORRESPONDENCE": 1
+      }
+    },
+    "RWS-04": {
+      "card_id": "RWS-04",
+      "claims": [
+        "CLM-RWS-04-WAITE-III",
+        "CLM-RWS-04-WAITE-II",
+        "CLM-RWS-04-BOOKT"
+      ],
+      "counts": {
+        "C_TRADITIONAL_DIVINATION": 1,
+        "B_AUTHOR_DESCRIPTION": 1,
+        "D_ESOTERIC_CORRESPONDENCE": 1
+      }
+    },
+    "RWS-05": {
+      "card_id": "RWS-05",
+      "claims": [
+        "CLM-RWS-05-WAITE-III",
+        "CLM-RWS-05-WAITE-II",
+        "CLM-RWS-05-BOOKT"
+      ],
+      "counts": {
+        "C_TRADITIONAL_DIVINATION": 1,
+        "B_AUTHOR_DESCRIPTION": 1,
+        "D_ESOTERIC_CORRESPONDENCE": 1
+      }
+    },
+    "RWS-06": {
+      "card_id": "RWS-06",
+      "claims": [
+        "CLM-RWS-06-WAITE-III",
+        "CLM-RWS-06-WAITE-II",
+        "CLM-RWS-06-BOOKT"
+      ],
+      "counts": {
+        "C_TRADITIONAL_DIVINATION": 1,
+        "B_AUTHOR_DESCRIPTION": 1,
+        "D_ESOTERIC_CORRESPONDENCE": 1
+      }
+    },
+    "RWS-07": {
+      "card_id": "RWS-07",
+      "claims": [
+        "CLM-RWS-07-WAITE-III",
+        "CLM-RWS-07-WAITE-II",
+        "CLM-RWS-07-BOOKT"
+      ],
+      "counts": {
+        "C_TRADITIONAL_DIVINATION": 1,
+        "B_AUTHOR_DESCRIPTION": 1,
+        "D_ESOTERIC_CORRESPONDENCE": 1
+      }
+    },
+    "RWS-08": {
+      "card_id": "RWS-08",
+      "claims": [
+        "CLM-RWS-08-WAITE-III",
+        "CLM-RWS-08-WAITE-II",
+        "CLM-RWS-08-BOOKT"
+      ],
+      "counts": {
+        "C_TRADITIONAL_DIVINATION": 1,
+        "B_AUTHOR_DESCRIPTION": 1,
+        "D_ESOTERIC_CORRESPONDENCE": 1
+      }
+    },
+    "RWS-09": {
+      "card_id": "RWS-09",
+      "claims": [
+        "CLM-RWS-09-WAITE-III",
+        "CLM-RWS-09-WAITE-II",
+        "CLM-RWS-09-BOOKT"
+      ],
+      "counts": {
+        "C_TRADITIONAL_DIVINATION": 1,
+        "B_AUTHOR_DESCRIPTION": 1,
+        "D_ESOTERIC_CORRESPONDENCE": 1
+      }
+    },
+    "RWS-10": {
+      "card_id": "RWS-10",
+      "claims": [
+        "CLM-RWS-10-WAITE-III",
+        "CLM-RWS-10-WAITE-II",
+        "CLM-RWS-10-BOOKT"
+      ],
+      "counts": {
+        "C_TRADITIONAL_DIVINATION": 1,
+        "B_AUTHOR_DESCRIPTION": 1,
+        "D_ESOTERIC_CORRESPONDENCE": 1
+      }
+    },
+    "RWS-11": {
+      "card_id": "RWS-11",
+      "claims": [
+        "CLM-RWS-11-WAITE-III",
+        "CLM-RWS-11-WAITE-II",
+        "CLM-RWS-11-BOOKT"
+      ],
+      "counts": {
+        "C_TRADITIONAL_DIVINATION": 1,
+        "B_AUTHOR_DESCRIPTION": 1,
+        "D_ESOTERIC_CORRESPONDENCE": 1
+      }
+    },
+    "RWS-12": {
+      "card_id": "RWS-12",
+      "claims": [
+        "CLM-RWS-12-WAITE-III",
+        "CLM-RWS-12-WAITE-II",
+        "CLM-RWS-12-BOOKT",
+        "CLM-RWS-12-IMAGE"
+      ],
+      "counts": {
+        "C_TRADITIONAL_DIVINATION": 1,
+        "B_AUTHOR_DESCRIPTION": 1,
+        "D_ESOTERIC_CORRESPONDENCE": 1,
+        "A_IMAGE_OBSERVATION": 1
+      }
+    },
+    "RWS-13": {
+      "card_id": "RWS-13",
+      "claims": [
+        "CLM-RWS-13-WAITE-III",
+        "CLM-RWS-13-WAITE-II",
+        "CLM-RWS-13-BOOKT"
+      ],
+      "counts": {
+        "C_TRADITIONAL_DIVINATION": 1,
+        "B_AUTHOR_DESCRIPTION": 1,
+        "D_ESOTERIC_CORRESPONDENCE": 1
+      }
+    },
+    "RWS-14": {
+      "card_id": "RWS-14",
+      "claims": [
+        "CLM-RWS-14-WAITE-III",
+        "CLM-RWS-14-WAITE-II",
+        "CLM-RWS-14-BOOKT"
+      ],
+      "counts": {
+        "C_TRADITIONAL_DIVINATION": 1,
+        "B_AUTHOR_DESCRIPTION": 1,
+        "D_ESOTERIC_CORRESPONDENCE": 1
+      }
+    },
+    "RWS-15": {
+      "card_id": "RWS-15",
+      "claims": [
+        "CLM-RWS-15-WAITE-III",
+        "CLM-RWS-15-WAITE-II",
+        "CLM-RWS-15-BOOKT"
+      ],
+      "counts": {
+        "C_TRADITIONAL_DIVINATION": 1,
+        "B_AUTHOR_DESCRIPTION": 1,
+        "D_ESOTERIC_CORRESPONDENCE": 1
+      }
+    },
+    "RWS-16": {
+      "card_id": "RWS-16",
+      "claims": [
+        "CLM-RWS-16-WAITE-III",
+        "CLM-RWS-16-WAITE-II",
+        "CLM-RWS-16-BOOKT"
+      ],
+      "counts": {
+        "C_TRADITIONAL_DIVINATION": 1,
+        "B_AUTHOR_DESCRIPTION": 1,
+        "D_ESOTERIC_CORRESPONDENCE": 1
+      }
+    },
+    "RWS-17": {
+      "card_id": "RWS-17",
+      "claims": [
+        "CLM-RWS-17-WAITE-III",
+        "CLM-RWS-17-WAITE-II",
+        "CLM-RWS-17-BOOKT"
+      ],
+      "counts": {
+        "C_TRADITIONAL_DIVINATION": 1,
+        "B_AUTHOR_DESCRIPTION": 1,
+        "D_ESOTERIC_CORRESPONDENCE": 1
+      }
+    },
+    "RWS-18": {
+      "card_id": "RWS-18",
+      "claims": [
+        "CLM-RWS-18-WAITE-III",
+        "CLM-RWS-18-WAITE-II",
+        "CLM-RWS-18-BOOKT"
+      ],
+      "counts": {
+        "C_TRADITIONAL_DIVINATION": 1,
+        "B_AUTHOR_DESCRIPTION": 1,
+        "D_ESOTERIC_CORRESPONDENCE": 1
+      }
+    },
+    "RWS-19": {
+      "card_id": "RWS-19",
+      "claims": [
+        "CLM-RWS-19-WAITE-III",
+        "CLM-RWS-19-WAITE-II",
+        "CLM-RWS-19-BOOKT"
+      ],
+      "counts": {
+        "C_TRADITIONAL_DIVINATION": 1,
+        "B_AUTHOR_DESCRIPTION": 1,
+        "D_ESOTERIC_CORRESPONDENCE": 1
+      }
+    },
+    "RWS-20": {
+      "card_id": "RWS-20",
+      "claims": [
+        "CLM-RWS-20-WAITE-III",
+        "CLM-RWS-20-WAITE-II",
+        "CLM-RWS-20-BOOKT"
+      ],
+      "counts": {
+        "C_TRADITIONAL_DIVINATION": 1,
+        "B_AUTHOR_DESCRIPTION": 1,
+        "D_ESOTERIC_CORRESPONDENCE": 1
+      }
+    },
+    "RWS-21": {
+      "card_id": "RWS-21",
+      "claims": [
+        "CLM-RWS-21-WAITE-III",
+        "CLM-RWS-21-WAITE-II",
+        "CLM-RWS-21-BOOKT"
+      ],
+      "counts": {
+        "C_TRADITIONAL_DIVINATION": 1,
+        "B_AUTHOR_DESCRIPTION": 1,
+        "D_ESOTERIC_CORRESPONDENCE": 1
+      }
+    },
+    "RWS-22": {
+      "card_id": "RWS-22",
+      "claims": [
+        "CLM-RWS-22-WAITE-III",
+        "CLM-RWS-22-BOOKT"
+      ],
+      "counts": {
+        "C_TRADITIONAL_DIVINATION": 1,
+        "D_ESOTERIC_CORRESPONDENCE": 1
+      }
+    },
+    "RWS-23": {
+      "card_id": "RWS-23",
+      "claims": [
+        "CLM-RWS-23-WAITE-III",
+        "CLM-RWS-23-BOOKT"
+      ],
+      "counts": {
+        "C_TRADITIONAL_DIVINATION": 1,
+        "D_ESOTERIC_CORRESPONDENCE": 1
+      }
+    },
+    "RWS-24": {
+      "card_id": "RWS-24",
+      "claims": [
+        "CLM-RWS-24-WAITE-III",
+        "CLM-RWS-24-BOOKT"
+      ],
+      "counts": {
+        "C_TRADITIONAL_DIVINATION": 1,
+        "D_ESOTERIC_CORRESPONDENCE": 1
+      }
+    },
+    "RWS-25": {
+      "card_id": "RWS-25",
+      "claims": [
+        "CLM-RWS-25-WAITE-III",
+        "CLM-RWS-25-BOOKT"
+      ],
+      "counts": {
+        "C_TRADITIONAL_DIVINATION": 1,
+        "D_ESOTERIC_CORRESPONDENCE": 1
+      }
+    },
+    "RWS-26": {
+      "card_id": "RWS-26",
+      "claims": [
+        "CLM-RWS-26-WAITE-III",
+        "CLM-RWS-26-BOOKT"
+      ],
+      "counts": {
+        "C_TRADITIONAL_DIVINATION": 1,
+        "D_ESOTERIC_CORRESPONDENCE": 1
+      }
+    },
+    "RWS-27": {
+      "card_id": "RWS-27",
+      "claims": [
+        "CLM-RWS-27-WAITE-III",
+        "CLM-RWS-27-BOOKT"
+      ],
+      "counts": {
+        "C_TRADITIONAL_DIVINATION": 1,
+        "D_ESOTERIC_CORRESPONDENCE": 1
+      }
+    },
+    "RWS-28": {
+      "card_id": "RWS-28",
+      "claims": [
+        "CLM-RWS-28-WAITE-III",
+        "CLM-RWS-28-BOOKT"
+      ],
+      "counts": {
+        "C_TRADITIONAL_DIVINATION": 1,
+        "D_ESOTERIC_CORRESPONDENCE": 1
+      }
+    },
+    "RWS-29": {
+      "card_id": "RWS-29",
+      "claims": [
+        "CLM-RWS-29-WAITE-III",
+        "CLM-RWS-29-BOOKT"
+      ],
+      "counts": {
+        "C_TRADITIONAL_DIVINATION": 1,
+        "D_ESOTERIC_CORRESPONDENCE": 1
+      }
+    },
+    "RWS-30": {
+      "card_id": "RWS-30",
+      "claims": [
+        "CLM-RWS-30-WAITE-III",
+        "CLM-RWS-30-BOOKT"
+      ],
+      "counts": {
+        "C_TRADITIONAL_DIVINATION": 1,
+        "D_ESOTERIC_CORRESPONDENCE": 1
+      }
+    },
+    "RWS-31": {
+      "card_id": "RWS-31",
+      "claims": [
+        "CLM-RWS-31-WAITE-III",
+        "CLM-RWS-31-BOOKT"
+      ],
+      "counts": {
+        "C_TRADITIONAL_DIVINATION": 1,
+        "D_ESOTERIC_CORRESPONDENCE": 1
+      }
+    },
+    "RWS-32": {
+      "card_id": "RWS-32",
+      "claims": [
+        "CLM-RWS-32-WAITE-III",
+        "CLM-RWS-32-BOOKT",
+        "CLM-RWS-32-COURT"
+      ],
+      "counts": {
+        "C_TRADITIONAL_DIVINATION": 1,
+        "D_ESOTERIC_CORRESPONDENCE": 2
+      }
+    },
+    "RWS-33": {
+      "card_id": "RWS-33",
+      "claims": [
+        "CLM-RWS-33-WAITE-III",
+        "CLM-RWS-33-BOOKT",
+        "CLM-RWS-33-COURT"
+      ],
+      "counts": {
+        "C_TRADITIONAL_DIVINATION": 1,
+        "D_ESOTERIC_CORRESPONDENCE": 2
+      }
+    },
+    "RWS-34": {
+      "card_id": "RWS-34",
+      "claims": [
+        "CLM-RWS-34-WAITE-III",
+        "CLM-RWS-34-BOOKT",
+        "CLM-RWS-34-COURT"
+      ],
+      "counts": {
+        "C_TRADITIONAL_DIVINATION": 1,
+        "D_ESOTERIC_CORRESPONDENCE": 2
+      }
+    },
+    "RWS-35": {
+      "card_id": "RWS-35",
+      "claims": [
+        "CLM-RWS-35-WAITE-III",
+        "CLM-RWS-35-BOOKT",
+        "CLM-RWS-35-COURT"
+      ],
+      "counts": {
+        "C_TRADITIONAL_DIVINATION": 1,
+        "D_ESOTERIC_CORRESPONDENCE": 2
+      }
+    },
+    "RWS-36": {
+      "card_id": "RWS-36",
+      "claims": [
+        "CLM-RWS-36-WAITE-III",
+        "CLM-RWS-36-BOOKT"
+      ],
+      "counts": {
+        "C_TRADITIONAL_DIVINATION": 1,
+        "D_ESOTERIC_CORRESPONDENCE": 1
+      }
+    },
+    "RWS-37": {
+      "card_id": "RWS-37",
+      "claims": [
+        "CLM-RWS-37-WAITE-III",
+        "CLM-RWS-37-BOOKT"
+      ],
+      "counts": {
+        "C_TRADITIONAL_DIVINATION": 1,
+        "D_ESOTERIC_CORRESPONDENCE": 1
+      }
+    },
+    "RWS-38": {
+      "card_id": "RWS-38",
+      "claims": [
+        "CLM-RWS-38-WAITE-III",
+        "CLM-RWS-38-BOOKT"
+      ],
+      "counts": {
+        "C_TRADITIONAL_DIVINATION": 1,
+        "D_ESOTERIC_CORRESPONDENCE": 1
+      }
+    },
+    "RWS-39": {
+      "card_id": "RWS-39",
+      "claims": [
+        "CLM-RWS-39-WAITE-III",
+        "CLM-RWS-39-BOOKT"
+      ],
+      "counts": {
+        "C_TRADITIONAL_DIVINATION": 1,
+        "D_ESOTERIC_CORRESPONDENCE": 1
+      }
+    },
+    "RWS-40": {
+      "card_id": "RWS-40",
+      "claims": [
+        "CLM-RWS-40-WAITE-III",
+        "CLM-RWS-40-BOOKT",
+        "CLM-RWS-40-IMAGE"
+      ],
+      "counts": {
+        "C_TRADITIONAL_DIVINATION": 1,
+        "D_ESOTERIC_CORRESPONDENCE": 1,
+        "A_IMAGE_OBSERVATION": 1
+      }
+    },
+    "RWS-41": {
+      "card_id": "RWS-41",
+      "claims": [
+        "CLM-RWS-41-WAITE-III",
+        "CLM-RWS-41-BOOKT"
+      ],
+      "counts": {
+        "C_TRADITIONAL_DIVINATION": 1,
+        "D_ESOTERIC_CORRESPONDENCE": 1
+      }
+    },
+    "RWS-42": {
+      "card_id": "RWS-42",
+      "claims": [
+        "CLM-RWS-42-WAITE-III",
+        "CLM-RWS-42-BOOKT"
+      ],
+      "counts": {
+        "C_TRADITIONAL_DIVINATION": 1,
+        "D_ESOTERIC_CORRESPONDENCE": 1
+      }
+    },
+    "RWS-43": {
+      "card_id": "RWS-43",
+      "claims": [
+        "CLM-RWS-43-WAITE-III",
+        "CLM-RWS-43-BOOKT"
+      ],
+      "counts": {
+        "C_TRADITIONAL_DIVINATION": 1,
+        "D_ESOTERIC_CORRESPONDENCE": 1
+      }
+    },
+    "RWS-44": {
+      "card_id": "RWS-44",
+      "claims": [
+        "CLM-RWS-44-WAITE-III",
+        "CLM-RWS-44-BOOKT"
+      ],
+      "counts": {
+        "C_TRADITIONAL_DIVINATION": 1,
+        "D_ESOTERIC_CORRESPONDENCE": 1
+      }
+    },
+    "RWS-45": {
+      "card_id": "RWS-45",
+      "claims": [
+        "CLM-RWS-45-WAITE-III",
+        "CLM-RWS-45-BOOKT"
+      ],
+      "counts": {
+        "C_TRADITIONAL_DIVINATION": 1,
+        "D_ESOTERIC_CORRESPONDENCE": 1
+      }
+    },
+    "RWS-46": {
+      "card_id": "RWS-46",
+      "claims": [
+        "CLM-RWS-46-WAITE-III",
+        "CLM-RWS-46-BOOKT",
+        "CLM-RWS-46-COURT"
+      ],
+      "counts": {
+        "C_TRADITIONAL_DIVINATION": 1,
+        "D_ESOTERIC_CORRESPONDENCE": 2
+      }
+    },
+    "RWS-47": {
+      "card_id": "RWS-47",
+      "claims": [
+        "CLM-RWS-47-WAITE-III",
+        "CLM-RWS-47-BOOKT",
+        "CLM-RWS-47-COURT"
+      ],
+      "counts": {
+        "C_TRADITIONAL_DIVINATION": 1,
+        "D_ESOTERIC_CORRESPONDENCE": 2
+      }
+    },
+    "RWS-48": {
+      "card_id": "RWS-48",
+      "claims": [
+        "CLM-RWS-48-WAITE-III",
+        "CLM-RWS-48-BOOKT",
+        "CLM-RWS-48-COURT"
+      ],
+      "counts": {
+        "C_TRADITIONAL_DIVINATION": 1,
+        "D_ESOTERIC_CORRESPONDENCE": 2
+      }
+    },
+    "RWS-49": {
+      "card_id": "RWS-49",
+      "claims": [
+        "CLM-RWS-49-WAITE-III",
+        "CLM-RWS-49-BOOKT",
+        "CLM-RWS-49-COURT"
+      ],
+      "counts": {
+        "C_TRADITIONAL_DIVINATION": 1,
+        "D_ESOTERIC_CORRESPONDENCE": 2
+      }
+    },
+    "RWS-50": {
+      "card_id": "RWS-50",
+      "claims": [
+        "CLM-RWS-50-WAITE-III",
+        "CLM-RWS-50-BOOKT"
+      ],
+      "counts": {
+        "C_TRADITIONAL_DIVINATION": 1,
+        "D_ESOTERIC_CORRESPONDENCE": 1
+      }
+    },
+    "RWS-51": {
+      "card_id": "RWS-51",
+      "claims": [
+        "CLM-RWS-51-WAITE-III",
+        "CLM-RWS-51-BOOKT"
+      ],
+      "counts": {
+        "C_TRADITIONAL_DIVINATION": 1,
+        "D_ESOTERIC_CORRESPONDENCE": 1
+      }
+    },
+    "RWS-52": {
+      "card_id": "RWS-52",
+      "claims": [
+        "CLM-RWS-52-WAITE-III",
+        "CLM-RWS-52-BOOKT"
+      ],
+      "counts": {
+        "C_TRADITIONAL_DIVINATION": 1,
+        "D_ESOTERIC_CORRESPONDENCE": 1
+      }
+    },
+    "RWS-53": {
+      "card_id": "RWS-53",
+      "claims": [
+        "CLM-RWS-53-WAITE-III",
+        "CLM-RWS-53-BOOKT"
+      ],
+      "counts": {
+        "C_TRADITIONAL_DIVINATION": 1,
+        "D_ESOTERIC_CORRESPONDENCE": 1
+      }
+    },
+    "RWS-54": {
+      "card_id": "RWS-54",
+      "claims": [
+        "CLM-RWS-54-WAITE-III",
+        "CLM-RWS-54-BOOKT",
+        "CLM-RWS-54-IMAGE"
+      ],
+      "counts": {
+        "C_TRADITIONAL_DIVINATION": 1,
+        "D_ESOTERIC_CORRESPONDENCE": 1,
+        "A_IMAGE_OBSERVATION": 1
+      }
+    },
+    "RWS-55": {
+      "card_id": "RWS-55",
+      "claims": [
+        "CLM-RWS-55-WAITE-III",
+        "CLM-RWS-55-BOOKT"
+      ],
+      "counts": {
+        "C_TRADITIONAL_DIVINATION": 1,
+        "D_ESOTERIC_CORRESPONDENCE": 1
+      }
+    },
+    "RWS-56": {
+      "card_id": "RWS-56",
+      "claims": [
+        "CLM-RWS-56-WAITE-III",
+        "CLM-RWS-56-BOOKT"
+      ],
+      "counts": {
+        "C_TRADITIONAL_DIVINATION": 1,
+        "D_ESOTERIC_CORRESPONDENCE": 1
+      }
+    },
+    "RWS-57": {
+      "card_id": "RWS-57",
+      "claims": [
+        "CLM-RWS-57-WAITE-III",
+        "CLM-RWS-57-BOOKT"
+      ],
+      "counts": {
+        "C_TRADITIONAL_DIVINATION": 1,
+        "D_ESOTERIC_CORRESPONDENCE": 1
+      }
+    },
+    "RWS-58": {
+      "card_id": "RWS-58",
+      "claims": [
+        "CLM-RWS-58-WAITE-III",
+        "CLM-RWS-58-BOOKT"
+      ],
+      "counts": {
+        "C_TRADITIONAL_DIVINATION": 1,
+        "D_ESOTERIC_CORRESPONDENCE": 1
+      }
+    },
+    "RWS-59": {
+      "card_id": "RWS-59",
+      "claims": [
+        "CLM-RWS-59-WAITE-III",
+        "CLM-RWS-59-BOOKT"
+      ],
+      "counts": {
+        "C_TRADITIONAL_DIVINATION": 1,
+        "D_ESOTERIC_CORRESPONDENCE": 1
+      }
+    },
+    "RWS-60": {
+      "card_id": "RWS-60",
+      "claims": [
+        "CLM-RWS-60-WAITE-III",
+        "CLM-RWS-60-BOOKT",
+        "CLM-RWS-60-COURT"
+      ],
+      "counts": {
+        "C_TRADITIONAL_DIVINATION": 1,
+        "D_ESOTERIC_CORRESPONDENCE": 2
+      }
+    },
+    "RWS-61": {
+      "card_id": "RWS-61",
+      "claims": [
+        "CLM-RWS-61-WAITE-III",
+        "CLM-RWS-61-BOOKT",
+        "CLM-RWS-61-COURT"
+      ],
+      "counts": {
+        "C_TRADITIONAL_DIVINATION": 1,
+        "D_ESOTERIC_CORRESPONDENCE": 2
+      }
+    },
+    "RWS-62": {
+      "card_id": "RWS-62",
+      "claims": [
+        "CLM-RWS-62-WAITE-III",
+        "CLM-RWS-62-BOOKT",
+        "CLM-RWS-62-COURT"
+      ],
+      "counts": {
+        "C_TRADITIONAL_DIVINATION": 1,
+        "D_ESOTERIC_CORRESPONDENCE": 2
+      }
+    },
+    "RWS-63": {
+      "card_id": "RWS-63",
+      "claims": [
+        "CLM-RWS-63-WAITE-III",
+        "CLM-RWS-63-BOOKT",
+        "CLM-RWS-63-COURT"
+      ],
+      "counts": {
+        "C_TRADITIONAL_DIVINATION": 1,
+        "D_ESOTERIC_CORRESPONDENCE": 2
+      }
+    },
+    "RWS-64": {
+      "card_id": "RWS-64",
+      "claims": [
+        "CLM-RWS-64-WAITE-III",
+        "CLM-RWS-64-BOOKT"
+      ],
+      "counts": {
+        "C_TRADITIONAL_DIVINATION": 1,
+        "D_ESOTERIC_CORRESPONDENCE": 1
+      }
+    },
+    "RWS-65": {
+      "card_id": "RWS-65",
+      "claims": [
+        "CLM-RWS-65-WAITE-III",
+        "CLM-RWS-65-BOOKT"
+      ],
+      "counts": {
+        "C_TRADITIONAL_DIVINATION": 1,
+        "D_ESOTERIC_CORRESPONDENCE": 1
+      }
+    },
+    "RWS-66": {
+      "card_id": "RWS-66",
+      "claims": [
+        "CLM-RWS-66-WAITE-III",
+        "CLM-RWS-66-BOOKT"
+      ],
+      "counts": {
+        "C_TRADITIONAL_DIVINATION": 1,
+        "D_ESOTERIC_CORRESPONDENCE": 1
+      }
+    },
+    "RWS-67": {
+      "card_id": "RWS-67",
+      "claims": [
+        "CLM-RWS-67-WAITE-III",
+        "CLM-RWS-67-BOOKT"
+      ],
+      "counts": {
+        "C_TRADITIONAL_DIVINATION": 1,
+        "D_ESOTERIC_CORRESPONDENCE": 1
+      }
+    },
+    "RWS-68": {
+      "card_id": "RWS-68",
+      "claims": [
+        "CLM-RWS-68-WAITE-III",
+        "CLM-RWS-68-BOOKT"
+      ],
+      "counts": {
+        "C_TRADITIONAL_DIVINATION": 1,
+        "D_ESOTERIC_CORRESPONDENCE": 1
+      }
+    },
+    "RWS-69": {
+      "card_id": "RWS-69",
+      "claims": [
+        "CLM-RWS-69-WAITE-III",
+        "CLM-RWS-69-BOOKT"
+      ],
+      "counts": {
+        "C_TRADITIONAL_DIVINATION": 1,
+        "D_ESOTERIC_CORRESPONDENCE": 1
+      }
+    },
+    "RWS-70": {
+      "card_id": "RWS-70",
+      "claims": [
+        "CLM-RWS-70-WAITE-III",
+        "CLM-RWS-70-BOOKT"
+      ],
+      "counts": {
+        "C_TRADITIONAL_DIVINATION": 1,
+        "D_ESOTERIC_CORRESPONDENCE": 1
+      }
+    },
+    "RWS-71": {
+      "card_id": "RWS-71",
+      "claims": [
+        "CLM-RWS-71-WAITE-III",
+        "CLM-RWS-71-BOOKT"
+      ],
+      "counts": {
+        "C_TRADITIONAL_DIVINATION": 1,
+        "D_ESOTERIC_CORRESPONDENCE": 1
+      }
+    },
+    "RWS-72": {
+      "card_id": "RWS-72",
+      "claims": [
+        "CLM-RWS-72-WAITE-III",
+        "CLM-RWS-72-BOOKT"
+      ],
+      "counts": {
+        "C_TRADITIONAL_DIVINATION": 1,
+        "D_ESOTERIC_CORRESPONDENCE": 1
+      }
+    },
+    "RWS-73": {
+      "card_id": "RWS-73",
+      "claims": [
+        "CLM-RWS-73-WAITE-III",
+        "CLM-RWS-73-BOOKT"
+      ],
+      "counts": {
+        "C_TRADITIONAL_DIVINATION": 1,
+        "D_ESOTERIC_CORRESPONDENCE": 1
+      }
+    },
+    "RWS-74": {
+      "card_id": "RWS-74",
+      "claims": [
+        "CLM-RWS-74-WAITE-III",
+        "CLM-RWS-74-BOOKT",
+        "CLM-RWS-74-COURT"
+      ],
+      "counts": {
+        "C_TRADITIONAL_DIVINATION": 1,
+        "D_ESOTERIC_CORRESPONDENCE": 2
+      }
+    },
+    "RWS-75": {
+      "card_id": "RWS-75",
+      "claims": [
+        "CLM-RWS-75-WAITE-III",
+        "CLM-RWS-75-BOOKT",
+        "CLM-RWS-75-COURT"
+      ],
+      "counts": {
+        "C_TRADITIONAL_DIVINATION": 1,
+        "D_ESOTERIC_CORRESPONDENCE": 2
+      }
+    },
+    "RWS-76": {
+      "card_id": "RWS-76",
+      "claims": [
+        "CLM-RWS-76-WAITE-III",
+        "CLM-RWS-76-BOOKT",
+        "CLM-RWS-76-COURT"
+      ],
+      "counts": {
+        "C_TRADITIONAL_DIVINATION": 1,
+        "D_ESOTERIC_CORRESPONDENCE": 2
+      }
+    },
+    "RWS-77": {
+      "card_id": "RWS-77",
+      "claims": [
+        "CLM-RWS-77-WAITE-III",
+        "CLM-RWS-77-BOOKT",
+        "CLM-RWS-77-COURT"
+      ],
+      "counts": {
+        "C_TRADITIONAL_DIVINATION": 1,
+        "D_ESOTERIC_CORRESPONDENCE": 2
+      }
+    }
+  }
+}

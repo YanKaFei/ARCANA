@@ -1,0 +1,182 @@
+/* M1.1 · Simplified Chinese UI dictionary and terminology.
+   Keep all user-visible dynamic strings here; static page copy lives in the HTML. */
+export const ZH = {
+  brand: { name: '秘仪', latin: 'ARCANA', tagline: '在尚未命名的时刻' },
+  nav: { home: '首页', ritual: '仪式', atlas: '秘典', oracle: '释读', journal: '札记', lab: '材质实验室', typography: '字体实验室', back: '返回' },
+  common: {
+    close: '关闭', back: '返回', reset: '重置', skip: '跳过', continue: '继续', demo: '演示模式',
+    specimen: '演示样本', normal: '正式抽牌', loading: '正在准备封印', error: '出现问题',
+    notRun: '未运行', reviewPending: '待审校', source: '来源', sources: '来源索引',
+    seed: '种子', cards: '张牌', card: '张', count: '张',
+  },
+  home: {
+    eyebrow: '一场关于注意力的秘仪 · 七十八张牌',
+    title1: '帷幕', title2: '记得',
+    cn: '秘仪 · 在尚未命名的时刻',
+    lede: '不是预言。它是一面朝向你已经隐约知道之处的桌面。提出问题，洗牌，切牌，用自己的手选出三张牌。',
+    begin: '开启秘仪', atlas: '进入秘典', lab: '材质实验室',
+    sealed: '问题已被封存', sealedHint: '拖动火漆，或按回车。',
+    sealedNote: '在你破封之前，一切尚未被决定。',
+    loading: '正在准备封印',
+    meter: '封印完整度', hint: '开启秘仪', orEnter: '或按回车',
+    breakSeal: '破封', skipOpening: '跳过开匣',
+    side: ['材质 / 纸 · 金 · 蜡', '第 001 号 / 已封存'],
+    fallbackKicker: '三维场景不可用 · 二维仪式',
+    fallbackTitle: '桌面仍然在这里。',
+    fallbackBody: '圣匣的三维场景未能启动。你仍然可以问询、洗牌、切牌、择牌与释读；失去的只是材质展示。',
+    fallbackContinue: '继续进入桌面', fallbackNote: '如果圣匣没有出现，浏览器未启用 WebGL。你仍可使用二维仪式。',
+    lightbox: '牌面细看', close: '关闭',
+  },
+  inquiry: {
+    kicker: '问询', titleA: '你要把什么', titleB: '带到桌面上？',
+    body: '你不需要正确的措辞。问题是一种注意力的方向，不是对裁决的要求。',
+    privacy: '你的问题只留在这个浏览器里。', privacy2: '不需要姓名、出生时间或账号。',
+    back: '返回门槛', label: '你的问题 · 可选', placeholder: '只问那些你愿意与之共处的事。',
+    promptsLabel: '提问提示', prompts: { self: '自我', relation: '关系', work: '工作', choice: '选择', unnamed: '不命名' },
+    promptA: '我尚未看见的是：', promptB: '我与……之间正在发生什么：', promptC: '在工作里，下一步诚实的动作是：', promptD: '藏在……之下的真正选择是：',
+    spread: '牌阵', three: '三牌阵', threeNote: '来临 · 所问 · 未显', five: '五牌阵', fiveNote: '退去 · 根基 · 中心 · 显意识 · 将临', single: '单牌', singleNote: '唯一的门槛',
+    seal: '封印问题', noQuestion: '不带着问题抽牌', count: '字',
+  },
+  stages: { shuffle: '洗牌', cut: '切牌', choose: '择牌', reveal: '翻牌', spread: '牌阵', reading: '释读' },
+  table: {
+    questionNone: '没有命名的问题。桌面仍在倾听。',
+    fast: '极速', slow: '常规',
+    half1: '左半', half2: '右半', shuffleAria: '拖动右半叠向左侧，完成洗牌',
+    shuffleCaption: '拖动右半叠向左侧 · 或跳过这个动作',
+    shuffleHold: '保持 · 让牌交错', shuffleRelease: '松开，完成洗牌',
+    shuffleHint: '<b>洗牌。</b>你的手势会驱动一次真实的交错洗牌；选牌之后不会重新随机。',
+    shuffleMixed: '<b>牌已混合。</b>你的拖动与交错决定了新的牌序。',
+    cutAria: '拖动上半叠到一侧，完成切牌', cutCaption: '把上半叠拖到一侧。切牌是你的。',
+    cutHint: '<b>切牌。</b>把上半叠移开。这个动作不改变规则，只改变你与牌的关系。',
+    cutMade: '<b>切牌完成。</b>牌堆保留两半；牌序仍是这次阅读所确定的那一序。',
+    chooseHint: '<b>选择 {n} 张牌。</b>悬停会抬起牌背；点击把它放进牌阵。也可以点“自动抽牌”，让桌面从这次洗好的牌序里替你抽取。',
+    chosen: '<b>已选 {n} / {total} 张。</b>{next}',
+    chooseAnother: '再选一张牌背。',
+    complete: '牌阵已完整。准备好时翻开它们。',
+    undo: '<b>已选 {n} / {total} 张。</b>最后一张已回到牌堆。',
+    revealHint: '<b>{n} 张牌已翻开。</b>先读图像，再读文字。释读空间会保留这次抽牌。',
+    revealHint1: '<b>牌已翻开。</b>先读图像，再读文字。释读空间会保留这次抽牌。',
+    undoBtn: '撤销上一张', skip: '跳过动作', autoDraw: '自动抽牌', autoDrawHint: '<b>桌面正在替你抽牌。</b>从这次洗好的牌序中随机抽取，不会重新随机。', autoDrawDone: '<b>自动抽牌完成。</b>牌面已翻开；你可以进入释读，或返回重来。', turnAll: '全部翻牌', enter: '进入释读',
+    friezeAria: '七十八张背面朝上的牌。用方向键移动，按回车选牌。',
+    cardAria: '第 {n} 张牌背。选择这张牌。',
+    lightboxMeta: '位置 · {position} ／ {orientation}',
+  },
+  auto: {
+    open: '<b>解构。</b>牌组升起，牌面在你的问题周围交错。',
+    pick: '<b>显现。</b>牌正在进入它们的位置。',
+    settle: '<b>凝视。</b>桌面已经给出这一次的牌阵。',
+    aggregate: '<b>聚合。</b>牌组重新叠合；这个动作不改变牌序。',
+    skip: '跳过仪式', abort: '中止占卜',
+    instant: '<b>结果已经确定。</b>正在直接呈现；跳过只改变观看方式。',
+  },
+  spreads: {
+    single: { name: '单牌之镜', note: '唯一的门槛' },
+    three: { name: '三牌阵', note: '来临 · 所问 · 未显' },
+    five: { name: '五牌阵', note: '退去 · 根基 · 中心 · 显意识 · 将临' },
+    time: { name: '时间之流', note: '过去 · 现在 · 未来' },
+    situation: { name: '处境之钥', note: '处境 · 阻碍 · 方向' },
+    relationship: { name: '关系之镜', note: '己位 · 彼位 · 之间 · 暗流 · 转机' },
+    choice: { name: '双重选择', note: '歧路 · 甲路 · 乙路 · 代价 · 劝言' },
+    star: { name: '五芒之星', note: '中心 · 意志 · 情感 · 思想 · 根基' },
+    shadow: { name: '内在阴影', note: '中心 · 被隐藏 · 被否认 · 代价 · 整合' },
+    creative: { name: '创造之路', note: '种子 · 材料 · 阻力 · 工艺 · 显现 · 守护' },
+    celtic: { name: '凯尔特十字', note: '韦特十位版' },
+    seven: { name: '七星之阵', note: '中心 · 来源 · 支持 · 阻力 · 内外 · 趋向' },
+    lunar: { name: '月相之轮', note: '八个相位' },
+    year: { name: '年度之轮', note: '十二个月' },
+  },
+  positions: {
+    arriving: '来临', asked: '所问', withheld: '未显', behind: '退去', below: '根基', centre: '中心', above: '显意识', before: '将临', threshold: '门槛',
+  },
+  orientation: { upright: '正位', reversed: '逆位' },
+  positionMeanings: { arriving:'正在形成的条件', asked:'情境对提问者的要求', withheld:'尚未被纳入的部分', behind:'正在退出的部分', below:'根基或被埋没的前提', centre:'事情的核心', above:'已知且被承认的部分', before:'正在出现、尚未固定的可能', threshold:'与问题相遇的那一张图像' },
+  atlas: {
+    title: '秘典', kicker: '一项私人研究实践的公开索引',
+    lede: '每张牌都按它实际拥有的研究深度呈现。基础摘录不会被包装成完成的解释。秘典是一张证据地图，不是完整性的承诺。',
+    stats: ['张牌 / 公共领域 RWS', '张深度档案', '份中文摘要', '份人工审校'],
+    filters: { all: '全部 78', major: '大阿尔卡那', wands: '权杖', cups: '圣杯', swords: '宝剑', pentacles: '星币', deep: '仅深度档案' },
+    search: '搜索牌名、编号或中文名', count: '{n} 张牌', empty: '没有找到匹配的牌。',
+    legend: { deep: '深度档案', base: '仅基础摘录', observed: '图像已实际观察', rights: '图像：RWS 1909/1910 · 公共领域' },
+    drawer: { close: '关闭牌面详情', depth: '研究深度', status: '状态', image: '图像', source: '来源小径', quote: 'Waite 第三部分 · 原典摘录', noQuote: '本地索引没有这张牌的原典摘录。', gap: '这张牌目前只有基础原典摘录。秘典尚未完成深入的图像、比较与翻译研究；这里不生成完整释读。', deepGap: '这张牌在 Arcanum Atlas 中已有深度档案，但不属于本次演示样本。这里不虚构完整释读。', specimen: '在演示样本中查看 →', english: '英文原名', chinese: '中文名' },
+  },
+  reading: {
+    kicker: '释读 · 基础释读', kickerSpecimen: '释读 · 演示样本 · M1',
+    title: '释读', cn: '释读 · {n} 张牌的星座',
+    question: '所问', noQuestion: '未命名问题', seed: '种子 {seed} · {n} 张牌',
+    specimenMode: '演示样本 · 规则引擎抽牌 / 不使用语言模型',
+    normalMode: '基础释读 · 规则引擎抽牌 / 无模型依赖',
+    layers: [
+      ['桌面上有什么', '这不是对某个事件的预测，而是对三张牌、一个牌阵与一个问题所构成的象征场的描述。抽牌在本次演示样本中固定，以便复查与复现。选择牌的是规则，不是文案。'],
+      ['传统先说话', '每张牌的 Waite 条目先于解释出现。这些是占卜条目，不是对整个传统的总结。凡秘典只有机器草稿或工作性转述之处，标签保持可见。'],
+      ['图像，先于意义', '只有在秘典记录了实际视觉观察的地方，才描述图像。这样释读不会虚构牌面上不存在的细节。以下描述是观察，不是对作者意图的断言。'],
+      ['位置与朝向', '同一张牌处在不同位置时，功能会改变。以下位置是秘仪为三牌阵设计的标签，不冒充历史塔罗传统。'],
+      ['牌与牌之间的结构', ''],
+      ['这与问题有什么关系', ''],
+      ['带走的问题，而不是服从的答案', ''],
+    ],
+    facts: '牌面事实', position: '位置', orientation: '朝向',
+    quoteTag: '原典 · 机器草稿 / 待审校', noZh: '秘典尚无完整中文翻译；本页不伪造机器译文。',
+    imageNo: '本地索引没有记录这张牌的视觉观察。释读空间不虚构图像细节。',
+    imageYes: '视觉观察', visualNot: '未审阅',
+    sourceTrail: '来源小径', coverage: '这次释读背后的秘典覆盖', coverageNote: '所有计数来自秘典覆盖报告（M51/M55）。规则引擎生成的记录仍保留证据状态；不声称人工专家认证。',
+    notThis: '这不是什么', notice: '塔罗在此被呈现为一种象征与反思实践。本页不预测客观事件，不诊断疾病，不判断他人的想法，也不保证结果。释读不能替代医疗、法律或财务建议。',
+    back: '返回门槛', footer: '秘仪 · M1 · 演示样本', return: '返回门槛 →',
+    carry: '可以带走的问题', experiment: '一个可能的实验：选一件尚未完成的事，用十分钟描述它，不问它好不好。注意哪些部分在裁决被悬置时仍然活着。',
+    structureSpecimen: '序列从一个没有保护的开始，经过有意的悬置，抵达一种仍然留下什么的失去。这是对三张图像的结构性阅读，不是断言一张牌导致了下一张。',
+    structureSpecimen2: 'Waite 把愚者描述为“寻求经验的精神”；倒吊人是“生命悬置，但仍是生命，不是死亡”；圣杯五是一张关于失去的牌，但仍有东西留下。放在一起，这个场并不要求更快的答案，而是在问：这个开始能否在被人以另一种方式看见之后继续存在。',
+    structureOther: '本页保留一次真实抽牌：在桌面上被选中的同一批实体牌、位置与朝向。它不是生成的七层释读；证据层完整，综合层留给 M4。',
+    structureOther2: '牌阵是一组位置的场，不是一个有确定方向的故事。没有一张牌被当作另一张牌的原因。图像顺序与问题始终可见，读者可以回到桌面再看一次。',
+    questionSpecimen: '问题问的是把注意力放在哪里。牌阵给出的不是地点，而是一种移动：从暴露的开始，经过悬置，朝向剩余之物。注意力被要求从“保证结果”移开，转向人物身后仍然站立的两只杯子。',
+    questionSpecimen2: '这是解释，不是关于未来的事实。它不说工作会成功、关系会改变，也不说失去是应得的。它说的是：这个象征场围绕“已经消耗的东西”与“仍然可用的东西”之间的差异组织起来。',
+    questionOther: '问题问的是：<strong>{q}</strong>。M1 释读空间保留抽牌与来源层，不生成针对问题的预测或总体裁决。',
+    questionNo: '没有命名问题。M1 释读空间保留抽牌与来源层，不生成针对问题的预测或总体裁决。',
+    questionOther2: '上方的牌、位置、朝向与引文，是供你自己反思的材料。完整的问题性综合属于 M4；在证据与引文检查完成之前，本页不冒充它。',
+    reflections: [
+      '在解释之前，你反复回到哪一张图像？',
+      '如果把这张牌当作一个问题，而不是一个裁决，会改变什么？',
+      '牌阵中哪一部分最抵抗你的第一解释？',
+      '如果这次释读是错的，它会告诉你：你真正带来的问题是什么？'
+    ],
+  },
+  lab: {
+    kicker: 'M1 · 材质实验室 · 原创研究', titleA: '材质', titleB: '之书',
+    lede: '六张历史 RWS 牌面，三种材质方向，一套几何。这里用于观看，不用于生产；每个控制都是真的。',
+    material: '材质', plate: '牌面', light: '光与倾斜', lightAngle: '光照角度', tiltX: '倾斜 X', tiltY: '倾斜 Y',
+    surface: '表面', texture: '纸张纹理', highlight: '高光', iridescence: '虹彩', edge: '边缘厚度',
+    materials: { etching: 'A · 蚀刻纸', gold: 'B · 黑金浮雕', holo: 'C · 虹彩' },
+    showBack: '查看牌背', showFace: '查看牌面', mobile: '移动预览', desktop: '桌面预览', reset: '重置', compare: '六牌对照表 →',
+    rights: 'RWS 1909/1910 · 公共领域', readout: ['材质', '版本'],
+    notes: [
+      ['材质 A', '蚀刻纸', '暖纸、低反光、一道极细的深褐边框。图像像被压进纸里，而不是浮在纸面上。'],
+      ['材质 B', '黑金浮雕', '黑漆、金箔边、窄而硬的高光带。牌像一只小型圣匣。'],
+      ['材质 C', '虹彩', '银金边缘与克制的薄膜。彩虹是角度的结果，不是全屏特效。'],
+      ['权利', '仅公共领域', '六张牌面是 M1 使用的 1909/1910 RWS 扫描；不使用现代重印本。']
+    ],
+  },
+  typography: {
+    kicker: 'M1.1 · 中文字体实验室', title: '字体', title2: '之书',
+    lede: '同一组内容，三种字体语言。不是换字体，而是换重心、留白、节奏与阅读关系。',
+    schemes: { a: 'A · 古典秘仪', b: 'B · 神秘手稿', c: 'C · 当代东方极简' },
+    specimen: '同一页，三种声音', home: '首页', ritual: '仪式', table: '牌阵', reading: '释读', lab: '材质',
+  },
+  demo: { label: '演示模式', note: '此页为演示样本；真实抽牌请从首页进入。' },
+  errors: { noWebgl: '三维场景不可用', storage: '浏览器存储不可用；将使用演示样本。' },
+};
+
+export const TERMS = {
+  major: '大阿尔卡那', minor: '小阿尔卡那', wands: '权杖', cups: '圣杯', swords: '宝剑', pentacles: '星币',
+  upright: '正位', reversed: '逆位', court: '宫廷牌', spread: '牌阵', image: '图像象征', correspondence: '神秘学对应', commentary: '文献释义',
+  majorZh: '大牌', minorZh: '小牌', reviewer: '人工审校', machineDraft: '机器草稿', base: '基础摘录', deep: '深度档案',
+};
+
+export const fmt = (n) => new Intl.NumberFormat('zh-CN').format(n);
+export const cnNum = (n) => ['〇','一','二','三','四','五','六','七','八','九','十'][n] ?? String(n);
+export const cardName = (card) => card?.name_zh || card?.name || '';
+export const cardLatin = (card) => card?.name || '';
+export const posName = (pos) => ZH.positions[pos?.id] || pos?.name || '';
+export const orientation = (v) => ZH.orientation[v] || v;
+export const t = (path, vars = {}) => {
+  const v = path.split('.').reduce((o, k) => o?.[k], ZH);
+  if (typeof v !== 'string') return v ?? path;
+  return v.replace(/\{(\w+)\}/g, (_, k) => vars[k] ?? '');
+};

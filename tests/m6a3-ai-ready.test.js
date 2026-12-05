@@ -1,0 +1,5 @@
+import test from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';const read=p=>JSON.parse(fs.readFileSync(new URL('../'+p,import.meta.url)));
+test('M6-A3 DEF-001 is paraphrase review, not misattribution',()=>{const d=read('data/m6/knowledge-defects.json').defects[0];assert.equal(d.defect_id,'DEF-001');assert.equal(d.status,'PARAPHRASE_REVIEW');assert.equal(d.severity,'P2');assert.ok(d.original_quote.includes('A card of loss'));});
+test('M6-A3 eligibility matrix has 197 rows, no cloud eligibility',()=>{const x=read('data/m6/evidence-eligibility.json');assert.equal(x.rows.length,197);assert.equal(x.rows.filter(r=>r.cloud_model).length,0);assert.equal(x.rows.filter(r=>r.forbidden).length,1);});
+test('M6-A3 packs remain claim-level and no real call',()=>{const x=read('data/m6/evidence-packs/index.json');assert.equal(x.count,3);assert.ok(x.packs.every(p=>p.claims>0));const s=read('reports/m6a3-status.json');assert.equal(s.real_calls,0);});
+test('M6-A3 candidate is not published',()=>{assert.equal(read('data/knowledge/current.json').snapshot_id,'7c4fc15');assert.equal(read('reports/m6a3-status.json').candidate_published,false);});

@@ -1,0 +1,83 @@
+{
+  "current": {
+    "snapshot": "atlas-7c4fc15",
+    "records": 1227,
+    "sources": 152,
+    "rights": {
+      "metadata_only": 538,
+      "public_domain_verified": 513,
+      "open_license_verified": 130,
+      "restricted": 46
+    },
+    "coverage": {
+      "identity": 78,
+      "image_asset": 78,
+      "waite_part_ii": 22,
+      "waite_part_iii": 78,
+      "chinese_part_iii": 78,
+      "chinese_part_ii": 22,
+      "image_analysis": 3,
+      "book_t": 78,
+      "court_structure": 16,
+      "human_reviewed": 0,
+      "deep_dossier": 5
+    }
+  },
+  "candidate": {
+    "snapshot": "atlas-1dbf8b8",
+    "commit": "1dbf8b8",
+    "records": 1254,
+    "sources": 155,
+    "rights": {
+      "metadata_only": 538,
+      "public_domain_verified": 540,
+      "open_license_verified": 130,
+      "restricted": 46
+    },
+    "coverage": {
+      "identity": 78,
+      "image_asset": 78,
+      "waite_part_ii": 22,
+      "waite_part_iii": 78,
+      "chinese_part_iii": 78,
+      "chinese_part_ii": 22,
+      "image_analysis": 3,
+      "book_t": 78,
+      "court_structure": 16,
+      "human_reviewed": 0,
+      "deep_dossier": 5
+    },
+    "tar": "8f37bbf407c9ca71d462676503ca7d9fa73fb0747e141007adfc0ac8ac2a3364"
+  },
+  "added": [
+    "RSCH-0123",
+    "RSCH-0124",
+    "RSCH-0125",
+    "RSCH-0126",
+    "RSCH-0127",
+    "RSCH-0128",
+    "RSCH-0129",
+    "RSCH-0130",
+    "RSCH-0131",
+    "RSCH-0132",
+    "RSCH-0133",
+    "RSCH-0134",
+    "RSCH-0135",
+    "RSCH-0136",
+    "RSCH-0137",
+    "RSCH-0138",
+    "RSCH-0139",
+    "RSCH-0140",
+    "RSCH-0141",
+    "RSCH-0142",
+    "RSCH-0143",
+    "RSCH-0144",
+    "RSCH-0145",
+    "RSCH-0146",
+    "SRC-0309",
+    "SRC-0310",
+    "SRC-0311"
+  ],
+  "removed": [],
+  "cardQuoteChanges": 0
+}

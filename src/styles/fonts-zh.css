@@ -1,0 +1,10 @@
+/* M1.1 · local Chinese web fonts. All families are open-source; see docs/m1.1/01. */
+@import url('/fonts/zh/wenkai/lxgwwenkai-regular.css');
+
+@font-face{font-family:"Noto Serif SC";src:url("/fonts/zh/noto-serif/NotoSerifSC-300.subset.woff2") format("woff2");font-weight:300;font-style:normal;font-display:optional}
+@font-face{font-family:"Noto Serif SC";src:url("/fonts/zh/noto-serif/NotoSerifSC-400.subset.woff2") format("woff2");font-weight:400;font-style:normal;font-display:optional}
+@font-face{font-family:"Noto Serif SC";src:url("/fonts/zh/noto-serif/NotoSerifSC-500.subset.woff2") format("woff2");font-weight:500;font-style:normal;font-display:optional}
+@font-face{font-family:"Noto Serif SC";src:url("/fonts/zh/noto-serif/NotoSerifSC-600.subset.woff2") format("woff2");font-weight:600;font-style:normal;font-display:optional}
+@font-face{font-family:"Noto Sans SC";src:url("/fonts/zh/noto-sans/NotoSansSC-300.subset.woff2") format("woff2");font-weight:300;font-style:normal;font-display:optional}
+@font-face{font-family:"Noto Sans SC";src:url("/fonts/zh/noto-sans/NotoSansSC-400.subset.woff2") format("woff2");font-weight:400;font-style:normal;font-display:optional}
+@font-face{font-family:"Noto Sans SC";src:url("/fonts/zh/noto-sans/NotoSansSC-500.subset.woff2") format("woff2");font-weight:500;font-style:normal;font-display:optional}

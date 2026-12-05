@@ -1,0 +1,58 @@
+{
+  "randomCeltic": {
+    "state": {
+      "ritual": "SPREAD",
+      "table": "reveal",
+      "picked": [
+        "RWS-08",
+        "RWS-62",
+        "RWS-13",
+        "RWS-42",
+        "RWS-40",
+        "RWS-76",
+        "RWS-12",
+        "RWS-66",
+        "RWS-11",
+        "RWS-00"
+      ],
+      "revealed": true
+    },
+    "cards": 10,
+    "flipped": 10,
+    "sw": 1280,
+    "iw": 1280,
+    "font": true,
+    "errors": []
+  },
+  "mobileYear": {
+    "state": {
+      "ritual": "SPREAD",
+      "table": "reveal",
+      "picked": [
+        "RWS-67",
+        "RWS-50",
+        "RWS-30",
+        "RWS-32",
+        "RWS-01",
+        "RWS-59",
+        "RWS-22",
+        "RWS-62",
+        "RWS-15",
+        "RWS-28",
+        "RWS-34",
+        "RWS-26"
+      ],
+      "revealed": true
+    },
+    "cards": 12,
+    "flipped": 12,
+    "sw": 390,
+    "iw": 390,
+    "errors": []
+  },
+  "lab": {
+    "cards": 14,
+    "title": "牌阵之书 · 秘仪",
+    "errors": []
+  }
+}

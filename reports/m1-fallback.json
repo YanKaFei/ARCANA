@@ -1,0 +1,25 @@
+{
+  "fallback": {
+    "noWebgl": true,
+    "fallback": true,
+    "continue": true
+  },
+  "state": {
+    "state": {
+      "ritual": "SHUFFLING",
+      "table": "shuffle",
+      "picked": [],
+      "revealed": false
+    },
+    "table": true,
+    "body": "limen table fast"
+  },
+  "errors": [
+    "THREE.WebGLRenderer: A WebGL context could not be created. Reason:  disabled by enterprise policy or commandline switch",
+    "THREE.WebGLRenderer: A WebGL context could not be created. Reason:  disabled by enterprise policy or commandline switch",
+    "THREE.WebGLRenderer: THREE.WebGLRenderer: Error creating WebGL context.",
+    "ARCANA stage failed: Error: THREE.WebGLRenderer: Error creating WebGL context.\n    at new WebGLRenderer (http://127.0.0.1:5180/node_modules/.vite/deps/chunk-XVLA7Y4F.js?v=dfad45cd:42135:19)\n    at init (http://127.0.0.1:5180/src/three/stage.js?t=1795885166271:226:16)\n    at createStage (http://127.0.0.1:5180/src/three/stage.js?t=1795885166271:552:3)\n    at http://127.0.0.1:5180/src/main.js?t=1795889583850:262:9",
+    "JSHandle@error"
+  ],
+  "pass": true
+}

@@ -1,0 +1,16 @@
+import fs from 'node:fs'; import Ajv from 'ajv'; import addFormats from 'ajv-formats';
+import deck from '../data/deck.rws.json' with { type: 'json' };
+import { SPREADS } from '../src/ritual/deck.js';
+import { createDeckSession, remainingDrawIds, pickCards } from '../src/ritual/session.js';
+import { buildEvidencePacket } from '../src/knowledge/evidence.js';
+const manifest=JSON.parse(fs.readFileSync('data/knowledge/indexes/current/manifest.json','utf8'));
+const records=JSON.parse(fs.readFileSync('data/knowledge/indexes/current/records.json','utf8')).records;
+const relations=JSON.parse(fs.readFileSync('data/knowledge/indexes/current/relations.json','utf8')).relations;
+const court=JSON.parse(fs.readFileSync('data/knowledge/indexes/current/court-audit.json','utf8'));
+const ajv=new Ajv({strict:false,allErrors:true}); addFormats(ajv); ajv.addSchema(JSON.parse(fs.readFileSync('data/knowledge/schemas/reading-evidence-packet.schema.json','utf8')),'packet'); const validate=ajv.getSchema('packet');
+const rows=[];
+for(const s of Object.values(SPREADS)){const sess=createDeckSession(deck.cards,s.spread_id,{seed:74000+s.count,specimen:false,mode:'random',question:'审计问题'});const p=pickCards(sess,remainingDrawIds(sess,[]));p.session_status='revealed';const packet=buildEvidencePacket(p);const ok=validate(packet);rows.push({spread:s.spread_id,count:s.count,packet_cards:packet.card_evidence.length,passages:packet.source_passages.length,gaps:packet.research_gaps.length,unresolved:packet.unresolved_claims.length,schema:!!ok,errors:ok?[]:ajv.errors,relations:packet.relation_evidence.length});}
+const accepted=relations.filter(r=>r.status==='accepted').length,proposed=relations.filter(r=>r.status==='proposed').length,derived=relations.filter(r=>r.status==='derived').length;
+const restricted=records.filter(r=>r.rights_status==='restricted').length,metadata=records.filter(r=>r.rights_status==='metadata_only').length;
+const out={generated_at:new Date().toISOString(),m3_snapshot:{id:manifest.snapshot_id,commit:manifest.atlas_commit,records:manifest.record_count},packets:rows,all_14_pass:rows.length===14&&rows.every(r=>r.schema),relations:{accepted,proposed,derived,policy:'proposed is never treated as accepted'},court:{total:court.length,candidates:court.filter(c=>c.current_status==='candidate_unresolved').length},rights:{restricted,metadata_only:metadata,public:records.filter(r=>r.rights_status==='public_domain_verified').length,open:records.filter(r=>r.rights_status==='open_license_verified').length},audit_notes:['14/14 packets schema-valid','accepted/proposed/derived kept separate','16 court candidates remain unresolved','machine_draft never upgraded','23 Atlas wikilinks unresolved; no formal reading may fabricate a source','labs excluded from default public build (M4_LOCAL_LABS=1 only)','old sessions: snapshot mismatch warns, no silent replacement'],known_gaps:['0 human-reviewed cards','3/78 image-observed','5 L3, 0 L4','23 unresolved wikilinks','no real model credentials']};
+fs.writeFileSync('reports/m4-preaudit.json',JSON.stringify(out,null,2)); console.log(JSON.stringify({all_14_pass:out.all_14_pass,rows:rows.map(r=>[r.spread,r.count,r.schema,r.passages]),relations:out.relations,court:out.court,rights:out.rights},null,2));

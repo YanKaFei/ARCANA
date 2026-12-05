@@ -1,0 +1,197 @@
+{
+  "generated_at": "2026-11-29T15:03:56.442Z",
+  "m3_snapshot": {
+    "id": "atlas-7c4fc15",
+    "commit": "7c4fc15",
+    "records": 1227
+  },
+  "packets": [
+    {
+      "spread": "single",
+      "count": 1,
+      "packet_cards": 1,
+      "passages": 1,
+      "gaps": 2,
+      "unresolved": 1,
+      "schema": true,
+      "errors": [],
+      "relations": 1
+    },
+    {
+      "spread": "three",
+      "count": 3,
+      "packet_cards": 3,
+      "passages": 3,
+      "gaps": 6,
+      "unresolved": 5,
+      "schema": true,
+      "errors": [],
+      "relations": 3
+    },
+    {
+      "spread": "time",
+      "count": 3,
+      "packet_cards": 3,
+      "passages": 3,
+      "gaps": 6,
+      "unresolved": 5,
+      "schema": true,
+      "errors": [],
+      "relations": 3
+    },
+    {
+      "spread": "situation",
+      "count": 3,
+      "packet_cards": 3,
+      "passages": 3,
+      "gaps": 6,
+      "unresolved": 5,
+      "schema": true,
+      "errors": [],
+      "relations": 3
+    },
+    {
+      "spread": "relationship",
+      "count": 5,
+      "packet_cards": 5,
+      "passages": 6,
+      "gaps": 10,
+      "unresolved": 6,
+      "schema": true,
+      "errors": [],
+      "relations": 5
+    },
+    {
+      "spread": "choice",
+      "count": 6,
+      "packet_cards": 6,
+      "passages": 11,
+      "gaps": 12,
+      "unresolved": 6,
+      "schema": true,
+      "errors": [],
+      "relations": 6
+    },
+    {
+      "spread": "star",
+      "count": 5,
+      "packet_cards": 5,
+      "passages": 6,
+      "gaps": 10,
+      "unresolved": 6,
+      "schema": true,
+      "errors": [],
+      "relations": 5
+    },
+    {
+      "spread": "shadow",
+      "count": 5,
+      "packet_cards": 5,
+      "passages": 6,
+      "gaps": 10,
+      "unresolved": 6,
+      "schema": true,
+      "errors": [],
+      "relations": 5
+    },
+    {
+      "spread": "creative",
+      "count": 6,
+      "packet_cards": 6,
+      "passages": 11,
+      "gaps": 12,
+      "unresolved": 6,
+      "schema": true,
+      "errors": [],
+      "relations": 6
+    },
+    {
+      "spread": "celtic",
+      "count": 10,
+      "packet_cards": 10,
+      "passages": 11,
+      "gaps": 20,
+      "unresolved": 13,
+      "schema": true,
+      "errors": [],
+      "relations": 10
+    },
+    {
+      "spread": "seven",
+      "count": 7,
+      "packet_cards": 7,
+      "passages": 9,
+      "gaps": 14,
+      "unresolved": 8,
+      "schema": true,
+      "errors": [],
+      "relations": 7
+    },
+    {
+      "spread": "lunar",
+      "count": 8,
+      "packet_cards": 8,
+      "passages": 9,
+      "gaps": 16,
+      "unresolved": 8,
+      "schema": true,
+      "errors": [],
+      "relations": 8
+    },
+    {
+      "spread": "year",
+      "count": 12,
+      "packet_cards": 12,
+      "passages": 15,
+      "gaps": 23,
+      "unresolved": 15,
+      "schema": true,
+      "errors": [],
+      "relations": 12
+    },
+    {
+      "spread": "five",
+      "count": 5,
+      "packet_cards": 5,
+      "passages": 6,
+      "gaps": 10,
+      "unresolved": 6,
+      "schema": true,
+      "errors": [],
+      "relations": 5
+    }
+  ],
+  "all_14_pass": true,
+  "relations": {
+    "accepted": 582,
+    "proposed": 182,
+    "derived": 78,
+    "policy": "proposed is never treated as accepted"
+  },
+  "court": {
+    "total": 16,
+    "candidates": 16
+  },
+  "rights": {
+    "restricted": 46,
+    "metadata_only": 538,
+    "public": 513,
+    "open": 130
+  },
+  "audit_notes": [
+    "14/14 packets schema-valid",
+    "accepted/proposed/derived kept separate",
+    "16 court candidates remain unresolved",
+    "machine_draft never upgraded",
+    "23 Atlas wikilinks unresolved; no formal reading may fabricate a source",
+    "labs excluded from default public build (M4_LOCAL_LABS=1 only)",
+    "old sessions: snapshot mismatch warns, no silent replacement"
+  ],
+  "known_gaps": [
+    "0 human-reviewed cards",
+    "3/78 image-observed",
+    "5 L3, 0 L4",
+    "23 unresolved wikilinks",
+    "no real model credentials"
+  ]
+}

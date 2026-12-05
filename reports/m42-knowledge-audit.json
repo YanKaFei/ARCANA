@@ -1,0 +1,75 @@
+{
+  "generated_at": "2026-11-29T15:03:59.308Z",
+  "snapshot": {
+    "id": "atlas-7c4fc15",
+    "commit": "7c4fc15",
+    "records": 1227,
+    "source_count_manifest": 152,
+    "source_records": 152,
+    "atlas_report_source_count": 151,
+    "note": "M66 report says 151; compiler/public record type Source is 152; discrepancy preserved."
+  },
+  "waite": {
+    "cards_with_rsch0123": 0,
+    "support": [],
+    "all_quote_found": true,
+    "all_translation_found": true,
+    "label": 78,
+    "status_note": "RSCH-0123 is machine_draft; locator updates do not make it human-reviewed."
+  },
+  "book_t": {
+    "cards_present": 78,
+    "translated_cards": 0,
+    "status": "0/7 batches translated (M66); 78 cards have extraction/attribution only"
+  },
+  "relations": {
+    "accepted": 582,
+    "proposed": 182,
+    "derived": 78,
+    "packet_statuses": [
+      "derived"
+    ],
+    "policy": "proposed is not accepted"
+  },
+  "court": {
+    "total": 16,
+    "candidates": 16
+  },
+  "rights": {
+    "metadata_only": 538,
+    "public_domain_verified": 513,
+    "open_license_verified": 130,
+    "restricted": 46
+  },
+  "packets": {
+    "total": 14,
+    "pass": 14
+  },
+  "gaps": [
+    {
+      "id": "KB-01",
+      "task": "Reconcile Atlas M66 151 vs manifest 152 Source counts",
+      "severity": "medium"
+    },
+    {
+      "id": "KB-02",
+      "task": "Translate Book T 7 batches; do not call extraction translation",
+      "severity": "high"
+    },
+    {
+      "id": "KB-03",
+      "task": "Human review 0/78; image observation 3/78; L4 0",
+      "severity": "high"
+    },
+    {
+      "id": "KB-04",
+      "task": "Resolve 23 wikilinks and 16 court candidates",
+      "severity": "medium"
+    },
+    {
+      "id": "KB-05",
+      "task": "Paragraph-level audit of Waite 18 sections / 178 units",
+      "severity": "medium"
+    }
+  ]
+}

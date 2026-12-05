@@ -1,0 +1,16 @@
+{
+  "afterShuffle": {
+    "ritual": "CUTTING",
+    "table": "cut",
+    "picked": [],
+    "revealed": false
+  },
+  "afterCut": {
+    "ritual": "SELECTING",
+    "table": "spread",
+    "picked": [],
+    "revealed": false
+  },
+  "errors": [],
+  "pass": true
+}

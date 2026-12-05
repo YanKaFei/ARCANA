@@ -1,0 +1,62 @@
+{
+  "generated_at": "2026-11-28T18:27:14.023Z",
+  "sessions_per_spread": 100000,
+  "spreads": {
+    "three": {
+      "sessions": 100000,
+      "draws": 300000,
+      "uniqueCardsObserved": 78,
+      "duplicates": 0,
+      "missingCount": 0,
+      "wrongCount": 0,
+      "orientation": {
+        "reversed": 149572,
+        "upright": 150428,
+        "rate": 0.4985733333333333
+      },
+      "chiSquareAll": 71.371,
+      "chiSquareFirst": 75.63,
+      "df": 77,
+      "critical001": 116,
+      "pass": true
+    },
+    "celtic": {
+      "sessions": 100000,
+      "draws": 1000000,
+      "uniqueCardsObserved": 78,
+      "duplicates": 0,
+      "missingCount": 0,
+      "wrongCount": 0,
+      "orientation": {
+        "reversed": 499540,
+        "upright": 500460,
+        "rate": 0.49954
+      },
+      "chiSquareAll": 79.372,
+      "chiSquareFirst": 75.63,
+      "df": 77,
+      "critical001": 116,
+      "pass": true
+    },
+    "year": {
+      "sessions": 100000,
+      "draws": 1200000,
+      "uniqueCardsObserved": 78,
+      "duplicates": 0,
+      "missingCount": 0,
+      "wrongCount": 0,
+      "orientation": {
+        "reversed": 599401,
+        "upright": 600599,
+        "rate": 0.49950083333333334
+      },
+      "chiSquareAll": 74.001,
+      "chiSquareFirst": 75.63,
+      "df": 77,
+      "critical001": 116,
+      "pass": true
+    }
+  },
+  "note": "Seeded simulation; production uses crypto.getRandomValues. This is a statistical test, not a proof of absolute randomness.",
+  "pass": true
+}

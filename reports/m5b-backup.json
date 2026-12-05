@@ -1,0 +1,43 @@
+{
+  "backup": {
+    "count": 1,
+    "question": null,
+    "question_saved": false,
+    "hasPrivate": false,
+    "preview": {
+      "summary": {
+        "records": 1,
+        "notes": 0,
+        "reflections": 0,
+        "collections": 0,
+        "topics": 0,
+        "relations": 0,
+        "comparisons": 0
+      },
+      "conflicts": [
+        "ARC-20261202-E3809583"
+      ],
+      "accepted": 0,
+      "preview": true
+    },
+    "facts": 64,
+    "method": "M4.1",
+    "badRejected": true,
+    "cards": [
+      "星币九",
+      "星币国王",
+      "圣杯国王"
+    ]
+  },
+  "import": {
+    "before": 0,
+    "after": 1,
+    "accepted": 1,
+    "conflicts": 0
+  },
+  "afterImport": {
+    "rows": 1,
+    "title": "备份测试"
+  },
+  "pass": true
+}

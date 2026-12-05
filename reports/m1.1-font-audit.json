@@ -1,0 +1,127 @@
+{
+  "generated_at": "2026-11-29T14:40:03+08:00",
+  "fonttools": "4.60.2",
+  "source": [
+    {
+      "file": "research/fonts-source/noto-serif/NotoSerifSC-400.ttf",
+      "bytes": 14785412,
+      "family": "Noto Serif SC",
+      "subfamily": "Regular",
+      "glyphs": 30819,
+      "cmap": 30928,
+      "cjk": 27721,
+      "unitsPerEm": 1000
+    },
+    {
+      "file": "research/fonts-source/noto-sans/NotoSansSC-400.ttf",
+      "bytes": 10540644,
+      "family": "Noto Sans SC",
+      "subfamily": "Regular",
+      "glyphs": 30796,
+      "cmap": 30890,
+      "cjk": 27680,
+      "unitsPerEm": 1000
+    }
+  ],
+  "subsets": [
+    {
+      "file": "public/fonts/zh/noto-serif/NotoSerifSC-300.subset.woff2",
+      "bytes": 222636,
+      "family": "Noto Serif SC Light",
+      "subfamily": "Regular",
+      "glyphs": 1397,
+      "cmap": 1345,
+      "cjk": 1183,
+      "unitsPerEm": 1000
+    },
+    {
+      "file": "public/fonts/zh/noto-serif/NotoSerifSC-400.subset.woff2",
+      "bytes": 225060,
+      "family": "Noto Serif SC",
+      "subfamily": "Regular",
+      "glyphs": 1397,
+      "cmap": 1345,
+      "cjk": 1183,
+      "unitsPerEm": 1000
+    },
+    {
+      "file": "public/fonts/zh/noto-serif/NotoSerifSC-500.subset.woff2",
+      "bytes": 227556,
+      "family": "Noto Serif SC Medium",
+      "subfamily": "Regular",
+      "glyphs": 1397,
+      "cmap": 1345,
+      "cjk": 1183,
+      "unitsPerEm": 1000
+    },
+    {
+      "file": "public/fonts/zh/noto-serif/NotoSerifSC-600.subset.woff2",
+      "bytes": 228788,
+      "family": "Noto Serif SC SemiBold",
+      "subfamily": "Regular",
+      "glyphs": 1397,
+      "cmap": 1345,
+      "cjk": 1183,
+      "unitsPerEm": 1000
+    },
+    {
+      "file": "public/fonts/zh/noto-sans/NotoSansSC-300.subset.woff2",
+      "bytes": 171756,
+      "family": "Noto Sans SC Light",
+      "subfamily": "Regular",
+      "glyphs": 1396,
+      "cmap": 1345,
+      "cjk": 1183,
+      "unitsPerEm": 1000
+    },
+    {
+      "file": "public/fonts/zh/noto-sans/NotoSansSC-400.subset.woff2",
+      "bytes": 175440,
+      "family": "Noto Sans SC",
+      "subfamily": "Regular",
+      "glyphs": 1396,
+      "cmap": 1345,
+      "cjk": 1183,
+      "unitsPerEm": 1000
+    },
+    {
+      "file": "public/fonts/zh/noto-sans/NotoSansSC-500.subset.woff2",
+      "bytes": 177640,
+      "family": "Noto Sans SC Medium",
+      "subfamily": "Regular",
+      "glyphs": 1396,
+      "cmap": 1345,
+      "cjk": 1183,
+      "unitsPerEm": 1000
+    }
+  ],
+  "wenkai_slices": {
+    "count": 97,
+    "bytes": 4634808,
+    "css": "public/fonts/zh/wenkai/lxgwwenkai-regular.css"
+  },
+  "wenkai_shipped_subset": {
+    "file": "public/fonts/zh/wenkai/lxgwwenkai-subset.woff2",
+    "bytes": 282952,
+    "family": "LXGW WenKai",
+    "subfamily": "Regular",
+    "glyphs": 1416,
+    "cmap": 1335,
+    "cjk": 1183,
+    "unitsPerEm": 1000
+  },
+  "licenses": {
+    "source-han-serif-LICENSE.txt": "Copyright 2017-2022 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'. Source is a trademark of Adobe in t",
+    "wenkai-OFL.txt": "Copyright 2021-2026 LXGW (https://github.com/lxgw/LxgwWenKai), with Reserved Font Name '霞鹜', '霞鶩', '落霞孤鹜', '落霞孤鶩' and 'L",
+    "neoxihei-LICENSE.md": "# IPA Font License Agreement v1.0 <Japanese/English>  * [For English, please click here.](#ipa-font-license-agreement-v1",
+    "noto-serif-OFL.txt": "Copyright 2012 Google Inc. All Rights Reserved.  This Font Software is licensed under the SIL Open Font License, Version",
+    "source-han-sans-LICENSE.txt": "Copyright 2014-2025 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'. Source is a trademark of Adobe in t",
+    "zhuque-LICENSE.txt": "Copyright (c) 2023, Zhejiang JadeFoci Techonology Co. LTD  (https://www.jadefoci.com/)  This Font Software is licensed u",
+    "noto-sans-OFL.txt": "Copyright 2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'  This Font Software is licensed unde"
+  },
+  "not_adopted": {
+    "neoxihei": "IPA Font License; release binary not loaded in this pass",
+    "zhuque": "source-only repository; no ready web binary found",
+    "source_han": "OFL-1.1; Google Noto distribution used as the loaded equivalent for the same design"
+  }
+}

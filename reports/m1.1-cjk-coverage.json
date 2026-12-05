@@ -1,0 +1,34 @@
+{
+  "home": {
+    "chars": 30,
+    "missing": []
+  },
+  "atlas": {
+    "chars": 167,
+    "missing": []
+  },
+  "oracle": {
+    "chars": 591,
+    "missing": []
+  },
+  "lab": {
+    "chars": 135,
+    "missing": []
+  },
+  "typo": {
+    "chars": 311,
+    "missing": []
+  },
+  "directions": {
+    "chars": 182,
+    "missing": []
+  },
+  "emblema": {
+    "chars": 136,
+    "missing": []
+  },
+  "sublunar": {
+    "chars": 116,
+    "missing": []
+  }
+}

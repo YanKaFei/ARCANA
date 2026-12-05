@@ -1,0 +1,16 @@
+{
+  "seeded": 1000,
+  "graphMs": 1031,
+  "graph": {
+    "nodes": 96,
+    "edges": 277,
+    "empty": false
+  },
+  "timelineMs": 1025,
+  "timeline": {
+    "wheel": 1,
+    "empty": false,
+    "period": "2026 年 12 月"
+  },
+  "pass": true
+}

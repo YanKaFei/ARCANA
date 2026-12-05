@@ -1,0 +1,26 @@
+{
+  "records": [
+    "RSCH-0139_Mathers_Tarot_Introduction_Translation.md",
+    "RSCH-0141_Mathers_Symbolism_Translation.md",
+    "RSCH-0142_Mathers_Meanings_Translation.md",
+    "RSCH-0143_Mathers_Methods_Game_Occult.md",
+    "RSCH-0144_Mathers_Six_Themes.md"
+  ],
+  "source": "SRC-0309",
+  "source_title": "Mathers, The Tarot (1888)",
+  "translation_status": "machine_draft",
+  "status": "review_pending",
+  "chapters_claimed": 6,
+  "meanings_segments": 78,
+  "links_claimed": "78/78",
+  "rights": "public_domain_verified",
+  "human_reviewed": false,
+  "note": "78/78 links and 78 meaning segments are not 78-card knowledge certification; translation is machine_draft and review is NOT_RUN.",
+  "files": [
+    "RSCH-0139_Mathers_Tarot_Introduction_Translation.md",
+    "RSCH-0141_Mathers_Symbolism_Translation.md",
+    "RSCH-0142_Mathers_Meanings_Translation.md",
+    "RSCH-0143_Mathers_Methods_Game_Occult.md",
+    "RSCH-0144_Mathers_Six_Themes.md"
+  ]
+}

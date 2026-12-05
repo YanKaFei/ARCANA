@@ -1,0 +1,14 @@
+{
+  "run_at": "2026-11-29T00:12:00+08:00",
+  "url": "http://127.0.0.1:5195",
+  "checks": {
+    "intro_idle": true,
+    "table_frieze_78": true,
+    "table_slots_3": true,
+    "reveal_spread_3": true,
+    "lab_plates_6": true,
+    "atlas_tiles_78": true,
+    "console_errors": 0
+  },
+  "pass": true
+}

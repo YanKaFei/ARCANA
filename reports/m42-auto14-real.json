@@ -1,0 +1,159 @@
+{
+  "spreads": [
+    {
+      "spread": "single",
+      "count": 1,
+      "got": 1,
+      "ms": 5247,
+      "sawTable": true,
+      "ok": true,
+      "url": "http://127.0.0.1:5180/oracle.html?reading=1",
+      "mode": "自动仪式 · 牌匣自行开启 / 洗牌 / 切牌 / 揭示 · 规则引擎 + 证据包 / 未接入 AI · 快照 7C4FC15",
+      "errors": []
+    },
+    {
+      "spread": "three",
+      "count": 3,
+      "got": 3,
+      "ms": 5538,
+      "sawTable": true,
+      "ok": true,
+      "url": "http://127.0.0.1:5180/oracle.html?reading=1",
+      "mode": "自动仪式 · 牌匣自行开启 / 洗牌 / 切牌 / 揭示 · 规则引擎 + 证据包 / 未接入 AI · 快照 7C4FC15",
+      "errors": []
+    },
+    {
+      "spread": "time",
+      "count": 3,
+      "got": 3,
+      "ms": 5491,
+      "sawTable": true,
+      "ok": true,
+      "url": "http://127.0.0.1:5180/oracle.html?reading=1",
+      "mode": "自动仪式 · 牌匣自行开启 / 洗牌 / 切牌 / 揭示 · 规则引擎 + 证据包 / 未接入 AI · 快照 7C4FC15",
+      "errors": []
+    },
+    {
+      "spread": "situation",
+      "count": 3,
+      "got": 3,
+      "ms": 5537,
+      "sawTable": true,
+      "ok": true,
+      "url": "http://127.0.0.1:5180/oracle.html?reading=1",
+      "mode": "自动仪式 · 牌匣自行开启 / 洗牌 / 切牌 / 揭示 · 规则引擎 + 证据包 / 未接入 AI · 快照 7C4FC15",
+      "errors": []
+    },
+    {
+      "spread": "relationship",
+      "count": 5,
+      "got": 5,
+      "ms": 5954,
+      "sawTable": true,
+      "ok": true,
+      "url": "http://127.0.0.1:5180/oracle.html?reading=1",
+      "mode": "自动仪式 · 牌匣自行开启 / 洗牌 / 切牌 / 揭示 · 规则引擎 + 证据包 / 未接入 AI · 快照 7C4FC15",
+      "errors": []
+    },
+    {
+      "spread": "choice",
+      "count": 6,
+      "got": 6,
+      "ms": 6165,
+      "sawTable": true,
+      "ok": true,
+      "url": "http://127.0.0.1:5180/oracle.html?reading=1",
+      "mode": "自动仪式 · 牌匣自行开启 / 洗牌 / 切牌 / 揭示 · 规则引擎 + 证据包 / 未接入 AI · 快照 7C4FC15",
+      "errors": []
+    },
+    {
+      "spread": "star",
+      "count": 5,
+      "got": 5,
+      "ms": 5921,
+      "sawTable": true,
+      "ok": true,
+      "url": "http://127.0.0.1:5180/oracle.html?reading=1",
+      "mode": "自动仪式 · 牌匣自行开启 / 洗牌 / 切牌 / 揭示 · 规则引擎 + 证据包 / 未接入 AI · 快照 7C4FC15",
+      "errors": []
+    },
+    {
+      "spread": "shadow",
+      "count": 5,
+      "got": 5,
+      "ms": 5943,
+      "sawTable": true,
+      "ok": true,
+      "url": "http://127.0.0.1:5180/oracle.html?reading=1",
+      "mode": "自动仪式 · 牌匣自行开启 / 洗牌 / 切牌 / 揭示 · 规则引擎 + 证据包 / 未接入 AI · 快照 7C4FC15",
+      "errors": []
+    },
+    {
+      "spread": "creative",
+      "count": 6,
+      "got": 6,
+      "ms": 6154,
+      "sawTable": true,
+      "ok": true,
+      "url": "http://127.0.0.1:5180/oracle.html?reading=1",
+      "mode": "自动仪式 · 牌匣自行开启 / 洗牌 / 切牌 / 揭示 · 规则引擎 + 证据包 / 未接入 AI · 快照 7C4FC15",
+      "errors": []
+    },
+    {
+      "spread": "celtic",
+      "count": 10,
+      "got": 10,
+      "ms": 6976,
+      "sawTable": true,
+      "ok": true,
+      "url": "http://127.0.0.1:5180/oracle.html?reading=1",
+      "mode": "自动仪式 · 牌匣自行开启 / 洗牌 / 切牌 / 揭示 · 规则引擎 + 证据包 / 未接入 AI · 快照 7C4FC15",
+      "errors": []
+    },
+    {
+      "spread": "seven",
+      "count": 7,
+      "got": 7,
+      "ms": 6327,
+      "sawTable": true,
+      "ok": true,
+      "url": "http://127.0.0.1:5180/oracle.html?reading=1",
+      "mode": "自动仪式 · 牌匣自行开启 / 洗牌 / 切牌 / 揭示 · 规则引擎 + 证据包 / 未接入 AI · 快照 7C4FC15",
+      "errors": []
+    },
+    {
+      "spread": "lunar",
+      "count": 8,
+      "got": 8,
+      "ms": 6518,
+      "sawTable": true,
+      "ok": true,
+      "url": "http://127.0.0.1:5180/oracle.html?reading=1",
+      "mode": "自动仪式 · 牌匣自行开启 / 洗牌 / 切牌 / 揭示 · 规则引擎 + 证据包 / 未接入 AI · 快照 7C4FC15",
+      "errors": []
+    },
+    {
+      "spread": "year",
+      "count": 12,
+      "got": 12,
+      "ms": 7376,
+      "sawTable": true,
+      "ok": true,
+      "url": "http://127.0.0.1:5180/oracle.html?reading=1",
+      "mode": "自动仪式 · 牌匣自行开启 / 洗牌 / 切牌 / 揭示 · 规则引擎 + 证据包 / 未接入 AI · 快照 7C4FC15",
+      "errors": []
+    },
+    {
+      "spread": "five",
+      "count": 5,
+      "got": 5,
+      "ms": 5909,
+      "sawTable": true,
+      "ok": true,
+      "url": "http://127.0.0.1:5180/oracle.html?reading=1",
+      "mode": "自动仪式 · 牌匣自行开启 / 洗牌 / 切牌 / 揭示 · 规则引擎 + 证据包 / 未接入 AI · 快照 7C4FC15",
+      "errors": []
+    }
+  ],
+  "pass": true
+}

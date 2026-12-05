@@ -1,0 +1,15 @@
+{
+  "reviewed": "2026-11-28",
+  "browser": "Google Chrome 158 headless, 1440x900",
+  "cases": [
+    {"id":"holo","url":"https://holo.yashb.xyz/","status":"run","observed":"desktop opening, tear and card field; separate 390px mobile run","evidence":["docs/assets/reference/holo-01-initial.png","docs/assets/reference/holo-02-tear.png","docs/assets/reference/holo-03-cards.png","docs/assets/reference/holo-04-mobile.png"],"limit":"material/shader study only; no code or art reused","license":"study only; no reuse"},
+    {"id":"cardpack-webgl","url":"research/_vendor/cardpack-webgl","status":"run","observed":"3D pack, camera move, cards leaving pack","evidence":["docs/assets/reference/cardpack-webgl-demo.png"],"limit":"local demo, no shipped code","license":"reference study only"},
+    {"id":"card-pack-animations","url":"research/_vendor/card-pack-animations","status":"run","observed":"CSS 3D pack/card choreography","evidence":["docs/assets/reference/cardpack-animations-demo.png"],"limit":"local demo, no shipped code","license":"reference study only"},
+    {"id":"pokemon-cards-css","url":"https://poke-holo.simey.me/","status":"run","observed":"88 cards, 0 canvas, CSS 3D/filters/blend modes with custom properties","evidence":["docs/assets/reference/case-pokeholo.png"],"limit":"material vocabulary only; GPL implementation not copied","license":"GPL-3.0 reference; not vendored"},
+    {"id":"holospot","url":"https://www.holo.spot/","status":"run","observed":"Three.js card, drag tilt, orbit, zoom and material modes","evidence":["docs/assets/reference/case-holospot.png"],"limit":"interaction study only; MIT code not copied","license":"MIT reference; not vendored"},
+    {"id":"bruno-simon","url":"https://bruno-simon.com/","status":"partial","observed":"9s run: loading world with neon ring and grid; canvas 1","evidence":["docs/assets/reference/case-bruno2.png"],"limit":"loader only; final world not assessed","license":"proprietary; study only"},
+    {"id":"aristide-benoist","url":"https://aristidebenoist.com/","status":"run","observed":"editorial hero, cropped image strip, restrained chrome; 2 canvases","evidence":["docs/assets/reference/case-aristide.png"],"limit":"hero state; full subpages not assessed","license":"proprietary; study only"},
+    {"id":"lusion","url":"https://www.lusion.co/","status":"partial","observed":"9s run: loader 000 with three canvases; studio text present after load","evidence":["docs/assets/reference/case-lusion2.png"],"limit":"loader only; project scene not reached","license":"proprietary; study only"}
+  ],
+  "not_adopted":["full-screen 3D table","free camera orbit","per-card tilt on 78 backs","hover sound","infinite carousel","copied shaders/assets"]
+}

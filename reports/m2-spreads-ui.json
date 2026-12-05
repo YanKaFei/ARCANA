@@ -1,0 +1,360 @@
+[
+  {
+    "id": "single",
+    "state": {
+      "ritual": "SPREAD",
+      "table": "reveal",
+      "picked": [
+        "RWS-44"
+      ],
+      "revealed": true
+    },
+    "cards": 1,
+    "flipped": 1,
+    "ids": [
+      "RWS-44"
+    ],
+    "sw": 1440,
+    "iw": 1440,
+    "forms": 1,
+    "errors": []
+  },
+  {
+    "id": "time",
+    "state": {
+      "ritual": "SPREAD",
+      "table": "reveal",
+      "picked": [
+        "RWS-70",
+        "RWS-12",
+        "RWS-63"
+      ],
+      "revealed": true
+    },
+    "cards": 3,
+    "flipped": 3,
+    "ids": [
+      "RWS-70",
+      "RWS-12",
+      "RWS-63"
+    ],
+    "sw": 1440,
+    "iw": 1440,
+    "forms": 3,
+    "errors": []
+  },
+  {
+    "id": "situation",
+    "state": {
+      "ritual": "SPREAD",
+      "table": "reveal",
+      "picked": [
+        "RWS-70",
+        "RWS-21",
+        "RWS-59"
+      ],
+      "revealed": true
+    },
+    "cards": 3,
+    "flipped": 3,
+    "ids": [
+      "RWS-70",
+      "RWS-21",
+      "RWS-59"
+    ],
+    "sw": 1440,
+    "iw": 1440,
+    "forms": 3,
+    "errors": []
+  },
+  {
+    "id": "relationship",
+    "state": {
+      "ritual": "SPREAD",
+      "table": "reveal",
+      "picked": [
+        "RWS-41",
+        "RWS-35",
+        "RWS-77",
+        "RWS-00",
+        "RWS-15"
+      ],
+      "revealed": true
+    },
+    "cards": 5,
+    "flipped": 5,
+    "ids": [
+      "RWS-41",
+      "RWS-35",
+      "RWS-77",
+      "RWS-00",
+      "RWS-15"
+    ],
+    "sw": 1440,
+    "iw": 1440,
+    "forms": 5,
+    "errors": []
+  },
+  {
+    "id": "choice",
+    "state": {
+      "ritual": "SPREAD",
+      "table": "reveal",
+      "picked": [
+        "RWS-30",
+        "RWS-69",
+        "RWS-34",
+        "RWS-75",
+        "RWS-51",
+        "RWS-68"
+      ],
+      "revealed": true
+    },
+    "cards": 6,
+    "flipped": 6,
+    "ids": [
+      "RWS-30",
+      "RWS-69",
+      "RWS-34",
+      "RWS-75",
+      "RWS-51",
+      "RWS-68"
+    ],
+    "sw": 1440,
+    "iw": 1440,
+    "forms": 6,
+    "errors": []
+  },
+  {
+    "id": "star",
+    "state": {
+      "ritual": "SPREAD",
+      "table": "reveal",
+      "picked": [
+        "RWS-41",
+        "RWS-04",
+        "RWS-63",
+        "RWS-29",
+        "RWS-21"
+      ],
+      "revealed": true
+    },
+    "cards": 5,
+    "flipped": 5,
+    "ids": [
+      "RWS-41",
+      "RWS-04",
+      "RWS-63",
+      "RWS-29",
+      "RWS-21"
+    ],
+    "sw": 1440,
+    "iw": 1440,
+    "forms": 5,
+    "errors": []
+  },
+  {
+    "id": "shadow",
+    "state": {
+      "ritual": "SPREAD",
+      "table": "reveal",
+      "picked": [
+        "RWS-22",
+        "RWS-65",
+        "RWS-08",
+        "RWS-48",
+        "RWS-19"
+      ],
+      "revealed": true
+    },
+    "cards": 5,
+    "flipped": 5,
+    "ids": [
+      "RWS-22",
+      "RWS-65",
+      "RWS-08",
+      "RWS-48",
+      "RWS-19"
+    ],
+    "sw": 1440,
+    "iw": 1440,
+    "forms": 5,
+    "errors": []
+  },
+  {
+    "id": "creative",
+    "state": {
+      "ritual": "SPREAD",
+      "table": "reveal",
+      "picked": [
+        "RWS-22",
+        "RWS-41",
+        "RWS-34",
+        "RWS-12",
+        "RWS-46",
+        "RWS-61"
+      ],
+      "revealed": true
+    },
+    "cards": 6,
+    "flipped": 6,
+    "ids": [
+      "RWS-22",
+      "RWS-41",
+      "RWS-34",
+      "RWS-12",
+      "RWS-46",
+      "RWS-61"
+    ],
+    "sw": 1440,
+    "iw": 1440,
+    "forms": 6,
+    "errors": []
+  },
+  {
+    "id": "celtic",
+    "state": {
+      "ritual": "SPREAD",
+      "table": "reveal",
+      "picked": [
+        "RWS-60",
+        "RWS-52",
+        "RWS-08",
+        "RWS-67",
+        "RWS-36",
+        "RWS-15",
+        "RWS-74",
+        "RWS-68",
+        "RWS-47",
+        "RWS-54"
+      ],
+      "revealed": true
+    },
+    "cards": 10,
+    "flipped": 10,
+    "ids": [
+      "RWS-60",
+      "RWS-52",
+      "RWS-08",
+      "RWS-67",
+      "RWS-36",
+      "RWS-15",
+      "RWS-74",
+      "RWS-68",
+      "RWS-47",
+      "RWS-54"
+    ],
+    "sw": 1440,
+    "iw": 1440,
+    "forms": 10,
+    "errors": []
+  },
+  {
+    "id": "seven",
+    "state": {
+      "ritual": "SPREAD",
+      "table": "reveal",
+      "picked": [
+        "RWS-37",
+        "RWS-00",
+        "RWS-07",
+        "RWS-26",
+        "RWS-63",
+        "RWS-66",
+        "RWS-22"
+      ],
+      "revealed": true
+    },
+    "cards": 7,
+    "flipped": 7,
+    "ids": [
+      "RWS-37",
+      "RWS-00",
+      "RWS-07",
+      "RWS-26",
+      "RWS-63",
+      "RWS-66",
+      "RWS-22"
+    ],
+    "sw": 1440,
+    "iw": 1440,
+    "forms": 7,
+    "errors": []
+  },
+  {
+    "id": "lunar",
+    "state": {
+      "ritual": "SPREAD",
+      "table": "reveal",
+      "picked": [
+        "RWS-12",
+        "RWS-22",
+        "RWS-18",
+        "RWS-44",
+        "RWS-72",
+        "RWS-48",
+        "RWS-00",
+        "RWS-28"
+      ],
+      "revealed": true
+    },
+    "cards": 8,
+    "flipped": 8,
+    "ids": [
+      "RWS-12",
+      "RWS-22",
+      "RWS-18",
+      "RWS-44",
+      "RWS-72",
+      "RWS-48",
+      "RWS-00",
+      "RWS-28"
+    ],
+    "sw": 1440,
+    "iw": 1440,
+    "forms": 8,
+    "errors": []
+  },
+  {
+    "id": "year",
+    "state": {
+      "ritual": "SPREAD",
+      "table": "reveal",
+      "picked": [
+        "RWS-58",
+        "RWS-31",
+        "RWS-24",
+        "RWS-46",
+        "RWS-05",
+        "RWS-19",
+        "RWS-02",
+        "RWS-33",
+        "RWS-41",
+        "RWS-50",
+        "RWS-40",
+        "RWS-59"
+      ],
+      "revealed": true
+    },
+    "cards": 12,
+    "flipped": 12,
+    "ids": [
+      "RWS-58",
+      "RWS-31",
+      "RWS-24",
+      "RWS-46",
+      "RWS-05",
+      "RWS-19",
+      "RWS-02",
+      "RWS-33",
+      "RWS-41",
+      "RWS-50",
+      "RWS-40",
+      "RWS-59"
+    ],
+    "sw": 1440,
+    "iw": 1440,
+    "forms": 12,
+    "errors": []
+  }
+]

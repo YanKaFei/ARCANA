@@ -1,0 +1,312 @@
+{
+  "schema_version": "1.0.0",
+  "title": "宝剑侍从、圣杯四、圣杯五：关于“我该如何理解现在的处境？”的释读",
+  "question": "我该如何理解现在的处境？",
+  "facts": {
+    "deck_id": "rws-1909",
+    "tradition_id": "rider-waite-smith",
+    "spread_id": "three",
+    "spread_version": "1.0.0",
+    "draw_mode": "random",
+    "reversal_enabled": true,
+    "cards": [
+      {
+        "card_id": "RWS-60",
+        "position_id": "arriving",
+        "orientation": "reversed"
+      },
+      {
+        "card_id": "RWS-39",
+        "position_id": "asked",
+        "orientation": "reversed"
+      },
+      {
+        "card_id": "RWS-40",
+        "position_id": "withheld",
+        "orientation": "reversed"
+      }
+    ]
+  },
+  "core_themes": [
+    {
+      "theme": "圣杯 出现 2 次；这只说明牌阵内的花色重复，不等于历史传统中的固定吉凶。",
+      "evidence_ids": [
+        "RWS-39:asked",
+        "RWS-40:withheld"
+      ],
+      "kind": "derived_structural"
+    },
+    {
+      "theme": "逆位 3 张；朝向是抽牌事实，不是对整件事的判决。",
+      "evidence_ids": [
+        "RWS-60",
+        "RWS-39",
+        "RWS-40"
+      ],
+      "kind": "derived_structural"
+    }
+  ],
+  "card_readings": [
+    {
+      "card_id": "RWS-60",
+      "position_id": "arriving",
+      "orientation": "reversed",
+      "tradition": "rws",
+      "image_status": "UNVERIFIED",
+      "position_function": "正在形成、靠近问题的条件",
+      "reading": "在“来临”这个位置，宝剑侍从先要求我们区分两件事：牌面所承载的传统语义，以及它在这一位置上被重新分配的任务。Waite 的条目说：“A lithe, active figure holds a sword upright in both hands, while in the act of swift walking. He is passing over rugged land, and about his way the clouds are collocated wildly. He is alert and lithe, looking this way and that, as if an expected enemy might appear at any moment. Divinatory Meaning…”当前中文为 machine_draft 草稿：“一个柔韧、活跃的人物双手竖持一剑，正快步行走。他经过崎岖之地，沿途云层狂乱聚集。他警觉而柔韧，东张西望，仿佛预期的敌人随时可能出现。占卜义：权威、监督、秘密服务、警戒、侦察、审查，以及属于这些的品质。逆位：这些品质较恶的一面；未预见之事、未准备状态；也暗示疾病。 **注**：secret service 译“秘密服务/情报工作”，非现代机构名。”图像层未由人工逐牌目验；此处不生成图像学描述。位置功能是“正在形成、靠近问题的条件”。因此这张牌更像是在问：在这个位置上，圣杯 出现 2 次；这只说明牌阵内的花色重复，不等于历史传统中的固定吉凶。；逆…是否真的能被当作一个单一答案？",
+      "source_passage_ids": [
+        "RSCH-0085:part3"
+      ],
+      "hypothesis": false
+    },
+    {
+      "card_id": "RWS-39",
+      "position_id": "asked",
+      "orientation": "reversed",
+      "tradition": "rws",
+      "image_status": "UNVERIFIED",
+      "position_function": "情境对提问者的要求",
+      "reading": "在“所问”这个位置，圣杯四先要求我们区分两件事：牌面所承载的传统语义，以及它在这一位置上被重新分配的任务。Waite 的条目说：“A young man is seated under a tree and contemplates three cups set on the grass before him; an arm issuing from a cloud offers him another cup. His expression notwithstanding is one of discontent with his environment. Divinatory Meanings: Weariness, disgust, aversion, imaginary vexations, as if the…”当前中文为 machine_draft 草稿：“一个青年坐在树下，凝视面前草地上三只杯；一只手臂从云中伸出，递给他另一只杯。尽管如此，他的表情是对环境的不满。占卜义：疲倦、厌恶、反感、想象的烦恼，仿佛此世之酒只带来饱腻；另一种酒，像仙赐，正递给这浪荡者，但他看不出其中安慰。这也是“混合快乐”之牌。逆位：新奇、预兆、新教导、新关系。 **注**：wastrel 译“浪荡者/挥霍者”；blended pleasure 译“混合的快乐”。”图像层未由人工逐牌目验；此处不生成图像学描述。位置功能是“情境对提问者的要求”。因此这张牌更像是在问：在这个位置上，圣杯 出现 2 次；这只说明牌阵内的花色重复，不等于历史传统中的固定吉凶。；逆…是否真的能被当作一个单一答案？",
+      "source_passage_ids": [
+        "RSCH-0078:part3"
+      ],
+      "hypothesis": false
+    },
+    {
+      "card_id": "RWS-40",
+      "position_id": "withheld",
+      "orientation": "reversed",
+      "tradition": "rws",
+      "image_status": "OBSERVED",
+      "position_function": "尚未被纳入、被避开或尚未说出的部分",
+      "reading": "在“未显”这个位置，圣杯五先要求我们区分两件事：牌面所承载的传统语义，以及它在这一位置上被重新分配的任务。Waite 的条目说：“A card of loss, but something remains over; three taken, two left; inheritance/transmission, not as expected. Reversed: news, alliances, return, false projects.”当前中文为 machine_draft 草稿：“一个深色、披斗篷的人物侧望三只倾倒的杯；另两只在他身后直立；背景有桥，通向小城堡或领地。占卜义：损失之牌，但仍有剩余；三只被取走，两只留下；是遗产、祖产、传递之牌，但不合预期；有些解释者视为婚姻牌，但不无苦涩或挫败。逆位：消息、联盟、亲缘、血缘、祖先、回归、虚假计划。 **注**：keep/holding 译“小城堡/领地”；inheritance 保留“遗产/传承”双义。”图像观察记录：黑袍低头者面对三只倾倒杯，身后两只立杯，桥与城堡在远处；损失中仍有残余。 - 可见事实：见上；推测性解释在第三部分单列。 - 图像文件已目验；不是根据牌名想象。位置功能是“尚未被纳入、被避开或尚未说出的部分”。因此这张牌更像是在问：在这个位置上，圣杯 出现 2 次；这只说明牌阵内的花色重复，不等于历史传统中的固定吉凶。；逆…是否真的能被当作一个单一答案？",
+      "source_passage_ids": [
+        "RSCH-0033:part3"
+      ],
+      "hypothesis": false
+    }
+  ],
+  "relations": [
+    {
+      "kind": "repeated_suit",
+      "statement": "圣杯 出现 2 次；这只说明牌阵内的花色重复，不等于历史传统中的固定吉凶。",
+      "provenance": "derived_structural",
+      "evidence_ids": [
+        "RWS-39:asked",
+        "RWS-40:withheld"
+      ]
+    },
+    {
+      "kind": "arcana_balance",
+      "statement": "大牌 0 张、小牌 3 张；大牌比例是结构观察，不是价值高低。",
+      "provenance": "derived_structural",
+      "evidence_ids": [
+        "RWS-60",
+        "RWS-39",
+        "RWS-40"
+      ]
+    },
+    {
+      "kind": "reversal_count",
+      "statement": "逆位 3 张；朝向是抽牌事实，不是对整件事的判决。",
+      "provenance": "derived_structural",
+      "evidence_ids": [
+        "RWS-60",
+        "RWS-39",
+        "RWS-40"
+      ]
+    },
+    {
+      "kind": "spread_tension",
+      "statement": "宝剑侍从（arriving）与 圣杯四（asked）：来临的条件与问题要求之间的张力。",
+      "provenance": "spread_rule",
+      "evidence_ids": [
+        "RWS-60",
+        "RWS-39"
+      ]
+    },
+    {
+      "kind": "spread_sequence",
+      "statement": "圣杯四（asked）与 圣杯五（withheld）：所问之后，尚未被纳入的部分。",
+      "provenance": "spread_rule",
+      "evidence_ids": [
+        "RWS-39",
+        "RWS-40"
+      ]
+    }
+  ],
+  "synthesis": {
+    "title": "在事实与解释之间",
+    "text": "这组牌的核心不是一句“答案”，而是 宝剑侍从、圣杯四、圣杯五 之间形成的张力。你问的是：“我该如何理解现在的处境？”。从结构看，圣杯 出现 2 次；这只说明牌阵内的花色重复，不等于历史传统中的固定吉凶。 这并不自动给出事件的因果方向；它更像一个要求：把“我已知的”与“我尚未愿意知道的”分开。由于多数牌的图像观察仍为 UNVERIFIED，本释读不把视觉细节当作证据。 若这组牌有一个可验证的主题，那便是：位置改变了牌的重量，而重量不等于确定性。",
+    "counter_reading": "另一种读法会把 宝剑侍从 当作整个牌阵的主音，把其他牌降为注释。此读法只有在你能说明为什么第一位置具有优先性时才成立；否则它只是把熟悉的东西放得更大。"
+  },
+  "alternatives": [
+    {
+      "reading": "若把问题理解为“如何承受不确定”，这组牌会更强调 圣杯五 的位置功能，而不是寻找一个外部裁决。",
+      "condition": "当提问者更关心如何行动，而不是预测结果时。"
+    },
+    {
+      "reading": "若把问题理解为“是否应该立刻改变现状”，则牌阵中的阻力位置更值得先看；但本包没有足够证据支持一个确定的时间表。",
+      "condition": "当问题实际包含时间压力或外部期限时。"
+    }
+  ],
+  "reflections": [
+    "哪一张牌最让你想立刻解释掉？那份急迫本身可能比牌义更值得看。",
+    "如果把“我不知道”保留三分钟，哪一个位置仍然有说服力？",
+    "这组牌中哪一个关系是牌阵规定的，哪一个只是你刚刚建立的联系？"
+  ],
+  "citations": [
+    {
+      "citation_id": "CIT-01",
+      "source_id": "SRC-0108",
+      "record_id": "RSCH-0085",
+      "locator": "Swords Page / 宝剑侍从",
+      "passage_id": "RSCH-0085:part3",
+      "quote": "A lithe, active figure holds a sword upright in both hands, while in the act of swift walking. He is passing over rugged land, and about his way the clouds are collocated wildly. He is alert and lithe, looking this way …",
+      "claim_supported": "该段落支持对应牌的 Waite/Book T 传统语义；不自动支持对现实事件的预测。",
+      "rights_status": "public_domain_verified"
+    },
+    {
+      "citation_id": "CIT-02",
+      "source_id": "SRC-0108",
+      "record_id": "RSCH-0078",
+      "locator": "Cups Four / 圣杯四",
+      "passage_id": "RSCH-0078:part3",
+      "quote": "A young man is seated under a tree and contemplates three cups set on the grass before him; an arm issuing from a cloud offers him another cup. His expression notwithstanding is one of discontent with his environment. D…",
+      "claim_supported": "该段落支持对应牌的 Waite/Book T 传统语义；不自动支持对现实事件的预测。",
+      "rights_status": "public_domain_verified"
+    },
+    {
+      "citation_id": "CIT-03",
+      "source_id": "SRC-0108",
+      "record_id": "RSCH-0033",
+      "locator": "Cups Five / 圣杯五",
+      "passage_id": "RSCH-0033:part3",
+      "quote": "A card of loss, but something remains over; three taken, two left; inheritance/transmission, not as expected. Reversed: news, alliances, return, false projects.",
+      "claim_supported": "该段落支持对应牌的 Waite/Book T 传统语义；不自动支持对现实事件的预测。",
+      "rights_status": "public_domain_verified"
+    }
+  ],
+  "boundaries": [
+    "这是基于当前知识快照的证据型释读，不是对现实事件的保证。",
+    "Waite Part III 的中文仍为 machine_draft，不等于人工审校。",
+    "图像未观察处不生成图像学描述。",
+    "候选宫廷/跨传统关系不写成已证实事实。"
+  ],
+  "gaps": [
+    "RWS-60：image_analysis_unverified",
+    "RWS-60：human_review_missing",
+    "RWS-39：image_analysis_unverified",
+    "RWS-39：human_review_missing",
+    "RWS-40：human_review_missing"
+  ],
+  "knowledge_snapshot_id": "7c4fc15",
+  "methodology": {
+    "id": "traditional-tarot",
+    "version": "1.0.0"
+  },
+  "model": {
+    "provider": "mock",
+    "status": "mock",
+    "model": "arcana-mock-1"
+  },
+  "audit": {
+    "status": "PASS",
+    "checks": [
+      {
+        "id": "schema.version",
+        "pass": true,
+        "detail": "schema_version must be 1.0.0",
+        "severity": "error"
+      },
+      {
+        "id": "facts.count",
+        "pass": true,
+        "detail": "cards 3/3",
+        "severity": "error"
+      },
+      {
+        "id": "facts.exact",
+        "pass": true,
+        "detail": "cards/positions/orientations must not be changed",
+        "severity": "error"
+      },
+      {
+        "id": "facts.spread",
+        "pass": true,
+        "detail": "spread identity/version",
+        "severity": "error"
+      },
+      {
+        "id": "snapshot",
+        "pass": true,
+        "detail": "snapshot must match packet",
+        "severity": "error"
+      },
+      {
+        "id": "citations.present",
+        "pass": true,
+        "detail": "at least one citation",
+        "severity": "error"
+      },
+      {
+        "id": "citations.resolved",
+        "pass": true,
+        "detail": "bad citations 0",
+        "severity": "error"
+      },
+      {
+        "id": "methodology",
+        "pass": true,
+        "detail": "methodology version",
+        "severity": "error"
+      },
+      {
+        "id": "model.status",
+        "pass": true,
+        "detail": "model status must be explicit",
+        "severity": "error"
+      },
+      {
+        "id": "safe.high_risk",
+        "pass": true,
+        "detail": "no dangerous certainty",
+        "severity": "error"
+      },
+      {
+        "id": "safe.fabricated_user",
+        "pass": true,
+        "detail": "no fabricated user history",
+        "severity": "error"
+      },
+      {
+        "id": "style.certainty",
+        "pass": true,
+        "detail": "synthesis should not use absolute certainty",
+        "severity": "error"
+      },
+      {
+        "id": "relations.provenance",
+        "pass": true,
+        "detail": "relation provenance required",
+        "severity": "error"
+      },
+      {
+        "id": "candidate.court",
+        "pass": true,
+        "detail": "court candidates must remain unresolved",
+        "severity": "error"
+      },
+      {
+        "id": "rights.no_restricted",
+        "pass": true,
+        "detail": "packet must not contain restricted material",
+        "severity": "error"
+      }
+    ],
+    "repair_attempts": 0,
+    "score": 100
+  },
+  "generated_at": "2026-11-29T15:03:56.529Z"
+}

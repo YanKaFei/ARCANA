@@ -1,0 +1,16 @@
+{
+  "state": {
+    "ritual": "SPREAD",
+    "table": "reveal",
+    "picked": [
+      "RWS-00",
+      "RWS-12",
+      "RWS-40"
+    ],
+    "revealed": true
+  },
+  "fast": true,
+  "flipped": 3,
+  "errors": [],
+  "pass": true
+}

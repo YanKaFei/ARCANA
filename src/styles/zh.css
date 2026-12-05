@@ -1,0 +1,241 @@
+/* M1.1 · Chinese typography roles. Sizes are intentionally metric, not decorative. */
+html{font-kerning:normal;text-rendering:optimizeLegibility}
+html[lang="zh-CN"]{word-break:normal;line-break:strict;hanging-punctuation:allow-end;text-spacing-trim:normal}
+body{font-family:var(--ui);font-size:14px;line-height:1.8;letter-spacing:.02em}
+h1,h2,h3,h4{font-family:var(--display);font-weight:400;letter-spacing:.045em;line-height:1.3}
+h1{font-size:clamp(38px,6vw,88px)}
+h2{font-size:clamp(26px,3.1vw,44px)}
+h3{font-size:clamp(20px,2vw,28px)}
+p{line-height:1.95}
+.zh-display{font-family:var(--display);font-weight:300;letter-spacing:.06em;line-height:1.14}
+.zh-body{font-family:var(--body);font-size:17px;line-height:1.95;letter-spacing:.015em}
+.zh-literary{font-family:var(--literary);font-size:18px;line-height:2.0;letter-spacing:.02em}
+.zh-ui{font-family:var(--ui);letter-spacing:.04em}
+.zh-quote{font-family:var(--literary);font-size:19px;line-height:2.05;letter-spacing:.025em}
+.zh-meta{font-family:var(--mono);font-size:10px;line-height:1.8;letter-spacing:.1em}
+.latin{font-family:var(--display-latin);font-style:italic;letter-spacing:.01em}
+.num{font-family:var(--mono);font-variant-numeric:tabular-nums;letter-spacing:.04em}
+button,.button,.filter,.lab-btn,.table-action,.no-question,.seal-question{font-family:var(--ui);letter-spacing:.08em}
+input,textarea{font-family:var(--body);letter-spacing:.025em}
+::selection{background:rgba(179,154,101,.35);color:#fff}
+
+/* ---- A · 黑曜圣匣：中文构图 ---- */
+body.limen .brand,body.folio .brand,body.lab .brand,body.directions .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand-mark{display:block;width:auto;height:34px;filter:drop-shadow(0 0 10px rgba(179,154,101,.12))}
+.brand-latin{font-family:var(--mono);font-size:8px;letter-spacing:.28em;color:var(--muted);transform:translateY(1px)}
+body.folio .brand-mark{height:30px;filter:none}
+body.folio .brand-latin{color:rgba(21,18,15,.46)}
+body.limen .nav,body.folio .nav,body.lab .nav,body.directions .nav{font-family:var(--ui);font-size:12px;letter-spacing:.12em}
+body.limen .nav .soon,body.folio .nav .soon,body.lab .nav .soon{font-size:10px;letter-spacing:.1em}
+body.limen .eyebrow,body.folio .eyebrow,body.lab .eyebrow,body.directions .eyebrow{font-family:var(--ui);font-size:11px;letter-spacing:.18em;line-height:1.7}
+.hero{max-width:min(760px,52vw)}
+.hero h1.display{font-family:var(--display);font-weight:300;font-size:clamp(76px,10.5vw,168px);line-height:.96;letter-spacing:.07em;margin:20px 0 10px;white-space:nowrap}
+.hero h1.display span{display:block}
+.hero h1.display .outline{color:transparent;-webkit-text-stroke:1px rgba(179,154,101,.62);letter-spacing:.12em;font-weight:300}
+.hero .cn-title{font-family:var(--display);font-size:19px;letter-spacing:.18em;color:var(--parchment);margin:8px 0 18px;line-height:1.9}
+.hero .lede{font-family:var(--body);font-size:17px;line-height:2.0;letter-spacing:.025em;color:rgba(223,210,182,.74);max-width:38ch}
+.hero-actions .primary,.hero-actions .quiet-link{font-family:var(--ui);font-size:12px;letter-spacing:.1em}
+.hero-actions .primary{font-size:13px}
+.side-meta{font-family:var(--mono);font-size:9px;letter-spacing:.12em}
+.side-meta span{line-height:1.8}
+.sealed-caption p:last-child{font-family:var(--body);font-size:16px;line-height:1.9}
+.sealed-caption .eyebrow{font-family:var(--ui)}
+.footer .hint,#hint{font-family:var(--ui);font-size:11px;letter-spacing:.08em}
+.inquiry-panel .inq-copy h2{font-family:var(--display);font-weight:300;font-size:clamp(58px,6.4vw,96px);line-height:1.08;letter-spacing:.04em}
+.inquiry-panel .inq-copy h2 em{font-family:var(--literary);font-style:normal;color:var(--gold)}
+.inquiry-panel .inq-copy p{font-family:var(--body);font-size:16px;line-height:1.95}
+.inquiry-panel .inq-copy .inq-privacy{font-family:var(--ui);font-size:11px;line-height:1.9;letter-spacing:.06em}
+.inquiry-form .form-label,.spread-fieldset legend{font-family:var(--ui);font-size:11px;letter-spacing:.16em}
+#questionInput{font-family:var(--body);font-size:clamp(22px,2.1vw,32px);line-height:1.7;letter-spacing:.03em}
+#questionInput::placeholder{font-family:var(--literary);font-size:.82em;letter-spacing:.02em;color:rgba(223,210,182,.52)}
+.question-count{font-family:var(--mono);font-size:10px}
+.prompt,.spread-option b,.spread-option i,.seal-question,.no-question{font-family:var(--ui)}
+.prompt{font-size:11px;letter-spacing:.08em}.spread-option b{font-size:16px;letter-spacing:.06em}.spread-option i{font-size:10px;line-height:1.7;letter-spacing:.03em}
+.seal-question,.no-question{font-size:12px;letter-spacing:.08em}
+.table-step{font-family:var(--ui);font-size:12px;letter-spacing:.14em}
+.table-q{font-family:var(--body);font-size:14px;letter-spacing:.03em}
+.table-meta{font-family:var(--ui);font-size:12px;letter-spacing:.08em}
+.fast-toggle{font-family:var(--ui);font-size:11px;letter-spacing:.08em}
+.packet-label,.shuffle-caption,.cut-caption{font-family:var(--ui);font-size:10px;letter-spacing:.1em}
+.table-hint{font-family:var(--ui);font-size:11px;line-height:1.8;letter-spacing:.04em}
+.table-action{font-family:var(--ui);font-size:11px;letter-spacing:.08em}
+.slot-label{font-family:var(--ui);font-size:11px;line-height:1.6;letter-spacing:.06em}
+.slot-label b{font-family:var(--display);font-size:14px;font-weight:400;letter-spacing:.08em}
+.card-face-caption{font-family:var(--display);font-size:13px;line-height:1.3;letter-spacing:.04em;padding:5px 2px}
+.card-face-caption span{font-family:var(--ui);font-size:8px;letter-spacing:.08em}
+.frieze-card{--cw:46px}
+.lightbox-copy h3{font-family:var(--display);font-size:28px;letter-spacing:.05em}
+.lightbox-copy .zh{font-family:var(--mono);font-size:10px;color:var(--muted);letter-spacing:.1em}
+.lightbox-copy p{font-family:var(--body);font-size:14px;line-height:1.9}
+.fallback h2{font-family:var(--display);font-size:clamp(40px,6vw,72px);letter-spacing:.04em}
+.fallback p{font-family:var(--body);font-size:16px;line-height:1.9}
+.loading .mark{font-family:var(--display);letter-spacing:.3em}.loading p{font-family:var(--ui);font-size:11px;letter-spacing:.12em}
+
+/* ---- B · 象征秘典：长文阅读 ---- */
+body.folio.reading .reading-hero h1,body.folio.atlas h1{font-family:var(--display);font-weight:300;letter-spacing:.08em}
+body.folio.reading .reading-hero h1{font-size:clamp(78px,8.8vw,142px);line-height:.95}
+body.folio.atlas h1{font-size:clamp(72px,8.8vw,138px);line-height:.88}
+body.folio.reading .reading-hero h1 .outline,body.folio.atlas h1 .outline{-webkit-text-stroke:1px rgba(142,47,42,.7)}
+body.folio .reading-kicker,body.folio .atlas .eyebrow{font-family:var(--ui);font-size:11px;letter-spacing:.18em}
+body.folio .reading-hero .cn,body.folio .atlas .cn{font-family:var(--literary);font-size:16px;letter-spacing:.2em}
+body.folio.reading .reading-meta{font-family:var(--ui);font-size:12px;line-height:2.0;letter-spacing:.04em;color:rgba(21,18,15,.66)}
+body.folio.reading .reading-meta strong{font-size:12px;letter-spacing:.14em}
+body.folio.reading .reading-meta .seed{font-size:12px}
+body.folio.reading .reading-meta span{font-size:12px}
+body.folio.reading .reading-main p,body.folio.reading .layer p{font-family:var(--body);font-size:17px;line-height:2.0;letter-spacing:.02em}
+body.folio.reading .layer h2{font-family:var(--display);font-weight:400;font-size:clamp(28px,3vw,42px);letter-spacing:.08em}
+body.folio.reading .layer h3{font-family:var(--ui);font-size:13px;letter-spacing:.12em;color:#8E2F2A}
+body.folio.reading .layer-no{font-family:var(--mono);font-size:11px}
+body.folio.reading .quote .en{font-family:var(--display-latin);font-size:17px;line-height:1.85}
+body.folio.reading .quote .zh{font-family:var(--literary);font-size:17px;line-height:2.0;letter-spacing:.03em}
+body.folio.reading .quote .tag{font-family:var(--ui);font-size:10px;letter-spacing:.08em;line-height:1.7}
+body.folio.reading .draw-card .cap b{font-family:var(--display);font-size:19px;letter-spacing:.06em}
+body.folio.reading .draw-card .cap span{font-family:var(--ui);font-size:9px;letter-spacing:.1em}
+body.folio.reading .draw-card .pos{font-family:var(--ui);font-size:10px;letter-spacing:.08em}
+body.folio.reading .fact span{font-family:var(--ui);font-size:10px;letter-spacing:.08em}
+body.folio.reading .fact b{font-family:var(--display);font-size:15px;letter-spacing:.04em}
+body.folio.reading .fact i{font-family:var(--mono);font-size:9px}
+body.folio.reading .aside-box h4{font-family:var(--ui);font-size:11px;letter-spacing:.12em}
+body.folio.reading .aside-box p,body.folio.reading .coverage-row{font-family:var(--ui);font-size:11px;line-height:1.8;letter-spacing:.03em}
+body.folio.reading .coverage-row b{font-family:var(--mono);font-size:11px}
+body.folio.reading .source-list a{font-family:var(--ui);font-size:11px;line-height:1.7}
+body.folio.reading .source-list span{font-family:var(--mono);font-size:9px}
+body.folio.reading .notice{font-family:var(--body);font-size:13px;line-height:1.9}
+body.folio.atlas .atlas-intro{font-family:var(--body);font-size:16px;line-height:1.95;letter-spacing:.02em}
+body.folio.atlas .stat b{font-family:var(--display);font-size:40px}
+body.folio.atlas .stat span{font-family:var(--ui);font-size:10px;letter-spacing:.06em}
+body.folio.atlas .filter,body.folio.atlas .search input,body.folio.atlas .count{font-family:var(--ui);font-size:11px;letter-spacing:.06em}
+body.folio.atlas .tile h3{font-family:var(--display);font-size:20px;letter-spacing:.05em}
+body.folio.atlas .tile .zh{font-family:var(--ui);font-size:10px;letter-spacing:.06em}
+body.folio.atlas .tile .status,body.folio.atlas .legend,body.folio.atlas .tile .no{font-family:var(--ui);font-size:9px;letter-spacing:.04em}
+body.folio.atlas .drawer h2{font-family:var(--display);font-size:34px;letter-spacing:.06em}
+body.folio.atlas .drawer .sub{font-family:var(--mono);font-size:10px}
+body.folio.atlas .field span,body.folio.atlas .drawer h3,body.folio.atlas .drawer p,body.folio.atlas .drawer .warn{font-family:var(--ui);font-size:12px;line-height:1.8}
+body.folio.atlas .field b{font-family:var(--ui);font-size:12px}
+body.folio.atlas .quote .en{font-family:var(--display-latin);font-size:16px;line-height:1.8}
+body.folio.atlas .quote .zh{font-family:var(--literary);font-size:16px;line-height:1.95}
+body.folio.atlas .quote .tag,body.folio.atlas .drawer .src{font-family:var(--ui);font-size:10px;line-height:1.7}
+
+/* ---- lab / typography ---- */
+body.lab .lab-head h1{font-family:var(--display);font-weight:300;letter-spacing:.08em}
+body.lab .lab-lede{font-family:var(--body);font-size:16px;line-height:1.95}
+body.lab .control-kicker,body.lab .segmented button,body.lab .range-row,body.lab .lab-btn{font-family:var(--ui);font-size:10px;letter-spacing:.06em}
+body.lab .lab-name{font-family:var(--display);font-size:24px;letter-spacing:.06em}
+body.lab .lab-zh{font-family:var(--mono);font-size:9px;letter-spacing:.1em}
+body.lab .lab-notes h3{font-family:var(--display);font-size:22px;letter-spacing:.06em}
+body.lab .lab-notes p{font-family:var(--body);font-size:12px;line-height:1.9}
+
+/* Chinese line breaking & mixed text */
+:where(p,li,h1,h2,h3,h4,.layer,.lede,.quote){word-break:normal;overflow-wrap:anywhere;text-wrap:pretty}
+.latin,.en,.brand-latin,.mono,[lang="en"]{letter-spacing:normal}
+@media(max-width:1000px){
+ .hero h1.display{font-size:clamp(64px,13vw,120px);white-space:normal}
+ .hero{max-width:100%}
+ .inquiry-panel .inq-copy h2{font-size:clamp(44px,9vw,74px)}
+}
+@media(max-width:620px){
+ .brand-mark{height:28px}.brand-latin{font-size:6px}
+ .hero h1.display{font-size:clamp(54px,15vw,86px);letter-spacing:.05em}
+ .hero .cn-title{font-size:15px}.hero .lede{font-size:15px;line-height:1.95}
+ .hero-actions .primary,.hero-actions .quiet-link{font-size:11px}
+ .inquiry-panel .inq-copy h2{font-size:clamp(40px,11.5vw,58px)}
+ #questionInput{font-size:20px}
+ .slot-label{font-size:9px}.slot-label b{font-size:12px}
+ .table-q{font-size:12px}.table-hint{font-size:10px}
+ body.folio.reading .reading-main p,body.folio.reading .layer p{font-size:16px;line-height:1.95}
+ body.folio.reading .layer h2{font-size:28px}
+}
+body.limen .side-meta{display:none}
+body.scheme-b .brand-mark,body.scheme-c .brand-mark{filter:brightness(.28) saturate(.7)}
+body.folio .brand-mark{height:30px}
+@media(max-width:620px){
+ body.limen .nav a[href="#table"],body.limen .nav .soon{display:none}
+ body.limen .nav{gap:12px;font-size:10px}
+ body.folio .nav{font-size:10px;gap:10px}
+ body.folio .nav .soon{display:none}
+ body.lab .nav a[href="/atlas.html"],body.lab .nav a[href="/oracle.html?demo=1"]{display:none}
+ body.typo-page .nav a[href="/atlas.html"],body.typo-page .nav a[href="/oracle.html?demo=1"]{display:none}
+}
+@media(max-width:620px){
+ body.limen .hero h1.display{line-height:1.18;font-size:clamp(50px,14vw,78px)}
+ body.limen .lede{display:none}
+ body.limen .nav a[href="/atlas.html"]{display:inline-block}
+ body.limen .nav{gap:10px}
+}
+@media(min-width:721px){
+ body.folio.reading .reading-meta{font-size:13px;line-height:2.0}
+ body.folio.reading .reading-meta strong,body.folio.reading .reading-meta span,body.folio.reading .reading-meta .seed{font-size:13px}
+ body.folio.reading .aside-box h4{font-size:12px}
+ body.folio.reading .aside-box p,body.folio.reading .coverage-row,body.folio.reading .source-list a{font-size:12px}
+ body.folio.reading .source-list span{font-size:10px}
+}
+.atlas-snapshot{font-family:var(--ui);font-size:11px!important;line-height:1.7;color:rgba(21,18,15,.52);margin:10px 0 0!important;letter-spacing:.02em}
+.snapshot-line{font-family:var(--ui)!important;color:rgba(21,18,15,.58)!important;margin-top:8px!important;line-height:1.7!important}
+@media(max-width:620px){
+ body.limen .footer{position:fixed;z-index:12;background:linear-gradient(180deg,transparent 0%,rgba(7,7,10,.82) 26%,rgba(7,7,10,.97) 70%)}
+}
+@media(max-width:620px){
+ body.folio .nav a[href="/atlas.html"],body.folio .nav a[href="/oracle.html?demo=1"]{display:inline-block}
+ body.folio .nav{gap:12px}
+}
+@media(max-width:620px){
+ body.lab .nav a[href="/"]{display:none}
+ body.lab .nav{gap:8px}
+ body.lab .brand-latin{display:none}
+ body.lab .lab-no,body.lab .lab-readout,body.lab .control-kicker,body.lab .range-row,body.lab .segmented button,body.lab .lab-notes span{font-size:9px!important;line-height:1.6}
+ body.lab .lab-zh{font-size:8px!important}
+ body.folio.atlas .tile .status,body.folio.atlas .legend,body.folio.atlas .tile .no{font-size:10px!important}
+ body.folio.reading .quote .tag,body.folio.reading .coverage-row,body.folio.reading .source-list a{font-size:11px!important}
+ body.folio.reading .source-list span{font-size:9px!important}
+}
+@media(max-width:620px){
+ .brand-latin{display:none}
+ body.limen .meter-label,body.limen .meter-value,body.limen .hint{font-size:9px}
+ body.limen .eyebrow{font-size:10px}
+}
+@media(max-width:620px){
+ body.lab .nav{display:none}
+}
+body.folio.atlas .drawer[aria-hidden="true"]{visibility:hidden;pointer-events:none}
+@media(max-width:980px){
+ .stage-wrap{overflow:hidden}
+ .stage-light{max-width:92vw;max-height:92vw}
+ body.lab .lab-zh{font-size:9px!important}
+ .loading p{font-size:9px!important}
+}
+@media(max-width:720px){
+ body.folio.reading .reading-meta,body.folio.reading .reading-meta span,body.folio.reading .reading-meta .seed{font-size:12px!important;line-height:1.9}
+ body.folio.reading .reading-footer{font-size:10px!important;line-height:1.8}
+ body.folio.reading .reading-footer a{font-size:10px!important}
+ body.folio.reading .source-list span{font-size:9px!important}
+}
+
+/* M4.1 — make the primary invitation discoverable and set the editorial CTA */
+body.limen .hero-actions .primary{font-family:var(--display);font-size:15px;letter-spacing:.14em;padding:11px 17px 12px;border:1px solid rgba(179,154,101,.62);background:linear-gradient(180deg,rgba(179,154,101,.1),rgba(179,154,101,.02));color:var(--gold-bright);text-transform:none}
+body.limen .hero-actions .primary::after{display:none}
+body.limen .hero-actions .primary:hover{border-color:var(--gold-bright);background:rgba(179,154,101,.13)}
+body.limen .hero-actions .primary .arrow{font-family:var(--display);font-size:13px}
+body.limen .hero-actions .quiet-link{font-size:11px}
+body.limen .brand-mark{height:38px}
+body.limen .header .nav a{font-size:9px}
+@media(max-width:760px){body.limen .hero-actions .primary{font-size:13px}body.limen .brand-mark{height:32px}}
+/* Debug-only controls never belong in a public reading. */
+body:not(.lab) #fastToggle{display:none}
+@media(max-width:760px){body .header .brand{min-height:40px}body .header .nav a{min-height:36px;display:inline-flex;align-items:center}}
+
+@media(max-width:760px){body .nav .mute{width:40px;height:40px;min-width:40px;min-height:40px}body .hero-actions .quiet-link{min-height:36px;display:inline-flex;align-items:center}}
+
+/* v1.2 brand continuity: formal interiors use the same typographic wordmark as home B. */
+.brand-wordmark{display:inline-flex;align-items:baseline;gap:.04em;font-family:var(--display);font-weight:500;font-size:30px;line-height:.8;color:var(--gold-bright);letter-spacing:.02em}
+.brand-wordmark span:last-child{color:transparent;-webkit-text-stroke:1px rgba(179,154,101,.8)}
+.brand-wordmark.brand-b{font-weight:300;font-size:34px;letter-spacing:.14em}
+.brand-wordmark.brand-b span:last-child{-webkit-text-stroke:.7px rgba(216,198,158,.7)}
+@media(max-width:620px){.brand-wordmark{font-size:25px}.brand-wordmark.brand-b{font-size:28px}}
+
+/* Parchment interiors: the same wordmark, re-inked for light paper. */
+body.folio .brand-wordmark{color:#2b2118;text-shadow:none}
+body.folio .brand-wordmark span:last-child{-webkit-text-stroke:1px rgba(43,33,24,.58)}
+body.folio .brand-latin{color:rgba(43,33,24,.55)}
+
+.j-note-edit,.j-detail .body,.j-detail .j-note-edit,.reading .layer p,.reading .layer .quote,.reading .spread-note{font-size:var(--reading-font-size,17px);line-height:var(--reading-line-height,1.9)}.reading .layer,.j-detail{max-width:var(--reading-measure,68ch)}
+.user-reduce-motion *, .user-reduce-motion *:before, .user-reduce-motion *:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}

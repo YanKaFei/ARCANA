@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": ["title","synthesis","card_readings","citations","boundaries","knowledge_snapshot_id","claim_ids_used"],
+  "properties": {
+    "title": {"type":"string"},
+    "synthesis": {"type":"object","required":["text"],"properties":{"text":{"type":"string"},"counter_reading":{"type":"string"}}},
+    "card_readings": {"type":"array","items":{"type":"object","required":["card_id","position_id","orientation"]}},
+    "citations": {"type":"array","items":{"type":"object","required":["source_id"]}},
+    "boundaries": {"type":"array","items":{"type":"string"}},
+    "refusals": {"type":"array","items":{"type":"string"}},
+    "confidence_note": {"type":"string"},
+    "knowledge_snapshot_id": {"const":"7c4fc15"},
+    "claim_ids_used": {"type":"array","items":{"type":"string"}}
+  }
+}

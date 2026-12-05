@@ -1,0 +1,29 @@
+[
+  {
+    "witness_id": "WIT-WAITE-1910-WS",
+    "author": "Arthur Edward Waite",
+    "title": "The Pictorial Key to the Tarot",
+    "edition": "Wikisource rendered text of 1910/1922 printing",
+    "year": "1910/1922",
+    "digital_source": "Wikisource",
+    "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot",
+    "accessed": "2026-12-04",
+    "language": "en",
+    "rights_status": "public_domain_verified",
+    "text_sha256": "0c214ca46c766ff93fd70fafbedbba97df12aed3a781b05ad32fb1bfacc05de1",
+    "part_hashes": {
+      "part_ii": "4300e58914c93c790f8582243d6626f3dbae5b8038591c0a7780997025757e11",
+      "part_iii": "76d61a6f59cfe5204b32fd665285b5b2f0a29b2b0eeb0ef9e4dfe0592d7f6297"
+    },
+    "char_lengths": {
+      "part_ii": 53347,
+      "part_iii": 68324
+    },
+    "extraction": "MediaWiki action=parse prop=text; HTML tags stripped; whitespace normalized for matching",
+    "chapter_structure": [
+      "Part II — The Doctrine Behind the Veil",
+      "Part III — The Outer Method of the Oracles"
+    ],
+    "note": "Digital witness; paper page numbers not asserted."
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "stage": "M6-R2",
+  "status": "RULE_READING_QUALITY_CANDIDATE",
+  "generator": "arcana-rule-reading",
+  "generator_version": "1.0.0",
+  "production_snapshot": "7c4fc15",
+  "reports": 12,
+  "majors": 22,
+  "cards": 78,
+  "spreads": 14,
+  "model_requests": 0,
+  "history_rule_reading_saved": true,
+  "three_layers": true,
+  "human_uat": "PENDING",
+  "candidate_published": false
+}

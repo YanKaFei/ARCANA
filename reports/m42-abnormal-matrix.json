@@ -1,0 +1,95 @@
+{
+  "scenarios": {
+    "skipOpening": {
+      "table": true,
+      "result": {
+        "url": "http://127.0.0.1:5180/oracle.html?reading=1",
+        "cards": 3,
+        "names": [
+          "宝剑二",
+          "星币九",
+          "魔术师"
+        ],
+        "state": null
+      },
+      "pass": true
+    },
+    "skipShuffle": {
+      "result": {
+        "url": "http://127.0.0.1:5180/oracle.html?reading=1",
+        "cards": 3,
+        "names": [
+          "恋人",
+          "宝剑七",
+          "月亮"
+        ],
+        "state": null
+      },
+      "pass": true
+    },
+    "skipCut": {
+      "picked": [],
+      "result": {
+        "url": "http://127.0.0.1:5180/oracle.html?reading=1",
+        "cards": 3,
+        "names": [
+          "星币国王",
+          "圣杯四",
+          "圣杯五"
+        ],
+        "state": null
+      },
+      "pass": true
+    },
+    "abort": {
+      "url": "http://127.0.0.1:5180/",
+      "body": "limen home-b",
+      "countdown": false,
+      "pass": true
+    },
+    "repeated": {
+      "body": "limen home-b sealed opening",
+      "table": null,
+      "pass": true
+    },
+    "rapidSkip": {
+      "result": {
+        "url": "http://127.0.0.1:5180/oracle.html?reading=1",
+        "cards": 3,
+        "names": [
+          "月亮",
+          "宝剑王牌",
+          "死神"
+        ],
+        "state": null
+      },
+      "pass": true
+    },
+    "reducedMotion": {
+      "result": {
+        "url": "http://127.0.0.1:5180/oracle.html?reading=1",
+        "cards": 3,
+        "names": [
+          "皇帝",
+          "权杖侍从",
+          "魔术师"
+        ],
+        "state": null
+      },
+      "pass": true
+    },
+    "mute": {
+      "before": "false",
+      "after": "true",
+      "back": "false",
+      "pass": true
+    },
+    "modeSwitch": {
+      "manual": "manual",
+      "random": "random",
+      "pass": true
+    }
+  },
+  "errors": [],
+  "pass": true
+}

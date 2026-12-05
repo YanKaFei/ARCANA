@@ -1,0 +1,7 @@
+{
+  "A_version_traceability": {"status": "PARTIAL", "finding": "All 12 reports use arcana-rule-reading 1.0.0; M6-R and M6-R2 content changes are traceable only through Git commits, not a per-report content revision. No data corruption found; not fixed in this delivery because it is not a data/privacy defect."},
+  "B_private_question": {"status": "PASS", "finding": "rule_reading is stored only when question_saved=true; unauthorized test produced question=null and rule_reading=null."},
+  "C_json_restore": {"status": "PASS", "finding": "Isolated export/import restored 1 archive with rule_reading and 8 sections, conflicts=0."},
+  "D_markdown_export": {"status": "PASS", "finding": "Authorized archive markdown contains the full generated reading section and version metadata."},
+  "E_history_mutation": {"status": "PASS", "finding": "Stored rule_reading is not recomputed; restored archive retains original generator/version/snapshot."}
+}

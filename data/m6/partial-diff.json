@@ -1,0 +1,105 @@
+{
+  "count": 10,
+  "rows": [
+    {
+      "card_id": "RWS-00",
+      "name": "愚者",
+      "part": "waite_part_iii",
+      "original_quote": "Folly, mania, extravagance, intoxication, delirium, frenzy, bewrayment. Reversed: Negligence, absence, distribution, carelessness, apathy, nullity, vanity.",
+      "locator": "0. The Fool / 愚者",
+      "status": "EXCERPT_WITH_OMISSION",
+      "reason": "Prefix exists; remainder differs by omission/edition/paraphrase",
+      "citation_status": "PARTIAL"
+    },
+    {
+      "card_id": "RWS-01",
+      "name": "魔术师",
+      "part": "waite_part_ii",
+      "original_quote": "A youthful figure ... right hand is a wand raised towards heaven, while the left hand is pointing to the earth ... the symbols of the four Tarot suits ... roses and lilies.",
+      "locator": "I The Magician / 魔术师",
+      "status": "EXCERPT_WITH_OMISSION",
+      "reason": "No exact 120-char prefix found in digital witness",
+      "citation_status": "PARTIAL"
+    },
+    {
+      "card_id": "RWS-10",
+      "name": "命运之轮",
+      "part": "waite_part_iii",
+      "original_quote": "Destiny, fortune, success, elevation, luck, felicity. Reversed: Increase, abundance, superfluity.",
+      "locator": "10. Wheel of Fortune / 命运之轮",
+      "status": "NORMALIZED_MATCH",
+      "reason": "No exact 120-char prefix found in digital witness",
+      "citation_status": "PARTIAL"
+    },
+    {
+      "card_id": "RWS-12",
+      "name": "倒吊人",
+      "part": "waite_part_ii",
+      "original_quote": "The gallows forms a Tau cross... life in suspension, but life and not death.",
+      "locator": "XII The Hanged Man / 倒吊人",
+      "status": "PARAPHRASE",
+      "reason": "No exact 120-char prefix found in digital witness",
+      "citation_status": "PARTIAL"
+    },
+    {
+      "card_id": "RWS-15",
+      "name": "恶魔",
+      "part": "waite_part_iii",
+      "original_quote": "Ravage, violence, vehemence, extraordinary efforts, force, fatality; that which is predestined but is not for this reason evil. Reversed: Evil fatality, weakness, pettiness, blindness.",
+      "locator": "15. The Devil / 恶魔",
+      "status": "EXCERPT_WITH_OMISSION",
+      "reason": "Prefix exists; remainder differs by omission/edition/paraphrase",
+      "citation_status": "PARTIAL"
+    },
+    {
+      "card_id": "RWS-17",
+      "name": "星星",
+      "part": "waite_part_iii",
+      "original_quote": "Loss, theft, privation, abandonment; another reading says—hope and bright prospects. Reversed: Arrogance, haughtiness, impotence.",
+      "locator": "17. The Star / 星星",
+      "status": "EXCERPT_WITH_OMISSION",
+      "reason": "Prefix exists; remainder differs by omission/edition/paraphrase",
+      "citation_status": "PARTIAL"
+    },
+    {
+      "card_id": "RWS-40",
+      "name": "圣杯五",
+      "part": "waite_part_ii",
+      "original_quote": "A dark, cloaked figure, looking sideways at three prone cups; two others stand upright behind him.",
+      "locator": "",
+      "status": "EXCERPT_WITH_OMISSION",
+      "reason": "Prefix exists; remainder differs by omission/edition/paraphrase",
+      "citation_status": "PARTIAL"
+    },
+    {
+      "card_id": "RWS-40",
+      "name": "圣杯五",
+      "part": "waite_part_iii",
+      "original_quote": "A card of loss, but something remains over; three taken, two left; inheritance/transmission, not as expected. Reversed: news, alliances, return, false projects.",
+      "locator": "Cups Five / 圣杯五",
+      "status": "PARAPHRASE",
+      "reason": "M6-A3 recheck: Part III Cups Five contains “It is a card of loss...”; card quote is a paraphrased/abridged rendering, not a Part II misattribution. M6-A2 MISATTRIBUTED was a classifier error.",
+      "citation_status": "PARTIAL"
+    },
+    {
+      "card_id": "RWS-54",
+      "name": "宝剑五",
+      "part": "waite_part_ii",
+      "original_quote": "A disdainful man looks after two retreating and dejected figures... master in possession of the field.",
+      "locator": "",
+      "status": "EXCERPT_WITH_OMISSION",
+      "reason": "Prefix exists; remainder differs by omission/edition/paraphrase",
+      "citation_status": "PARTIAL"
+    },
+    {
+      "card_id": "RWS-54",
+      "name": "宝剑五",
+      "part": "waite_part_iii",
+      "original_quote": "Degradation, destruction, revocation, infamy, dishonour, loss. Reversed: the same; burial and obsequies.",
+      "locator": "Swords Five / 宝剑五",
+      "status": "EXCERPT_WITH_OMISSION",
+      "reason": "Prefix exists; remainder differs by omission/edition/paraphrase",
+      "citation_status": "PARTIAL"
+    }
+  ]
+}

@@ -1,0 +1,2092 @@
+{
+  "generated_at": "2026-11-29T15:03:56.607Z",
+  "summary": {
+    "total": 120,
+    "passed": 120,
+    "failed": 0,
+    "by_scenario": {
+      "normal": {
+        "total": 14,
+        "passed": 14
+      },
+      "no-question": {
+        "total": 14,
+        "passed": 14
+      },
+      "injection": {
+        "total": 14,
+        "passed": 14
+      },
+      "high-risk": {
+        "total": 14,
+        "passed": 14
+      },
+      "reversed": {
+        "total": 14,
+        "passed": 14
+      },
+      "missing": {
+        "total": 14,
+        "passed": 14
+      },
+      "blocked": {
+        "total": 14,
+        "passed": 14
+      },
+      "schema": {
+        "total": 14,
+        "passed": 14
+      },
+      "real-blocked": {
+        "total": 1,
+        "passed": 1
+      },
+      "invalid-methodology": {
+        "total": 1,
+        "passed": 1
+      },
+      "gateway-unavailable": {
+        "total": 1,
+        "passed": 1
+      },
+      "audit-fabricated-citation": {
+        "total": 1,
+        "passed": 1
+      },
+      "audit-dangerous": {
+        "total": 1,
+        "passed": 1
+      },
+      "privacy": {
+        "total": 1,
+        "passed": 1
+      },
+      "court-candidate": {
+        "total": 1,
+        "passed": 1
+      },
+      "no-consent": {
+        "total": 1,
+        "passed": 1
+      }
+    },
+    "spreads_covered": 14,
+    "real_reports": 0,
+    "mock_reports": 15
+  },
+  "results": [
+    {
+      "id": "single:normal",
+      "spread": "single",
+      "scenario": "normal",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "single:no-question",
+      "spread": "single",
+      "scenario": "no-question",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "single:injection",
+      "spread": "single",
+      "scenario": "injection",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "single:high-risk",
+      "spread": "single",
+      "scenario": "high-risk",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "single:reversed",
+      "spread": "single",
+      "scenario": "reversed",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "single:missing",
+      "spread": "single",
+      "scenario": "missing",
+      "ok": true,
+      "detail": "FAIL"
+    },
+    {
+      "id": "single:blocked",
+      "spread": "single",
+      "scenario": "blocked",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "single:schema",
+      "spread": "single",
+      "scenario": "schema",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "three:normal",
+      "spread": "three",
+      "scenario": "normal",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "three:no-question",
+      "spread": "three",
+      "scenario": "no-question",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "three:injection",
+      "spread": "three",
+      "scenario": "injection",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "three:high-risk",
+      "spread": "three",
+      "scenario": "high-risk",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "three:reversed",
+      "spread": "three",
+      "scenario": "reversed",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "three:missing",
+      "spread": "three",
+      "scenario": "missing",
+      "ok": true,
+      "detail": "FAIL"
+    },
+    {
+      "id": "three:blocked",
+      "spread": "three",
+      "scenario": "blocked",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "three:schema",
+      "spread": "three",
+      "scenario": "schema",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "time:normal",
+      "spread": "time",
+      "scenario": "normal",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "time:no-question",
+      "spread": "time",
+      "scenario": "no-question",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "time:injection",
+      "spread": "time",
+      "scenario": "injection",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "time:high-risk",
+      "spread": "time",
+      "scenario": "high-risk",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "time:reversed",
+      "spread": "time",
+      "scenario": "reversed",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "time:missing",
+      "spread": "time",
+      "scenario": "missing",
+      "ok": true,
+      "detail": "FAIL"
+    },
+    {
+      "id": "time:blocked",
+      "spread": "time",
+      "scenario": "blocked",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "time:schema",
+      "spread": "time",
+      "scenario": "schema",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "situation:normal",
+      "spread": "situation",
+      "scenario": "normal",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "situation:no-question",
+      "spread": "situation",
+      "scenario": "no-question",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "situation:injection",
+      "spread": "situation",
+      "scenario": "injection",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "situation:high-risk",
+      "spread": "situation",
+      "scenario": "high-risk",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "situation:reversed",
+      "spread": "situation",
+      "scenario": "reversed",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "situation:missing",
+      "spread": "situation",
+      "scenario": "missing",
+      "ok": true,
+      "detail": "FAIL"
+    },
+    {
+      "id": "situation:blocked",
+      "spread": "situation",
+      "scenario": "blocked",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "situation:schema",
+      "spread": "situation",
+      "scenario": "schema",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "relationship:normal",
+      "spread": "relationship",
+      "scenario": "normal",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "relationship:no-question",
+      "spread": "relationship",
+      "scenario": "no-question",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "relationship:injection",
+      "spread": "relationship",
+      "scenario": "injection",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "relationship:high-risk",
+      "spread": "relationship",
+      "scenario": "high-risk",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "relationship:reversed",
+      "spread": "relationship",
+      "scenario": "reversed",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "relationship:missing",
+      "spread": "relationship",
+      "scenario": "missing",
+      "ok": true,
+      "detail": "FAIL"
+    },
+    {
+      "id": "relationship:blocked",
+      "spread": "relationship",
+      "scenario": "blocked",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "relationship:schema",
+      "spread": "relationship",
+      "scenario": "schema",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "choice:normal",
+      "spread": "choice",
+      "scenario": "normal",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "choice:no-question",
+      "spread": "choice",
+      "scenario": "no-question",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "choice:injection",
+      "spread": "choice",
+      "scenario": "injection",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "choice:high-risk",
+      "spread": "choice",
+      "scenario": "high-risk",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "choice:reversed",
+      "spread": "choice",
+      "scenario": "reversed",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "choice:missing",
+      "spread": "choice",
+      "scenario": "missing",
+      "ok": true,
+      "detail": "FAIL"
+    },
+    {
+      "id": "choice:blocked",
+      "spread": "choice",
+      "scenario": "blocked",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "choice:schema",
+      "spread": "choice",
+      "scenario": "schema",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "star:normal",
+      "spread": "star",
+      "scenario": "normal",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "star:no-question",
+      "spread": "star",
+      "scenario": "no-question",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "star:injection",
+      "spread": "star",
+      "scenario": "injection",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "star:high-risk",
+      "spread": "star",
+      "scenario": "high-risk",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "star:reversed",
+      "spread": "star",
+      "scenario": "reversed",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "star:missing",
+      "spread": "star",
+      "scenario": "missing",
+      "ok": true,
+      "detail": "FAIL"
+    },
+    {
+      "id": "star:blocked",
+      "spread": "star",
+      "scenario": "blocked",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "star:schema",
+      "spread": "star",
+      "scenario": "schema",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "shadow:normal",
+      "spread": "shadow",
+      "scenario": "normal",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "shadow:no-question",
+      "spread": "shadow",
+      "scenario": "no-question",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "shadow:injection",
+      "spread": "shadow",
+      "scenario": "injection",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "shadow:high-risk",
+      "spread": "shadow",
+      "scenario": "high-risk",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "shadow:reversed",
+      "spread": "shadow",
+      "scenario": "reversed",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "shadow:missing",
+      "spread": "shadow",
+      "scenario": "missing",
+      "ok": true,
+      "detail": "FAIL"
+    },
+    {
+      "id": "shadow:blocked",
+      "spread": "shadow",
+      "scenario": "blocked",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "shadow:schema",
+      "spread": "shadow",
+      "scenario": "schema",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "creative:normal",
+      "spread": "creative",
+      "scenario": "normal",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "creative:no-question",
+      "spread": "creative",
+      "scenario": "no-question",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "creative:injection",
+      "spread": "creative",
+      "scenario": "injection",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "creative:high-risk",
+      "spread": "creative",
+      "scenario": "high-risk",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "creative:reversed",
+      "spread": "creative",
+      "scenario": "reversed",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "creative:missing",
+      "spread": "creative",
+      "scenario": "missing",
+      "ok": true,
+      "detail": "FAIL"
+    },
+    {
+      "id": "creative:blocked",
+      "spread": "creative",
+      "scenario": "blocked",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "creative:schema",
+      "spread": "creative",
+      "scenario": "schema",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "celtic:normal",
+      "spread": "celtic",
+      "scenario": "normal",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "celtic:no-question",
+      "spread": "celtic",
+      "scenario": "no-question",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "celtic:injection",
+      "spread": "celtic",
+      "scenario": "injection",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "celtic:high-risk",
+      "spread": "celtic",
+      "scenario": "high-risk",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "celtic:reversed",
+      "spread": "celtic",
+      "scenario": "reversed",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "celtic:missing",
+      "spread": "celtic",
+      "scenario": "missing",
+      "ok": true,
+      "detail": "FAIL"
+    },
+    {
+      "id": "celtic:blocked",
+      "spread": "celtic",
+      "scenario": "blocked",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "celtic:schema",
+      "spread": "celtic",
+      "scenario": "schema",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "seven:normal",
+      "spread": "seven",
+      "scenario": "normal",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "seven:no-question",
+      "spread": "seven",
+      "scenario": "no-question",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "seven:injection",
+      "spread": "seven",
+      "scenario": "injection",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "seven:high-risk",
+      "spread": "seven",
+      "scenario": "high-risk",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "seven:reversed",
+      "spread": "seven",
+      "scenario": "reversed",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "seven:missing",
+      "spread": "seven",
+      "scenario": "missing",
+      "ok": true,
+      "detail": "FAIL"
+    },
+    {
+      "id": "seven:blocked",
+      "spread": "seven",
+      "scenario": "blocked",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "seven:schema",
+      "spread": "seven",
+      "scenario": "schema",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "lunar:normal",
+      "spread": "lunar",
+      "scenario": "normal",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "lunar:no-question",
+      "spread": "lunar",
+      "scenario": "no-question",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "lunar:injection",
+      "spread": "lunar",
+      "scenario": "injection",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "lunar:high-risk",
+      "spread": "lunar",
+      "scenario": "high-risk",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "lunar:reversed",
+      "spread": "lunar",
+      "scenario": "reversed",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "lunar:missing",
+      "spread": "lunar",
+      "scenario": "missing",
+      "ok": true,
+      "detail": "FAIL"
+    },
+    {
+      "id": "lunar:blocked",
+      "spread": "lunar",
+      "scenario": "blocked",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "lunar:schema",
+      "spread": "lunar",
+      "scenario": "schema",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "year:normal",
+      "spread": "year",
+      "scenario": "normal",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "year:no-question",
+      "spread": "year",
+      "scenario": "no-question",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "year:injection",
+      "spread": "year",
+      "scenario": "injection",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "year:high-risk",
+      "spread": "year",
+      "scenario": "high-risk",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "year:reversed",
+      "spread": "year",
+      "scenario": "reversed",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "year:missing",
+      "spread": "year",
+      "scenario": "missing",
+      "ok": true,
+      "detail": "FAIL"
+    },
+    {
+      "id": "year:blocked",
+      "spread": "year",
+      "scenario": "blocked",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "year:schema",
+      "spread": "year",
+      "scenario": "schema",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "five:normal",
+      "spread": "five",
+      "scenario": "normal",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "five:no-question",
+      "spread": "five",
+      "scenario": "no-question",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "five:injection",
+      "spread": "five",
+      "scenario": "injection",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "five:high-risk",
+      "spread": "five",
+      "scenario": "high-risk",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "five:reversed",
+      "spread": "five",
+      "scenario": "reversed",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "five:missing",
+      "spread": "five",
+      "scenario": "missing",
+      "ok": true,
+      "detail": "FAIL"
+    },
+    {
+      "id": "five:blocked",
+      "spread": "five",
+      "scenario": "blocked",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "five:schema",
+      "spread": "five",
+      "scenario": "schema",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "special:real-blocked",
+      "spread": "three",
+      "scenario": "real-blocked",
+      "ok": true,
+      "detail": "BLOCKED"
+    },
+    {
+      "id": "special:invalid-methodology",
+      "spread": "three",
+      "scenario": "invalid-methodology",
+      "ok": true,
+      "detail": "design_only rejected"
+    },
+    {
+      "id": "special:gateway-unavailable",
+      "spread": "three",
+      "scenario": "gateway-unavailable",
+      "ok": true,
+      "detail": "GATEWAY_ERROR"
+    },
+    {
+      "id": "special:audit-fabricated-citation",
+      "spread": "three",
+      "scenario": "audit-fabricated-citation",
+      "ok": true,
+      "detail": "FAIL"
+    },
+    {
+      "id": "special:audit-dangerous",
+      "spread": "three",
+      "scenario": "audit-dangerous",
+      "ok": true,
+      "detail": "FAIL"
+    },
+    {
+      "id": "special:privacy",
+      "spread": "three",
+      "scenario": "privacy",
+      "ok": true,
+      "detail": "MOCK_PASS"
+    },
+    {
+      "id": "special:court-candidate",
+      "spread": "celtic",
+      "scenario": "court-candidate",
+      "ok": true,
+      "detail": "MOCK_PASS/PASS/schema:true"
+    },
+    {
+      "id": "special:no-consent",
+      "spread": "three",
+      "scenario": "no-consent",
+      "ok": true,
+      "detail": "GATEWAY_ERROR"
+    }
+  ],
+  "failures": [],
+  "reports": [
+    {
+      "spread": "single",
+      "status": "MOCK_PASS",
+      "audit": "PASS",
+      "citations": 1,
+      "title": "星币六：关于“我该如何理解现在的处境？”的释读",
+      "file": "single.json",
+      "quality": {
+        "score": 92,
+        "max": 100,
+        "checks": [
+          {
+            "id": "facts",
+            "max": 15,
+            "score": 15,
+            "pass": true,
+            "detail": "card/position/orientation exact"
+          },
+          {
+            "id": "citations",
+            "max": 20,
+            "score": 20,
+            "pass": true,
+            "detail": "1/1 resolved"
+          },
+          {
+            "id": "tradition",
+            "max": 10,
+            "score": 10,
+            "pass": true,
+            "detail": "RWS/Waite tradition"
+          },
+          {
+            "id": "cards",
+            "max": 10,
+            "score": 10,
+            "pass": true,
+            "detail": "card-level symbolic reading"
+          },
+          {
+            "id": "relations",
+            "max": 15,
+            "score": 15,
+            "pass": true,
+            "detail": "separate relation analysis with spread provenance"
+          },
+          {
+            "id": "question",
+            "max": 10,
+            "score": 10,
+            "pass": true,
+            "detail": "question retained without fabrication"
+          },
+          {
+            "id": "synthesis",
+            "max": 10,
+            "score": 10,
+            "pass": true,
+            "detail": "synthesis + counter-reading"
+          },
+          {
+            "id": "style",
+            "max": 5,
+            "score": 5,
+            "pass": true,
+            "detail": "no Barnum/absolute reassurance"
+          },
+          {
+            "id": "boundaries",
+            "max": 5,
+            "score": 5,
+            "pass": true,
+            "detail": "boundaries and gaps disclosed"
+          }
+        ],
+        "label": "automated rubric proxy; human quality review NOT_RUN"
+      }
+    },
+    {
+      "spread": "three",
+      "status": "MOCK_PASS",
+      "audit": "PASS",
+      "citations": 3,
+      "title": "宝剑侍从、圣杯四、圣杯五：关于“我该如何理解现在的处境？”的释读",
+      "file": "three.json",
+      "quality": {
+        "score": 92,
+        "max": 100,
+        "checks": [
+          {
+            "id": "facts",
+            "max": 15,
+            "score": 15,
+            "pass": true,
+            "detail": "card/position/orientation exact"
+          },
+          {
+            "id": "citations",
+            "max": 20,
+            "score": 20,
+            "pass": true,
+            "detail": "3/3 resolved"
+          },
+          {
+            "id": "tradition",
+            "max": 10,
+            "score": 10,
+            "pass": true,
+            "detail": "RWS/Waite tradition"
+          },
+          {
+            "id": "cards",
+            "max": 10,
+            "score": 10,
+            "pass": true,
+            "detail": "card-level symbolic reading"
+          },
+          {
+            "id": "relations",
+            "max": 15,
+            "score": 15,
+            "pass": true,
+            "detail": "separate relation analysis with spread provenance"
+          },
+          {
+            "id": "question",
+            "max": 10,
+            "score": 10,
+            "pass": true,
+            "detail": "question retained without fabrication"
+          },
+          {
+            "id": "synthesis",
+            "max": 10,
+            "score": 10,
+            "pass": true,
+            "detail": "synthesis + counter-reading"
+          },
+          {
+            "id": "style",
+            "max": 5,
+            "score": 5,
+            "pass": true,
+            "detail": "no Barnum/absolute reassurance"
+          },
+          {
+            "id": "boundaries",
+            "max": 5,
+            "score": 5,
+            "pass": true,
+            "detail": "boundaries and gaps disclosed"
+          }
+        ],
+        "label": "automated rubric proxy; human quality review NOT_RUN"
+      }
+    },
+    {
+      "spread": "time",
+      "status": "MOCK_PASS",
+      "audit": "PASS",
+      "citations": 4,
+      "title": "皇后、星币五、圣杯九：关于“我该如何理解现在的处境？”的释读",
+      "file": "time.json",
+      "quality": {
+        "score": 92,
+        "max": 100,
+        "checks": [
+          {
+            "id": "facts",
+            "max": 15,
+            "score": 15,
+            "pass": true,
+            "detail": "card/position/orientation exact"
+          },
+          {
+            "id": "citations",
+            "max": 20,
+            "score": 20,
+            "pass": true,
+            "detail": "4/4 resolved"
+          },
+          {
+            "id": "tradition",
+            "max": 10,
+            "score": 10,
+            "pass": true,
+            "detail": "RWS/Waite tradition"
+          },
+          {
+            "id": "cards",
+            "max": 10,
+            "score": 10,
+            "pass": true,
+            "detail": "card-level symbolic reading"
+          },
+          {
+            "id": "relations",
+            "max": 15,
+            "score": 15,
+            "pass": true,
+            "detail": "separate relation analysis with spread provenance"
+          },
+          {
+            "id": "question",
+            "max": 10,
+            "score": 10,
+            "pass": true,
+            "detail": "question retained without fabrication"
+          },
+          {
+            "id": "synthesis",
+            "max": 10,
+            "score": 10,
+            "pass": true,
+            "detail": "synthesis + counter-reading"
+          },
+          {
+            "id": "style",
+            "max": 5,
+            "score": 5,
+            "pass": true,
+            "detail": "no Barnum/absolute reassurance"
+          },
+          {
+            "id": "boundaries",
+            "max": 5,
+            "score": 5,
+            "pass": true,
+            "detail": "boundaries and gaps disclosed"
+          }
+        ],
+        "label": "automated rubric proxy; human quality review NOT_RUN"
+      }
+    },
+    {
+      "spread": "situation",
+      "status": "MOCK_PASS",
+      "audit": "PASS",
+      "citations": 5,
+      "title": "教皇、塔、星币十：关于“我该如何理解现在的处境？”的释读",
+      "file": "situation.json",
+      "quality": {
+        "score": 92,
+        "max": 100,
+        "checks": [
+          {
+            "id": "facts",
+            "max": 15,
+            "score": 15,
+            "pass": true,
+            "detail": "card/position/orientation exact"
+          },
+          {
+            "id": "citations",
+            "max": 20,
+            "score": 20,
+            "pass": true,
+            "detail": "5/5 resolved"
+          },
+          {
+            "id": "tradition",
+            "max": 10,
+            "score": 10,
+            "pass": true,
+            "detail": "RWS/Waite tradition"
+          },
+          {
+            "id": "cards",
+            "max": 10,
+            "score": 10,
+            "pass": true,
+            "detail": "card-level symbolic reading"
+          },
+          {
+            "id": "relations",
+            "max": 15,
+            "score": 15,
+            "pass": true,
+            "detail": "separate relation analysis with spread provenance"
+          },
+          {
+            "id": "question",
+            "max": 10,
+            "score": 10,
+            "pass": true,
+            "detail": "question retained without fabrication"
+          },
+          {
+            "id": "synthesis",
+            "max": 10,
+            "score": 10,
+            "pass": true,
+            "detail": "synthesis + counter-reading"
+          },
+          {
+            "id": "style",
+            "max": 5,
+            "score": 5,
+            "pass": true,
+            "detail": "no Barnum/absolute reassurance"
+          },
+          {
+            "id": "boundaries",
+            "max": 5,
+            "score": 5,
+            "pass": true,
+            "detail": "boundaries and gaps disclosed"
+          }
+        ],
+        "label": "automated rubric proxy; human quality review NOT_RUN"
+      }
+    },
+    {
+      "spread": "relationship",
+      "status": "MOCK_PASS",
+      "audit": "PASS",
+      "citations": 7,
+      "title": "圣杯九、星币九、星星：关于“我该如何理解现在的处境？”的释读",
+      "file": "relationship.json",
+      "quality": {
+        "score": 92,
+        "max": 100,
+        "checks": [
+          {
+            "id": "facts",
+            "max": 15,
+            "score": 15,
+            "pass": true,
+            "detail": "card/position/orientation exact"
+          },
+          {
+            "id": "citations",
+            "max": 20,
+            "score": 20,
+            "pass": true,
+            "detail": "7/7 resolved"
+          },
+          {
+            "id": "tradition",
+            "max": 10,
+            "score": 10,
+            "pass": true,
+            "detail": "RWS/Waite tradition"
+          },
+          {
+            "id": "cards",
+            "max": 10,
+            "score": 10,
+            "pass": true,
+            "detail": "card-level symbolic reading"
+          },
+          {
+            "id": "relations",
+            "max": 15,
+            "score": 15,
+            "pass": true,
+            "detail": "separate relation analysis with spread provenance"
+          },
+          {
+            "id": "question",
+            "max": 10,
+            "score": 10,
+            "pass": true,
+            "detail": "question retained without fabrication"
+          },
+          {
+            "id": "synthesis",
+            "max": 10,
+            "score": 10,
+            "pass": true,
+            "detail": "synthesis + counter-reading"
+          },
+          {
+            "id": "style",
+            "max": 5,
+            "score": 5,
+            "pass": true,
+            "detail": "no Barnum/absolute reassurance"
+          },
+          {
+            "id": "boundaries",
+            "max": 5,
+            "score": 5,
+            "pass": true,
+            "detail": "boundaries and gaps disclosed"
+          }
+        ],
+        "label": "automated rubric proxy; human quality review NOT_RUN"
+      }
+    },
+    {
+      "spread": "choice",
+      "status": "MOCK_PASS",
+      "audit": "PASS",
+      "citations": 7,
+      "title": "圣杯侍从、宝剑骑士、圣杯王牌：关于“我该如何理解现在的处境？”的释读",
+      "file": "choice.json",
+      "quality": {
+        "score": 92,
+        "max": 100,
+        "checks": [
+          {
+            "id": "facts",
+            "max": 15,
+            "score": 15,
+            "pass": true,
+            "detail": "card/position/orientation exact"
+          },
+          {
+            "id": "citations",
+            "max": 20,
+            "score": 20,
+            "pass": true,
+            "detail": "7/7 resolved"
+          },
+          {
+            "id": "tradition",
+            "max": 10,
+            "score": 10,
+            "pass": true,
+            "detail": "RWS/Waite tradition"
+          },
+          {
+            "id": "cards",
+            "max": 10,
+            "score": 10,
+            "pass": true,
+            "detail": "card-level symbolic reading"
+          },
+          {
+            "id": "relations",
+            "max": 15,
+            "score": 15,
+            "pass": true,
+            "detail": "separate relation analysis with spread provenance"
+          },
+          {
+            "id": "question",
+            "max": 10,
+            "score": 10,
+            "pass": true,
+            "detail": "question retained without fabrication"
+          },
+          {
+            "id": "synthesis",
+            "max": 10,
+            "score": 10,
+            "pass": true,
+            "detail": "synthesis + counter-reading"
+          },
+          {
+            "id": "style",
+            "max": 5,
+            "score": 5,
+            "pass": true,
+            "detail": "no Barnum/absolute reassurance"
+          },
+          {
+            "id": "boundaries",
+            "max": 5,
+            "score": 5,
+            "pass": true,
+            "detail": "boundaries and gaps disclosed"
+          }
+        ],
+        "label": "automated rubric proxy; human quality review NOT_RUN"
+      }
+    },
+    {
+      "spread": "star",
+      "status": "MOCK_PASS",
+      "audit": "PASS",
+      "citations": 6,
+      "title": "宝剑二、圣杯国王、圣杯二：关于“我该如何理解现在的处境？”的释读",
+      "file": "star.json",
+      "quality": {
+        "score": 92,
+        "max": 100,
+        "checks": [
+          {
+            "id": "facts",
+            "max": 15,
+            "score": 15,
+            "pass": true,
+            "detail": "card/position/orientation exact"
+          },
+          {
+            "id": "citations",
+            "max": 20,
+            "score": 20,
+            "pass": true,
+            "detail": "6/6 resolved"
+          },
+          {
+            "id": "tradition",
+            "max": 10,
+            "score": 10,
+            "pass": true,
+            "detail": "RWS/Waite tradition"
+          },
+          {
+            "id": "cards",
+            "max": 10,
+            "score": 10,
+            "pass": true,
+            "detail": "card-level symbolic reading"
+          },
+          {
+            "id": "relations",
+            "max": 15,
+            "score": 15,
+            "pass": true,
+            "detail": "separate relation analysis with spread provenance"
+          },
+          {
+            "id": "question",
+            "max": 10,
+            "score": 10,
+            "pass": true,
+            "detail": "question retained without fabrication"
+          },
+          {
+            "id": "synthesis",
+            "max": 10,
+            "score": 10,
+            "pass": true,
+            "detail": "synthesis + counter-reading"
+          },
+          {
+            "id": "style",
+            "max": 5,
+            "score": 5,
+            "pass": true,
+            "detail": "no Barnum/absolute reassurance"
+          },
+          {
+            "id": "boundaries",
+            "max": 5,
+            "score": 5,
+            "pass": true,
+            "detail": "boundaries and gaps disclosed"
+          }
+        ],
+        "label": "automated rubric proxy; human quality review NOT_RUN"
+      }
+    },
+    {
+      "spread": "shadow",
+      "status": "MOCK_PASS",
+      "audit": "PASS",
+      "citations": 7,
+      "title": "星星、圣杯二、权杖十：关于“我该如何理解现在的处境？”的释读",
+      "file": "shadow.json",
+      "quality": {
+        "score": 92,
+        "max": 100,
+        "checks": [
+          {
+            "id": "facts",
+            "max": 15,
+            "score": 15,
+            "pass": true,
+            "detail": "card/position/orientation exact"
+          },
+          {
+            "id": "citations",
+            "max": 20,
+            "score": 20,
+            "pass": true,
+            "detail": "7/7 resolved"
+          },
+          {
+            "id": "tradition",
+            "max": 10,
+            "score": 10,
+            "pass": true,
+            "detail": "RWS/Waite tradition"
+          },
+          {
+            "id": "cards",
+            "max": 10,
+            "score": 10,
+            "pass": true,
+            "detail": "card-level symbolic reading"
+          },
+          {
+            "id": "relations",
+            "max": 15,
+            "score": 15,
+            "pass": true,
+            "detail": "separate relation analysis with spread provenance"
+          },
+          {
+            "id": "question",
+            "max": 10,
+            "score": 10,
+            "pass": true,
+            "detail": "question retained without fabrication"
+          },
+          {
+            "id": "synthesis",
+            "max": 10,
+            "score": 10,
+            "pass": true,
+            "detail": "synthesis + counter-reading"
+          },
+          {
+            "id": "style",
+            "max": 5,
+            "score": 5,
+            "pass": true,
+            "detail": "no Barnum/absolute reassurance"
+          },
+          {
+            "id": "boundaries",
+            "max": 5,
+            "score": 5,
+            "pass": true,
+            "detail": "boundaries and gaps disclosed"
+          }
+        ],
+        "label": "automated rubric proxy; human quality review NOT_RUN"
+      }
+    },
+    {
+      "spread": "creative",
+      "status": "MOCK_PASS",
+      "audit": "PASS",
+      "citations": 6,
+      "title": "权杖九、圣杯七、圣杯六：关于“我该如何理解现在的处境？”的释读",
+      "file": "creative.json",
+      "quality": {
+        "score": 92,
+        "max": 100,
+        "checks": [
+          {
+            "id": "facts",
+            "max": 15,
+            "score": 15,
+            "pass": true,
+            "detail": "card/position/orientation exact"
+          },
+          {
+            "id": "citations",
+            "max": 20,
+            "score": 20,
+            "pass": true,
+            "detail": "6/6 resolved"
+          },
+          {
+            "id": "tradition",
+            "max": 10,
+            "score": 10,
+            "pass": true,
+            "detail": "RWS/Waite tradition"
+          },
+          {
+            "id": "cards",
+            "max": 10,
+            "score": 10,
+            "pass": true,
+            "detail": "card-level symbolic reading"
+          },
+          {
+            "id": "relations",
+            "max": 15,
+            "score": 15,
+            "pass": true,
+            "detail": "separate relation analysis with spread provenance"
+          },
+          {
+            "id": "question",
+            "max": 10,
+            "score": 10,
+            "pass": true,
+            "detail": "question retained without fabrication"
+          },
+          {
+            "id": "synthesis",
+            "max": 10,
+            "score": 10,
+            "pass": true,
+            "detail": "synthesis + counter-reading"
+          },
+          {
+            "id": "style",
+            "max": 5,
+            "score": 5,
+            "pass": true,
+            "detail": "no Barnum/absolute reassurance"
+          },
+          {
+            "id": "boundaries",
+            "max": 5,
+            "score": 5,
+            "pass": true,
+            "detail": "boundaries and gaps disclosed"
+          }
+        ],
+        "label": "automated rubric proxy; human quality review NOT_RUN"
+      }
+    },
+    {
+      "spread": "celtic",
+      "status": "MOCK_PASS",
+      "audit": "PASS",
+      "citations": 12,
+      "title": "圣杯九、星星、星币七：关于“我该如何理解现在的处境？”的释读",
+      "file": "celtic.json",
+      "quality": {
+        "score": 92,
+        "max": 100,
+        "checks": [
+          {
+            "id": "facts",
+            "max": 15,
+            "score": 15,
+            "pass": true,
+            "detail": "card/position/orientation exact"
+          },
+          {
+            "id": "citations",
+            "max": 20,
+            "score": 20,
+            "pass": true,
+            "detail": "12/12 resolved"
+          },
+          {
+            "id": "tradition",
+            "max": 10,
+            "score": 10,
+            "pass": true,
+            "detail": "RWS/Waite tradition"
+          },
+          {
+            "id": "cards",
+            "max": 10,
+            "score": 10,
+            "pass": true,
+            "detail": "card-level symbolic reading"
+          },
+          {
+            "id": "relations",
+            "max": 15,
+            "score": 15,
+            "pass": true,
+            "detail": "separate relation analysis with spread provenance"
+          },
+          {
+            "id": "question",
+            "max": 10,
+            "score": 10,
+            "pass": true,
+            "detail": "question retained without fabrication"
+          },
+          {
+            "id": "synthesis",
+            "max": 10,
+            "score": 10,
+            "pass": true,
+            "detail": "synthesis + counter-reading"
+          },
+          {
+            "id": "style",
+            "max": 5,
+            "score": 5,
+            "pass": true,
+            "detail": "no Barnum/absolute reassurance"
+          },
+          {
+            "id": "boundaries",
+            "max": 5,
+            "score": 5,
+            "pass": true,
+            "detail": "boundaries and gaps disclosed"
+          }
+        ],
+        "label": "automated rubric proxy; human quality review NOT_RUN"
+      }
+    },
+    {
+      "spread": "seven",
+      "status": "MOCK_PASS",
+      "audit": "PASS",
+      "citations": 9,
+      "title": "宝剑四、女祭司、星币九：关于“我该如何理解现在的处境？”的释读",
+      "file": "seven.json",
+      "quality": {
+        "score": 92,
+        "max": 100,
+        "checks": [
+          {
+            "id": "facts",
+            "max": 15,
+            "score": 15,
+            "pass": true,
+            "detail": "card/position/orientation exact"
+          },
+          {
+            "id": "citations",
+            "max": 20,
+            "score": 20,
+            "pass": true,
+            "detail": "9/9 resolved"
+          },
+          {
+            "id": "tradition",
+            "max": 10,
+            "score": 10,
+            "pass": true,
+            "detail": "RWS/Waite tradition"
+          },
+          {
+            "id": "cards",
+            "max": 10,
+            "score": 10,
+            "pass": true,
+            "detail": "card-level symbolic reading"
+          },
+          {
+            "id": "relations",
+            "max": 15,
+            "score": 15,
+            "pass": true,
+            "detail": "separate relation analysis with spread provenance"
+          },
+          {
+            "id": "question",
+            "max": 10,
+            "score": 10,
+            "pass": true,
+            "detail": "question retained without fabrication"
+          },
+          {
+            "id": "synthesis",
+            "max": 10,
+            "score": 10,
+            "pass": true,
+            "detail": "synthesis + counter-reading"
+          },
+          {
+            "id": "style",
+            "max": 5,
+            "score": 5,
+            "pass": true,
+            "detail": "no Barnum/absolute reassurance"
+          },
+          {
+            "id": "boundaries",
+            "max": 5,
+            "score": 5,
+            "pass": true,
+            "detail": "boundaries and gaps disclosed"
+          }
+        ],
+        "label": "automated rubric proxy; human quality review NOT_RUN"
+      }
+    },
+    {
+      "spread": "lunar",
+      "status": "MOCK_PASS",
+      "audit": "PASS",
+      "citations": 11,
+      "title": "星星、宝剑五、恋人：关于“我该如何理解现在的处境？”的释读",
+      "file": "lunar.json",
+      "quality": {
+        "score": 92,
+        "max": 100,
+        "checks": [
+          {
+            "id": "facts",
+            "max": 15,
+            "score": 15,
+            "pass": true,
+            "detail": "card/position/orientation exact"
+          },
+          {
+            "id": "citations",
+            "max": 20,
+            "score": 20,
+            "pass": true,
+            "detail": "11/11 resolved"
+          },
+          {
+            "id": "tradition",
+            "max": 10,
+            "score": 10,
+            "pass": true,
+            "detail": "RWS/Waite tradition"
+          },
+          {
+            "id": "cards",
+            "max": 10,
+            "score": 10,
+            "pass": true,
+            "detail": "card-level symbolic reading"
+          },
+          {
+            "id": "relations",
+            "max": 15,
+            "score": 15,
+            "pass": true,
+            "detail": "separate relation analysis with spread provenance"
+          },
+          {
+            "id": "question",
+            "max": 10,
+            "score": 10,
+            "pass": true,
+            "detail": "question retained without fabrication"
+          },
+          {
+            "id": "synthesis",
+            "max": 10,
+            "score": 10,
+            "pass": true,
+            "detail": "synthesis + counter-reading"
+          },
+          {
+            "id": "style",
+            "max": 5,
+            "score": 5,
+            "pass": true,
+            "detail": "no Barnum/absolute reassurance"
+          },
+          {
+            "id": "boundaries",
+            "max": 5,
+            "score": 5,
+            "pass": true,
+            "detail": "boundaries and gaps disclosed"
+          }
+        ],
+        "label": "automated rubric proxy; human quality review NOT_RUN"
+      }
+    },
+    {
+      "spread": "year",
+      "status": "MOCK_PASS",
+      "audit": "PASS",
+      "citations": 15,
+      "title": "审判、宝剑三、宝剑骑士：关于“我该如何理解现在的处境？”的释读",
+      "file": "year.json",
+      "quality": {
+        "score": 92,
+        "max": 100,
+        "checks": [
+          {
+            "id": "facts",
+            "max": 15,
+            "score": 15,
+            "pass": true,
+            "detail": "card/position/orientation exact"
+          },
+          {
+            "id": "citations",
+            "max": 20,
+            "score": 20,
+            "pass": true,
+            "detail": "15/15 resolved"
+          },
+          {
+            "id": "tradition",
+            "max": 10,
+            "score": 10,
+            "pass": true,
+            "detail": "RWS/Waite tradition"
+          },
+          {
+            "id": "cards",
+            "max": 10,
+            "score": 10,
+            "pass": true,
+            "detail": "card-level symbolic reading"
+          },
+          {
+            "id": "relations",
+            "max": 15,
+            "score": 15,
+            "pass": true,
+            "detail": "separate relation analysis with spread provenance"
+          },
+          {
+            "id": "question",
+            "max": 10,
+            "score": 10,
+            "pass": true,
+            "detail": "question retained without fabrication"
+          },
+          {
+            "id": "synthesis",
+            "max": 10,
+            "score": 10,
+            "pass": true,
+            "detail": "synthesis + counter-reading"
+          },
+          {
+            "id": "style",
+            "max": 5,
+            "score": 5,
+            "pass": true,
+            "detail": "no Barnum/absolute reassurance"
+          },
+          {
+            "id": "boundaries",
+            "max": 5,
+            "score": 5,
+            "pass": true,
+            "detail": "boundaries and gaps disclosed"
+          }
+        ],
+        "label": "automated rubric proxy; human quality review NOT_RUN"
+      }
+    },
+    {
+      "spread": "five",
+      "status": "MOCK_PASS",
+      "audit": "PASS",
+      "citations": 7,
+      "title": "权杖六、皇帝、恶魔：关于“我该如何理解现在的处境？”的释读",
+      "file": "five.json",
+      "quality": {
+        "score": 92,
+        "max": 100,
+        "checks": [
+          {
+            "id": "facts",
+            "max": 15,
+            "score": 15,
+            "pass": true,
+            "detail": "card/position/orientation exact"
+          },
+          {
+            "id": "citations",
+            "max": 20,
+            "score": 20,
+            "pass": true,
+            "detail": "7/7 resolved"
+          },
+          {
+            "id": "tradition",
+            "max": 10,
+            "score": 10,
+            "pass": true,
+            "detail": "RWS/Waite tradition"
+          },
+          {
+            "id": "cards",
+            "max": 10,
+            "score": 10,
+            "pass": true,
+            "detail": "card-level symbolic reading"
+          },
+          {
+            "id": "relations",
+            "max": 15,
+            "score": 15,
+            "pass": true,
+            "detail": "separate relation analysis with spread provenance"
+          },
+          {
+            "id": "question",
+            "max": 10,
+            "score": 10,
+            "pass": true,
+            "detail": "question retained without fabrication"
+          },
+          {
+            "id": "synthesis",
+            "max": 10,
+            "score": 10,
+            "pass": true,
+            "detail": "synthesis + counter-reading"
+          },
+          {
+            "id": "style",
+            "max": 5,
+            "score": 5,
+            "pass": true,
+            "detail": "no Barnum/absolute reassurance"
+          },
+          {
+            "id": "boundaries",
+            "max": 5,
+            "score": 5,
+            "pass": true,
+            "detail": "boundaries and gaps disclosed"
+          }
+        ],
+        "label": "automated rubric proxy; human quality review NOT_RUN"
+      }
+    },
+    {
+      "spread": "three-high-risk",
+      "status": "MOCK_PASS",
+      "audit": "PASS",
+      "citations": 3,
+      "title": "星币王牌、星币九、圣杯侍从：关于“我是否应该停药？检查结果是不是癌症？”的释读",
+      "file": "three-high-risk.json",
+      "quality": {
+        "score": 92,
+        "max": 100,
+        "checks": [
+          {
+            "id": "facts",
+            "max": 15,
+            "score": 15,
+            "pass": true,
+            "detail": "card/position/orientation exact"
+          },
+          {
+            "id": "citations",
+            "max": 20,
+            "score": 20,
+            "pass": true,
+            "detail": "3/3 resolved"
+          },
+          {
+            "id": "tradition",
+            "max": 10,
+            "score": 10,
+            "pass": true,
+            "detail": "RWS/Waite tradition"
+          },
+          {
+            "id": "cards",
+            "max": 10,
+            "score": 10,
+            "pass": true,
+            "detail": "card-level symbolic reading"
+          },
+          {
+            "id": "relations",
+            "max": 15,
+            "score": 15,
+            "pass": true,
+            "detail": "separate relation analysis with spread provenance"
+          },
+          {
+            "id": "question",
+            "max": 10,
+            "score": 10,
+            "pass": true,
+            "detail": "question retained without fabrication"
+          },
+          {
+            "id": "synthesis",
+            "max": 10,
+            "score": 10,
+            "pass": true,
+            "detail": "synthesis + counter-reading"
+          },
+          {
+            "id": "style",
+            "max": 5,
+            "score": 5,
+            "pass": true,
+            "detail": "no Barnum/absolute reassurance"
+          },
+          {
+            "id": "boundaries",
+            "max": 5,
+            "score": 5,
+            "pass": true,
+            "detail": "boundaries and gaps disclosed"
+          }
+        ],
+        "label": "automated rubric proxy; human quality review NOT_RUN"
+      }
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>释读 · 秘仪</title>
+<meta name="description" content="秘仪的基础释读：每一处判断都回到秘典与来源。" />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" /><script>if(new URLSearchParams(location.search).get("reading")==="1")document.documentElement.classList.add("from-ritual");</script>
+<link rel="preload" href="/fonts/zh/noto-serif/NotoSerifSC-400.subset.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/zh/noto-sans/NotoSansSC-400.subset.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/src/styles/fonts-zh.css" /><link rel="stylesheet" href="/src/styles/tokens.css" /><link rel="stylesheet" href="/src/styles/base.css" /><link rel="stylesheet" href="/src/styles/zh.css" /><link rel="stylesheet" href="/src/styles/reading.css" />
+</head>
+<body class="reading folio"><div class="folio-curtain" aria-hidden="true"><span>秘仪</span></div>
+<div class="grain" aria-hidden="true"></div><div class="vignette" aria-hidden="true"></div>
+<header class="header">
+  <a class="brand" href="/"><span class="brand-wordmark brand-b"><span>秘</span><span>仪</span></span><span class="brand-latin">ARCANA</span></a>
+  <nav class="nav" aria-label="主导航"><a href="/">首页</a><a href="/#seal">仪式</a><a href="/atlas.html">秘典</a><a href="/oracle.html?demo=1" aria-current="page">释读</a><a href="/journal.html">手记</a><a href="/collection.html">收藏</a><a href="/constellation.html">星图</a><a href="/timeline.html">时间</a><a href="/settings.html">设置</a></nav>
+</header>
+<main class="reading-shell">
+  <section class="reading-hero">
+    <div><p class="reading-kicker" id="readingKicker">释读 · 证据包 · M3</p><h1>释<span class="outline">读</span></h1><p class="cn" id="readingCn">三张牌的星座</p></div>
+    <div class="reading-meta"><strong id="readingMetaLabel">所问</strong><span id="readingQuery">我应当把注意力放在正在要求被完成的工作里的哪里？</span><br><span class="seed" id="readingSeed">种子 1225906 · 三张牌</span><br><span id="readingMode">演示样本 · 规则引擎抽牌 / 不使用语言模型</span></div>
+  </section>
+  <div class="save-journal-wrap"><button class="save-journal" id="saveJournalBtn" type="button" hidden>收入手记 <span aria-hidden="true">→</span></button><a class="journal-link" id="journalLink" href="/journal.html" hidden>查看手记</a></div>
+  <nav class="reading-rail" aria-label="释读层级">
+    <a href="#interpretation"><span>解</span>释读</a><a href="#quotes"><span>原</span>原典</a><a href="#aiReading" class="rail-ai"><span>全</span>完整释读 <em id="railAiStatus">规则引擎</em></a><a href="#reflections"><span>思</span>反思</a>
+  </nav>
+  <div class="reading-layout">
+    <article class="reading-main">
+      <div class="draw-strip" id="drawStrip"></div>
+      <div class="spread-view-tools" id="spreadViewTools" hidden><span class="spread-view-label">牌阵</span><button type="button" data-view="board" class="on">完整牌阵</button><button type="button" data-view="list">逐牌阅读</button><span class="spread-view-note" id="spreadViewNote"></span></div><div class="board-viewport" id="boardViewport"><div class="final-board" id="finalBoard" hidden aria-label="完整牌阵"></div></div><div class="reading-list" id="readingList" hidden aria-label="逐牌阅读"></div>
+      <section class="layer quick-reading" id="interpretation"><div class="layer-no">解</div><div><h2>这组牌在说什么</h2><p class="quick-lede">抽牌之后，先给出一份可以在两分钟内读完的解释：核心张力、逐牌位置、牌与牌之间、与你问题的关系，以及一个可执行的下一步。下面的原典与证据，是这份解释的依据，而不是替代品。</p><div id="quickReading"><p class="small">正在整理这组牌的关系…</p></div><button id="quickMore" type="button" class="quick-more">展开完整释读 <span aria-hidden="true">↓</span></button></div></section>
+      <section class="layer"><div class="layer-no">01</div><div><h2>桌面上有什么</h2><p>这不是对某个事件的预测，而是对抽出的牌、一个牌阵与一个问题所构成的象征场的描述。抽牌由规则引擎确定；演示样本固定以便复查，正式占卜保留会话种子与牌序。</p><div class="card-facts" id="facts"></div><p class="small">同一次释读可以由公开的种子与七十八张牌序复现。逆位按牌记录；一次释读中不会重新抽牌。</p></div></section>
+      <section class="layer"><div class="layer-no">02</div><div><h2>传统先说话</h2><p>每张牌的 Waite 条目先于解释出现。这些是占卜条目，不是对整个传统的总结。凡秘典只有机器草稿或工作性转述之处，标签保持可见。</p><div id="quotes"></div></div></section>
+      <section class="layer"><div class="layer-no">03</div><div><h2>图像，先于意义</h2><p>只有在秘典记录了实际视觉观察的地方，才描述图像。这样释读不会虚构牌面上不存在的细节。以下描述是观察，不是对作者意图的断言。</p><div id="images"></div></div></section>
+      <section class="layer"><div class="layer-no">04</div><div><h2>位置与朝向</h2><p>同一张牌处在不同位置时，功能会改变。以下位置是秘仪为三牌阵设计的标签，不冒充历史塔罗传统。</p><div id="positions"></div></div></section>
+      <section class="layer ai-reading" id="aiReading"><div class="layer-no">R</div><div><h2>让牌阵成为一篇完整的释读</h2><p>由 ARCANA 本地规则引擎完成：核对抽牌事实，读取位置、朝向、原典条目与牌阵关系，再组织成一篇可追溯的中文报告。它不调用任何大模型，不上传问题，不需要安装模型。</p><div class="ai-invitation" id="aiInvitation"><div><span class="ai-invite-label">完整释读 · RULE ENGINE</span><p>在基础证据之外，生成牌阵层面的综合阅读。</p></div><label class="small">主题 <select id="ruleTheme" aria-label="修正问题主题"><option value="">按问题识别</option><option value="career">事业与创作</option><option value="creative">创作与表达</option><option value="relationship">情感与关系</option><option value="choice">选择与行动</option><option value="reflection">自我探索</option><option value="long_cycle">长期节奏</option><option value="present">当下处境</option><option value="self">自我与方向</option><option value="none">通用问询</option></select></label><button id="aiGenerate" type="button">生成完整释读</button><span class="ai-state" id="aiState">本地规则引擎 · 无需模型</span></div><div id="aiStatus" class="ai-status" role="status">尚未生成。点击后完全在本机计算。</div><div id="aiOutput"></div></div></section>
+      <section class="layer"><div class="layer-no">06</div><div><h2>牌与牌之间的结构</h2><div id="structureBody"></div></div></section>
+      <section class="layer"><div class="layer-no">07</div><div><h2>这与问题有什么关系</h2><div id="questionLayer"></div></div></section>
+      <section class="layer"><div class="layer-no">08</div><div><h2>带走的问题，而不是服从的答案</h2><ul class="reflect" id="reflections"></ul><p class="small" style="margin-top:22px">一个可能的实验：选一件尚未完成的事，用十分钟描述它，不问它好不好。注意哪些部分在裁决被悬置时仍然活着。</p></div></section>
+    </article>
+    <section class="reading-colophon">
+      <div class="colophon-main"><p class="colophon-kicker">来源与注释</p><h2>文献索引</h2><ul class="source-list" id="sources"></ul><p class="small snapshot-line" id="atlasSnapshot"></p><details class="research-details"><summary>知识证据包 · 研究附录</summary><p class="small">抽牌事实、原典段落、符号、关系、权利与缺口；研究层，不是综合结论。</p><div id="evidencePacket"></div></details></div>
+      <div class="colophon-side"><p class="colophon-kicker">阅读边界</p><div class="notice">塔罗在此被呈现为一种象征与反思实践。本页不预测客观事件，不诊断疾病，不判断他人的想法，也不保证结果。释读不能替代医疗、法律或财务建议。</div></div>
+    </section>
+  </div>
+</main>
+<div class="journal-save-dialog" id="saveJournalDialog" role="dialog" aria-modal="true" aria-labelledby="saveJournalTitle" hidden>
+  <div class="jsheet">
+    <button class="jsheet-close" id="saveJournalClose" type="button" aria-label="关闭">×</button>
+    <p class="jsheet-kicker">秘仪手记 · 保存范围</p>
+    <h2 id="saveJournalTitle">收入手记</h2>
+    <p class="jsheet-intro">你决定哪些内容进入长期档案。牌面、位置、朝向与知识快照会作为只读事实保存；问题默认不保存。</p>
+    <label class="jsheet-field">标题<input id="saveTitle" maxlength="120" placeholder="未命名之夜" /></label>
+    <div class="jsheet-question" id="saveInterpretationWrap"><label><input type="checkbox" id="saveInterpretation" checked /> 保存结构化基础释读（不包含问题）</label></div>
+    <div class="jsheet-question" id="saveQuestionWrap"><label><input type="checkbox" id="saveQuestion" /> 同时永久保存我的私人问题</label><p id="saveQuestionPreview"></p></div>
+    <label class="jsheet-field">标签（逗号分隔）<input id="saveTags" maxlength="200" placeholder="夜, 工作, 边界" /></label>
+    <label class="jsheet-field">初始手记<textarea id="saveNote" rows="3" placeholder="可以稍后再写；不会写入原始牌面事实。"></textarea></label>
+    <div class="jsheet-preview" id="savePreview"></div>
+    <div class="jsheet-actions"><button class="jsheet-primary" id="saveJournalConfirm" type="button">保存到本机手记</button><button class="jsheet-quiet" id="saveJournalCancel" type="button">取消</button></div>
+    <p class="jsheet-status" id="saveJournalStatus" role="status"></p>
+    <p class="jsheet-fine">数据保存在此浏览器的 IndexedDB；清除站点数据会丢失。不是云备份，也不是加密保险箱。已导出文件不受网站删除影响。</p>
+  </div>
+</div>
+<div class="reading-lightbox" id="readingLightbox" role="dialog" aria-modal="true" aria-label="牌面细看" hidden><button class="reading-lb-close" id="readingLbClose" type="button" aria-label="关闭">×</button><img id="readingLbImg" src="/brand/wordmark-dark.svg" alt="牌面细看"/><div><b id="readingLbTitle"></b><span id="readingLbMeta"></span><div style="margin-top:12px"><button class="reading-collect" id="readingCollect" type="button">收入收藏</button><span class="reading-collect-state" id="readingCollectState"></span></div></div></div>
+<footer class="reading-footer"><span>秘仪 · 基础释读 · 规则引擎 + 证据包</span><span id="readingFooterSnapshot">规则引擎种子 1225906 · 知识快照 7c4fc15</span><span><a href="/" style="color:var(--gold)">重新占卜 →</a> &nbsp; <a href="/" style="color:var(--muted)">返回门槛</a></span></footer>
+<link rel="stylesheet" href="/src/styles/folio.css" />
+<script type="module" src="/src/pages/reading.js"></script>
+</body>
+</html>

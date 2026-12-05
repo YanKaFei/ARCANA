@@ -1,0 +1,90 @@
+{
+  "snapshot_id": "atlas-7c4fc15",
+  "atlas_commit": "7c4fc15",
+  "compiler_version": "m3.0.0",
+  "schema_version": "1.0.0",
+  "built_at": "2026-11-29T15:03:47.735Z",
+  "record_count": 1227,
+  "unique_id_count": 1227,
+  "source_count": 152,
+  "work_count": 82,
+  "image_count": 31,
+  "edge_count": 764,
+  "accepted_edges": 582,
+  "proposed_edges": 182,
+  "broken_edges": 0,
+  "broken_links": 23,
+  "tar_sha256": "4dc231b3082b99919dbe6d663809f9750d1409f28bdd9b8c4e58df321c59eef2",
+  "tar_bytes": 3368960,
+  "coverage": {
+    "identity": 78,
+    "image_asset": 78,
+    "waite_part_ii": 22,
+    "waite_part_iii": 78,
+    "chinese_part_iii": 78,
+    "chinese_part_ii": 22,
+    "image_analysis": 3,
+    "book_t": 78,
+    "court_structure": 16,
+    "human_reviewed": 0,
+    "deep_dossier": 5
+  },
+  "rights": {
+    "metadata_only": 538,
+    "public_domain_verified": 513,
+    "open_license_verified": 130,
+    "restricted": 46
+  },
+  "warnings": [
+    {
+      "kind": "missing-frontmatter",
+      "path": "vault/records/ImageAsset/IMG-002{9}_*.md"
+    },
+    {
+      "kind": "unresolved-wikilinks",
+      "count": 23,
+      "examples": [
+        {
+          "from": "CON-0436",
+          "target": "00_西方神秘学总图",
+          "section": "关联"
+        },
+        {
+          "from": "CON-0437",
+          "target": "00_西方神秘学总图",
+          "section": "关联"
+        },
+        {
+          "from": "CON-0438",
+          "target": "00_西方神秘学总图",
+          "section": "关联"
+        },
+        {
+          "from": "CON-0439",
+          "target": "00_西方神秘学总图",
+          "section": "关联"
+        },
+        {
+          "from": "CON-0440",
+          "target": "00_西方神秘学总图",
+          "section": "关联"
+        },
+        {
+          "from": "CON-0441",
+          "target": "00_西方神秘学总图",
+          "section": "关联"
+        },
+        {
+          "from": "CON-0442",
+          "target": "00_西方神秘学总图",
+          "section": "关联"
+        },
+        {
+          "from": "CON-0443",
+          "target": "00_西方神秘学总图",
+          "section": "关联"
+        }
+      ]
+    }
+  ]
+}

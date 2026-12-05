@@ -1,0 +1,40 @@
+{
+  "baseline": "31dcf8c",
+  "tag": "m5-d-symbolic-atlas",
+  "db_version": 3,
+  "relations": true,
+  "comparisons": true,
+  "modes": [
+    "all",
+    "focus",
+    "topic"
+  ],
+  "time_views": [
+    "wheel",
+    "calendar",
+    "timeline"
+  ],
+  "tests": {
+    "migration": "PASS",
+    "relations": "PASS",
+    "relation_delete_undo": "PASS",
+    "backup_relations": "PASS",
+    "performance": "PASS",
+    "webkit": "PASS",
+    "m5b_regression": "PASS",
+    "exact_search": "PASS",
+    "cjk": "PASS",
+    "build": "PASS"
+  },
+  "open": [
+    "real_device",
+    "IME",
+    "screen_reader",
+    "quota",
+    "upgrade_blocked",
+    "multi_tab_concurrency",
+    "human_uat"
+  ],
+  "real_ai": "BLOCKED",
+  "human_uat": "PENDING"
+}

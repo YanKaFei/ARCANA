@@ -1,0 +1,19 @@
+{
+  "normal": {
+    "ok": true,
+    "issues": 0,
+    "counts": {}
+  },
+  "corrupt": {
+    "ok": false,
+    "critical": 0,
+    "warnings": 4,
+    "codes": [
+      "archive-unknown-card",
+      "archive-bad-orientation",
+      "archive-facts-hash",
+      "note-orphan"
+    ]
+  },
+  "note": "read-only; no auto repair"
+}

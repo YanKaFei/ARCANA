@@ -1,0 +1,30 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://arcana.local/schemas/session.schema.json",
+  "title": "Divination Session",
+  "type": "object",
+  "required": ["session_id","created_at","schema_version","deck_id","tradition_id","spread_id","spread_version","draw_mode","reversal_enabled","session_status","draw_order","selected_cards","position_mapping","knowledge_snapshot_id","rule_engine_version","is_specimen"],
+  "properties": {
+    "session_id": {"type": "string"},
+    "created_at": {"type": "string", "format": "date-time"},
+    "schema_version": {"const": "1.0.0"},
+    "deck_id": {"type": "string"},
+    "tradition_id": {"type": "string"},
+    "spread_id": {"type": "string"},
+    "spread_version": {"type": "string"},
+    "user_question": {"type": ["string","null"], "maxLength": 280},
+    "question_category": {"type": ["string","null"]},
+    "draw_mode": {"enum": ["random","manual"]},
+    "reversal_enabled": {"type": "boolean"},
+    "session_status": {"enum": ["created","shuffled","selected","revealed","reading","abandoned"]},
+    "draw_order": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+    "selected_cards": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+    "position_mapping": {"type": "array", "items": {"type": "object"}},
+    "orientation": {"type": "object", "additionalProperties": {"enum": ["upright","reversed"]}},
+    "knowledge_snapshot_id": {"type": "string"},
+    "rule_engine_version": {"type": "string"},
+    "is_specimen": {"type": "boolean"},
+    "completed_at": {"type": ["string","null"]}
+  },
+  "additionalProperties": true
+}

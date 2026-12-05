@@ -1,0 +1,31 @@
+{
+  "claim": {
+    "status": 403,
+    "body": {
+      "status": "CLAIM_POLICY_BLOCKED",
+      "message": "claim evidence policy blocked"
+    }
+  },
+  "forgedClaim": {
+    "status": 403,
+    "body": {
+      "status": "UNKNOWN_CLAIM",
+      "message": "claim evidence policy blocked"
+    }
+  },
+  "noClaim": {
+    "status": 403,
+    "body": {
+      "status": "EVIDENCE_GATE",
+      "message": "evidence gate: one or more cards are below QUOTE_VERIFIED"
+    }
+  },
+  "unknownSnapshot": {
+    "status": 403,
+    "body": {
+      "status": "SNAPSHOT_BLOCKED",
+      "message": "snapshot 8c9f70e is not the approved AI snapshot"
+    }
+  },
+  "real_calls": 0
+}

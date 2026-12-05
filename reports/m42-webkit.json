@@ -1,0 +1,32 @@
+{
+  "home": {
+    "sw": 390,
+    "iw": 390,
+    "title": "秘仪 · 塔罗的注意力仪式",
+    "snapshot": false,
+    "errors": []
+  },
+  "oracle": {
+    "sw": 1280,
+    "iw": 1280,
+    "title": "释读 · 秘仪",
+    "snapshot": true,
+    "model": "开发 Mock 可用",
+    "errors": []
+  },
+  "atlas": {
+    "sw": 1280,
+    "iw": 1280,
+    "title": "秘典 · 秘仪",
+    "snapshot": true,
+    "errors": []
+  },
+  "acceptance": {
+    "sw": 1280,
+    "iw": 1280,
+    "title": "产品验收台 · 秘仪 M4.2",
+    "snapshot": true,
+    "model": "BLOCKED",
+    "errors": []
+  }
+}

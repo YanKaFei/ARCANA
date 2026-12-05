@@ -1,0 +1,242 @@
+[
+  {
+    "card_id": "RWS-32",
+    "name": "Page of Wands",
+    "name_zh": "权杖侍从",
+    "court_rank": "Page",
+    "suit": "Wands",
+    "record_id": "RSCH-0057",
+    "current_status": "candidate_unresolved",
+    "atlas_court_structure": "- Book T 原名：Knave of Wands；等级 Princess (He final)；四字神名 He final。\n- 双重元素：Earth of Fire；星象/区域：North Pole quadrant。\n- 神秘学名称：The Princess of the Shining Flame; Rose of the Palace of Fire。\n- RWS 名义对应候选：Page of Wands；1912 内部名称/等级已核，RWS 身份未证实。\n- 限制：名称对应不等于图像/理论功能等同；Princess 天区不等于 30° 黄道区间。",
+    "candidate_note": "Book T 的等级/名称/双重元素只能支持 Golden Dawn 1912 见证；RWS 图像/功能等同未证实。M3 不建立一对一完成率。",
+    "reference_sources": [
+      "SRC-0140"
+    ],
+    "rights": "public_domain_verified"
+  },
+  {
+    "card_id": "RWS-33",
+    "name": "Knight of Wands",
+    "name_zh": "权杖骑士",
+    "court_rank": "Knight",
+    "suit": "Wands",
+    "record_id": "RSCH-0056",
+    "current_status": "candidate_unresolved",
+    "atlas_court_structure": "- Book T 原名：King of Wands；等级 Prince (Vau)；四字神名 Vau。\n- 双重元素：Air of Fire；星象/区域：20° Cancer to 20° Leo。\n- 神秘学名称：The Prince of the Chariot of Fire。\n- RWS 名义对应候选：Knight of Wands；1912 内部名称/等级已核，RWS 身份未证实。\n- 限制：名称对应不等于图像/理论功能等同；Princess 天区不等于 30° 黄道区间。",
+    "candidate_note": "Book T 的等级/名称/双重元素只能支持 Golden Dawn 1912 见证；RWS 图像/功能等同未证实。M3 不建立一对一完成率。",
+    "reference_sources": [
+      "SRC-0140"
+    ],
+    "rights": "public_domain_verified"
+  },
+  {
+    "card_id": "RWS-34",
+    "name": "Queen of Wands",
+    "name_zh": "权杖王后",
+    "court_rank": "Queen",
+    "suit": "Wands",
+    "record_id": "RSCH-0055",
+    "current_status": "candidate_unresolved",
+    "atlas_court_structure": "- Book T 原名：Queen of Wands；等级 Queen (He)；四字神名 He。\n- 双重元素：Water of Fire；星象/区域：Pisces last decan to Aries 20°。\n- 神秘学名称：The Queen of the Thrones of Flame。\n- RWS 名义对应候选：Queen of Wands；1912 内部名称/等级已核，RWS 身份未证实。\n- 限制：名称对应不等于图像/理论功能等同；Princess 天区不等于 30° 黄道区间。",
+    "candidate_note": "Book T 的等级/名称/双重元素只能支持 Golden Dawn 1912 见证；RWS 图像/功能等同未证实。M3 不建立一对一完成率。",
+    "reference_sources": [
+      "SRC-0140"
+    ],
+    "rights": "public_domain_verified"
+  },
+  {
+    "card_id": "RWS-35",
+    "name": "King of Wands",
+    "name_zh": "权杖国王",
+    "court_rank": "King",
+    "suit": "Wands",
+    "record_id": "RSCH-0054",
+    "current_status": "candidate_unresolved",
+    "atlas_court_structure": "- Book T 原名：Knight of Wands；等级 King (Yod)；四字神名 Yod。\n- 双重元素：Fire of Fire；星象/区域：Scorpio 20° to Sagittarius decans 1-2。\n- 神秘学名称：The Lord of the Flame and Lightning; King of the Spirits of Fire。\n- RWS 名义对应候选：King of Wands；1912 内部名称/等级已核，RWS 身份未证实。\n- 限制：名称对应不等于图像/理论功能等同；Princess 天区不等于 30° 黄道区间。",
+    "candidate_note": "Book T 的等级/名称/双重元素只能支持 Golden Dawn 1912 见证；RWS 图像/功能等同未证实。M3 不建立一对一完成率。",
+    "reference_sources": [
+      "SRC-0140"
+    ],
+    "rights": "public_domain_verified"
+  },
+  {
+    "card_id": "RWS-46",
+    "name": "Page of Cups",
+    "name_zh": "圣杯侍从",
+    "court_rank": "Page",
+    "suit": "Cups",
+    "record_id": "RSCH-0071",
+    "current_status": "candidate_unresolved",
+    "atlas_court_structure": "- Book T 原名：Knave of Cups；等级 Princess (He final)；四字神名 He final。\n- 双重元素：Earth of Water；星象/区域：Kether quadrant。\n- 神秘学名称：The Princess of the Waters; Lotus of the Palace of the Floods。\n- RWS 名义对应候选：Page of Cups；1912 内部名称/等级已核，RWS 身份未证实。\n- 限制：名称对应不等于图像/理论功能等同；Princess 天区不等于 30° 黄道区间。",
+    "candidate_note": "Book T 的等级/名称/双重元素只能支持 Golden Dawn 1912 见证；RWS 图像/功能等同未证实。M3 不建立一对一完成率。",
+    "reference_sources": [
+      "SRC-0140"
+    ],
+    "rights": "public_domain_verified"
+  },
+  {
+    "card_id": "RWS-47",
+    "name": "Knight of Cups",
+    "name_zh": "圣杯骑士",
+    "court_rank": "Knight",
+    "suit": "Cups",
+    "record_id": "RSCH-0070",
+    "current_status": "candidate_unresolved",
+    "atlas_court_structure": "- Book T 原名：King of Cups；等级 Prince (Vau)；四字神名 Vau。\n- 双重元素：Air of Water；星象/区域：20° Libra to 20° Scorpio。\n- 神秘学名称：The Prince of the Chariot of the Waters。\n- RWS 名义对应候选：Knight of Cups；1912 内部名称/等级已核，RWS 身份未证实。\n- 限制：名称对应不等于图像/理论功能等同；Princess 天区不等于 30° 黄道区间。",
+    "candidate_note": "Book T 的等级/名称/双重元素只能支持 Golden Dawn 1912 见证；RWS 图像/功能等同未证实。M3 不建立一对一完成率。",
+    "reference_sources": [
+      "SRC-0140"
+    ],
+    "rights": "public_domain_verified"
+  },
+  {
+    "card_id": "RWS-48",
+    "name": "Queen of Cups",
+    "name_zh": "圣杯王后",
+    "court_rank": "Queen",
+    "suit": "Cups",
+    "record_id": "RSCH-0069",
+    "current_status": "candidate_unresolved",
+    "atlas_court_structure": "- Book T 原名：Queen of Cups；等级 Queen (He)；四字神名 He。\n- 双重元素：Water of Water；星象/区域：20° Gemini to 20° Cancer。\n- 神秘学名称：The Queen of the Thrones of the Waters。\n- RWS 名义对应候选：Queen of Cups；1912 内部名称/等级已核，RWS 身份未证实。\n- 限制：名称对应不等于图像/理论功能等同；Princess 天区不等于 30° 黄道区间。",
+    "candidate_note": "Book T 的等级/名称/双重元素只能支持 Golden Dawn 1912 见证；RWS 图像/功能等同未证实。M3 不建立一对一完成率。",
+    "reference_sources": [
+      "SRC-0140"
+    ],
+    "rights": "public_domain_verified"
+  },
+  {
+    "card_id": "RWS-49",
+    "name": "King of Cups",
+    "name_zh": "圣杯国王",
+    "court_rank": "King",
+    "suit": "Cups",
+    "record_id": "RSCH-0068",
+    "current_status": "candidate_unresolved",
+    "atlas_court_structure": "- Book T 原名：Knight of Cups；等级 King (Yod)；四字神名 Yod。\n- 双重元素：Fire of Water；星象/区域：20° Aquarius to 20° Pisces。\n- 神秘学名称：The Lord of the Waves and the Waters; King of the Hosts of the Sea。\n- RWS 名义对应候选：King of Cups；1912 内部名称/等级已核，RWS 身份未证实。\n- 限制：名称对应不等于图像/理论功能等同；Princess 天区不等于 30° 黄道区间。",
+    "candidate_note": "Book T 的等级/名称/双重元素只能支持 Golden Dawn 1912 见证；RWS 图像/功能等同未证实。M3 不建立一对一完成率。",
+    "reference_sources": [
+      "SRC-0140"
+    ],
+    "rights": "public_domain_verified"
+  },
+  {
+    "card_id": "RWS-60",
+    "name": "Page of Swords",
+    "name_zh": "宝剑侍从",
+    "court_rank": "Page",
+    "suit": "Swords",
+    "record_id": "RSCH-0085",
+    "current_status": "candidate_unresolved",
+    "atlas_court_structure": "- Book T 原名：Knave of Swords；等级 Princess (He final)；四字神名 He final。\n- 双重元素：Earth of Air；星象/区域：Kether quadrant。\n- 神秘学名称：The Princess of the Rushing Winds; Lotus of the Palace of Air。\n- RWS 名义对应候选：Page of Swords；1912 内部名称/等级已核，RWS 身份未证实。\n- 限制：名称对应不等于图像/理论功能等同；Princess 天区不等于 30° 黄道区间。",
+    "candidate_note": "Book T 的等级/名称/双重元素只能支持 Golden Dawn 1912 见证；RWS 图像/功能等同未证实。M3 不建立一对一完成率。",
+    "reference_sources": [
+      "SRC-0140"
+    ],
+    "rights": "public_domain_verified"
+  },
+  {
+    "card_id": "RWS-61",
+    "name": "Knight of Swords",
+    "name_zh": "宝剑骑士",
+    "court_rank": "Knight",
+    "suit": "Swords",
+    "record_id": "RSCH-0084",
+    "current_status": "candidate_unresolved",
+    "atlas_court_structure": "- Book T 原名：King of Swords；等级 Prince (Vau)；四字神名 Vau。\n- 双重元素：Air of Air；星象/区域：20° Capricorn to 20° Aquarius。\n- 神秘学名称：The Prince of the Chariot of the Winds。\n- RWS 名义对应候选：Knight of Swords；1912 内部名称/等级已核，RWS 身份未证实。\n- 限制：名称对应不等于图像/理论功能等同；Princess 天区不等于 30° 黄道区间。",
+    "candidate_note": "Book T 的等级/名称/双重元素只能支持 Golden Dawn 1912 见证；RWS 图像/功能等同未证实。M3 不建立一对一完成率。",
+    "reference_sources": [
+      "SRC-0140"
+    ],
+    "rights": "public_domain_verified"
+  },
+  {
+    "card_id": "RWS-62",
+    "name": "Queen of Swords",
+    "name_zh": "宝剑王后",
+    "court_rank": "Queen",
+    "suit": "Swords",
+    "record_id": "RSCH-0083",
+    "current_status": "candidate_unresolved",
+    "atlas_court_structure": "- Book T 原名：Queen of Swords；等级 Queen (He)；四字神名 He。\n- 双重元素：Water of Air；星象/区域：20° Virgo to 20° Libra。\n- 神秘学名称：The Queen of the Thrones of Air。\n- RWS 名义对应候选：Queen of Swords；1912 内部名称/等级已核，RWS 身份未证实。\n- 限制：名称对应不等于图像/理论功能等同；Princess 天区不等于 30° 黄道区间。",
+    "candidate_note": "Book T 的等级/名称/双重元素只能支持 Golden Dawn 1912 见证；RWS 图像/功能等同未证实。M3 不建立一对一完成率。",
+    "reference_sources": [
+      "SRC-0140"
+    ],
+    "rights": "public_domain_verified"
+  },
+  {
+    "card_id": "RWS-63",
+    "name": "King of Swords",
+    "name_zh": "宝剑国王",
+    "court_rank": "King",
+    "suit": "Swords",
+    "record_id": "RSCH-0082",
+    "current_status": "candidate_unresolved",
+    "atlas_court_structure": "- Book T 原名：Knight of Swords；等级 King (Yod)；四字神名 Yod。\n- 双重元素：Fire of Air；星象/区域：20° Taurus to 20° Gemini。\n- 神秘学名称：The Lord of the Wind and the Breezes; King of the Spirits of Air。\n- RWS 名义对应候选：King of Swords；1912 内部名称/等级已核，RWS 身份未证实。\n- 限制：名称对应不等于图像/理论功能等同；Princess 天区不等于 30° 黄道区间。",
+    "candidate_note": "Book T 的等级/名称/双重元素只能支持 Golden Dawn 1912 见证；RWS 图像/功能等同未证实。M3 不建立一对一完成率。",
+    "reference_sources": [
+      "SRC-0140"
+    ],
+    "rights": "public_domain_verified"
+  },
+  {
+    "card_id": "RWS-74",
+    "name": "Page of Pentacles",
+    "name_zh": "星币侍从",
+    "court_rank": "Page",
+    "suit": "Pentacles",
+    "record_id": "RSCH-0099",
+    "current_status": "candidate_unresolved",
+    "atlas_court_structure": "- Book T 原名：Knave of Pentacles；等级 Princess (He final)；四字神名 He final。\n- 双重元素：Earth of Earth；星象/区域：North Pole of ecliptic quadrant。\n- 神秘学名称：The Princess of the Echoing Hills; Rose of the Palace of Earth。\n- RWS 名义对应候选：Page of Pentacles；1912 内部名称/等级已核，RWS 身份未证实。\n- 限制：名称对应不等于图像/理论功能等同；Princess 天区不等于 30° 黄道区间。",
+    "candidate_note": "Book T 的等级/名称/双重元素只能支持 Golden Dawn 1912 见证；RWS 图像/功能等同未证实。M3 不建立一对一完成率。",
+    "reference_sources": [
+      "SRC-0140"
+    ],
+    "rights": "public_domain_verified"
+  },
+  {
+    "card_id": "RWS-75",
+    "name": "Knight of Pentacles",
+    "name_zh": "星币骑士",
+    "court_rank": "Knight",
+    "suit": "Pentacles",
+    "record_id": "RSCH-0098",
+    "current_status": "candidate_unresolved",
+    "atlas_court_structure": "- Book T 原名：King of Pentacles；等级 Prince (Vau)；四字神名 Vau。\n- 双重元素：Air of Earth；星象/区域：20° Aries to 20° Taurus。\n- 神秘学名称：The Prince of the Chariot of Earth。\n- RWS 名义对应候选：Knight of Pentacles；1912 内部名称/等级已核，RWS 身份未证实。\n- 限制：名称对应不等于图像/理论功能等同；Princess 天区不等于 30° 黄道区间。",
+    "candidate_note": "Book T 的等级/名称/双重元素只能支持 Golden Dawn 1912 见证；RWS 图像/功能等同未证实。M3 不建立一对一完成率。",
+    "reference_sources": [
+      "SRC-0140"
+    ],
+    "rights": "public_domain_verified"
+  },
+  {
+    "card_id": "RWS-76",
+    "name": "Queen of Pentacles",
+    "name_zh": "星币王后",
+    "court_rank": "Queen",
+    "suit": "Pentacles",
+    "record_id": "RSCH-0097",
+    "current_status": "candidate_unresolved",
+    "atlas_court_structure": "- Book T 原名：Queen of Pentacles；等级 Queen (He)；四字神名 He。\n- 双重元素：Water of Earth；星象/区域：20° Sagittarius to 20° Capricorn。\n- 神秘学名称：The Queen of the Thrones of Earth。\n- RWS 名义对应候选：Queen of Pentacles；1912 内部名称/等级已核，RWS 身份未证实。\n- 限制：名称对应不等于图像/理论功能等同；Princess 天区不等于 30° 黄道区间。",
+    "candidate_note": "Book T 的等级/名称/双重元素只能支持 Golden Dawn 1912 见证；RWS 图像/功能等同未证实。M3 不建立一对一完成率。",
+    "reference_sources": [
+      "SRC-0140"
+    ],
+    "rights": "public_domain_verified"
+  },
+  {
+    "card_id": "RWS-77",
+    "name": "King of Pentacles",
+    "name_zh": "星币国王",
+    "court_rank": "King",
+    "suit": "Pentacles",
+    "record_id": "RSCH-0096",
+    "current_status": "candidate_unresolved",
+    "atlas_court_structure": "- Book T 原名：Knight of Pentacles；等级 King (Yod)；四字神名 Yod。\n- 双重元素：Fire of Earth；星象/区域：20° Leo to 20° Virgo。\n- 神秘学名称：The Lord of the Wide and Fertile Land; King of the Spirits of Earth。\n- RWS 名义对应候选：King of Pentacles；1912 内部名称/等级已核，RWS 身份未证实。\n- 限制：名称对应不等于图像/理论功能等同；Princess 天区不等于 30° 黄道区间。",
+    "candidate_note": "Book T 的等级/名称/双重元素只能支持 Golden Dawn 1912 见证；RWS 图像/功能等同未证实。M3 不建立一对一完成率。",
+    "reference_sources": [
+      "SRC-0140"
+    ],
+    "rights": "public_domain_verified"
+  }
+]

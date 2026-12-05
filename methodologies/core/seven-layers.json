@@ -1,0 +1,13 @@
+{
+  "version": "1.0.0",
+  "name": "ARCANA Seven-Layer Reading Protocol",
+  "layers": [
+    {"id":"facts","order":1,"name_zh":"占卜事实","definition":"识别真实卡牌、牌阵位置、正逆位、牌组、传统与抽牌顺序。","evidence":"M2 session / evidence packet","rule":"不得改动抽牌事实。"},
+    {"id":"tradition","order":2,"name_zh":"传统语义","definition":"从当前知识快照检索对应原典、传统牌义与解释，并保留来源与翻译状态。","evidence":"Waite Part III / Book T / Atlas records","rule":"machine_draft 不得冒充人工审校。"},
+    {"id":"image_symbol","order":3,"name_zh":"图像与象征","definition":"仅依据已记录的人工图像观察、文献与可靠研究分析象征。","evidence":"image_analysis OBSERVED; Symbol/Concept","rule":"不得自动生成图像描述冒充考证。"},
+    {"id":"position","order":4,"name_zh":"位置语义","definition":"分析同一张牌进入特定牌阵位置后产生的解释差异。","evidence":"spread position function / relations","rule":"牌阵位置语义不等于历史牌义。"},
+    {"id":"relations","order":5,"name_zh":"关系结构","definition":"分析牌与牌之间的对照、重复、递进、矛盾、转折与牌阵关系。","evidence":"spread relations; suit/rank/arcana; accepted / derived edges","rule":"AI 提出的解释性关联必须标记为假设。"},
+    {"id":"question","order":6,"name_zh":"问题关联","definition":"结合用户实际表达的问题，形成克制的解释假设与可替代解释。","evidence":"question analysis; card evidence","rule":"不得编造用户经历或作确定预测。"},
+    {"id":"synthesis","order":7,"name_zh":"综合释读","definition":"将前六层组织为有思想深度、艺术品质与反思价值的报告。","evidence":"all prior layers","rule":"综合必须保留矛盾、不确定性与解释边界。"}
+  ]
+}

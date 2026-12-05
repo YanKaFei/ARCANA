@@ -1,0 +1,29 @@
+{
+  "present": 78,
+  "empty": 0,
+  "diff_7c_vs_beef": 0,
+  "sample": [
+    {
+      "card_id": "RWS-00",
+      "book_t": {
+        "present": true,
+        "text": "- 22 Keys: 0 The Foolish Man / The Spirit of Air; letter Aleph; Air.\n- 体系：Golden Dawn 1912 文本；只支持该见证。"
+      }
+    },
+    {
+      "card_id": "RWS-01",
+      "book_t": {
+        "present": true,
+        "text": "- 1 The Magician / The Magus of Power；Mercury（Book T 22 Keys 的直接对应）。Air 是 0 Fool 的对应，不是 Magician 的直接对应。\n- 黄金黎明体系；不推广为所有塔罗。"
+      }
+    },
+    {
+      "card_id": "RWS-02",
+      "book_t": {
+        "present": true,
+        "text": "- 22 Keys: The High Priestess The Priestess of the Silver Star g Moon"
+      }
+    }
+  ],
+  "explanation": "M5-F-CLOSE 的 Book T=0 检查读取了 book_t.quote（不存在），实际编译字段为 book_t.text；当前两快照均有 78 条非空 Book T 摘录，差异是字段访问错误，不是数据丢失。"
+}

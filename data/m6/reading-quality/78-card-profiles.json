@@ -1,0 +1,2038 @@
+{
+  "count": 78,
+  "major": 22,
+  "minor": 56,
+  "profiles": [
+    {
+      "card_id": "RWS-00",
+      "name_zh": "愚者",
+      "arcana": "major",
+      "tradition": "RWS / Waite 1910/1922",
+      "core": "愚蠢、躁狂、挥霍、醉酒、谵妄、狂乱、泄露/暴露",
+      "upright": "愚蠢、躁狂、挥霍、醉酒、谵妄、狂乱、泄露/暴露。",
+      "reversed": "疏忽、缺席、分散、粗心、冷漠、虚无、虚荣。",
+      "contradiction": "正位与逆位并置时，愚者的张力在于“愚蠢、躁狂、挥霍、醉酒、谵妄、狂乱、泄露/暴露”是否被推进、内化或过度。",
+      "situations": "适合阅读大阿尔卡那主题中的具体处境；不适用于确定性预测。",
+      "action": "把愚者当作观察条件，而不是命令。",
+      "emotion": "情感层：大阿尔卡那的体验需要被命名，而不是被判决。",
+      "career": "工作/创作层：大阿尔卡那的条件与代价需要被说明。",
+      "relationship": "关系层：只讨论提问者可见的参与方式，不读心。",
+      "reflection": "如果愚者不是答案，它要求你保留哪一个问题？",
+      "misreading": "把单张牌当作事件保证，或把逆位等同于坏事。",
+      "evidence": {
+        "record_id": "RSCH-0029",
+        "source_ids": [
+          "SRC-0108"
+        ],
+        "rights": "public_domain_verified",
+        "translation_status": "machine_draft",
+        "book_t": true
+      }
+    },
+    {
+      "card_id": "RWS-01",
+      "name_zh": "魔术师",
+      "arcana": "major",
+      "tradition": "RWS / Waite 1910/1922",
+      "core": "技巧、外交、机敏、精细",
+      "upright": "技巧、外交、机敏、精细；疾病、痛苦、损失、灾难、敌人的陷阱；自信、意志；若问卜者为男性，则指其本人。",
+      "reversed": "医师、术士、精神疾病、失宠/耻辱、不安。",
+      "contradiction": "正位与逆位并置时，魔术师的张力在于“技巧、外交、机敏、精细”是否被推进、内化或过度。",
+      "situations": "适合阅读大阿尔卡那主题中的具体处境；不适用于确定性预测。",
+      "action": "把魔术师当作观察条件，而不是命令。",
+      "emotion": "情感层：大阿尔卡那的体验需要被命名，而不是被判决。",
+      "career": "工作/创作层：大阿尔卡那的条件与代价需要被说明。",
+      "relationship": "关系层：只讨论提问者可见的参与方式，不读心。",
+      "reflection": "如果魔术师不是答案，它要求你保留哪一个问题？",
+      "misreading": "把单张牌当作事件保证，或把逆位等同于坏事。",
+      "evidence": {
+        "record_id": "RSCH-0034",
+        "source_ids": [
+          "SRC-0108"
+        ],
+        "rights": "public_domain_verified",
+        "translation_status": "machine_draft",
+        "book_t": true
+      }
+    },
+    {
+      "card_id": "RWS-02",
+      "name_zh": "女祭司",
+      "arcana": "major",
+      "tradition": "RWS / Waite 1910/1922",
+      "core": "秘密、奥秘、尚未揭示的未来",
+      "upright": "秘密、奥秘、尚未揭示的未来；若问卜者为男性，指其感兴趣的女性；若为女性，指其本人；沉默、坚持；奥秘、智慧、科学。",
+      "reversed": "激情、道德或肉体上的热烈、自负、表面知识。",
+      "contradiction": "正位与逆位并置时，女祭司的张力在于“秘密、奥秘、尚未揭示的未来”是否被推进、内化或过度。",
+      "situations": "适合阅读大阿尔卡那主题中的具体处境；不适用于确定性预测。",
+      "action": "把女祭司当作观察条件，而不是命令。",
+      "emotion": "情感层：大阿尔卡那的体验需要被命名，而不是被判决。",
+      "career": "工作/创作层：大阿尔卡那的条件与代价需要被说明。",
+      "relationship": "关系层：只讨论提问者可见的参与方式，不读心。",
+      "reflection": "如果女祭司不是答案，它要求你保留哪一个问题？",
+      "misreading": "把单张牌当作事件保证，或把逆位等同于坏事。",
+      "evidence": {
+        "record_id": "RSCH-0035",
+        "source_ids": [
+          "SRC-0108"
+        ],
+        "rights": "public_domain_verified",
+        "translation_status": "machine_draft",
+        "book_t": true
+      }
+    },
+    {
+      "card_id": "RWS-03",
+      "name_zh": "皇后",
+      "arcana": "major",
+      "tradition": "RWS / Waite 1910/1922",
+      "core": "丰饶、行动、开创、长寿",
+      "upright": "丰饶、行动、开创、长寿；未知者、隐秘之事；也有困难、怀疑、无知。",
+      "reversed": "光明、真理、复杂之事的解开、公众欢庆；另有一种读法作犹豫不决。",
+      "contradiction": "正位与逆位并置时，皇后的张力在于“丰饶、行动、开创、长寿”是否被推进、内化或过度。",
+      "situations": "适合阅读大阿尔卡那主题中的具体处境；不适用于确定性预测。",
+      "action": "把皇后当作观察条件，而不是命令。",
+      "emotion": "情感层：大阿尔卡那的体验需要被命名，而不是被判决。",
+      "career": "工作/创作层：大阿尔卡那的条件与代价需要被说明。",
+      "relationship": "关系层：只讨论提问者可见的参与方式，不读心。",
+      "reflection": "如果皇后不是答案，它要求你保留哪一个问题？",
+      "misreading": "把单张牌当作事件保证，或把逆位等同于坏事。",
+      "evidence": {
+        "record_id": "RSCH-0036",
+        "source_ids": [
+          "SRC-0108"
+        ],
+        "rights": "public_domain_verified",
+        "translation_status": "machine_draft",
+        "book_t": true
+      }
+    },
+    {
+      "card_id": "RWS-04",
+      "name_zh": "皇帝",
+      "arcana": "major",
+      "tradition": "RWS / Waite 1910/1922",
+      "core": "稳定、权力、保护、实现",
+      "upright": "稳定、权力、保护、实现；一位大人物；援助、理性、确信；也有权威与意志。",
+      "reversed": "仁慈、同情、信誉；也有敌人的混乱、阻碍、不成熟。",
+      "contradiction": "正位与逆位并置时，皇帝的张力在于“稳定、权力、保护、实现”是否被推进、内化或过度。",
+      "situations": "适合阅读大阿尔卡那主题中的具体处境；不适用于确定性预测。",
+      "action": "把皇帝当作观察条件，而不是命令。",
+      "emotion": "情感层：大阿尔卡那的体验需要被命名，而不是被判决。",
+      "career": "工作/创作层：大阿尔卡那的条件与代价需要被说明。",
+      "relationship": "关系层：只讨论提问者可见的参与方式，不读心。",
+      "reflection": "如果皇帝不是答案，它要求你保留哪一个问题？",
+      "misreading": "把单张牌当作事件保证，或把逆位等同于坏事。",
+      "evidence": {
+        "record_id": "RSCH-0037",
+        "source_ids": [
+          "SRC-0108"
+        ],
+        "rights": "public_domain_verified",
+        "translation_status": "machine_draft",
+        "book_t": true
+      }
+    },
+    {
+      "card_id": "RWS-05",
+      "name_zh": "教皇",
+      "arcana": "major",
+      "tradition": "RWS / Waite 1910/1922",
+      "core": "婚姻、结盟、囚禁、奴役",
+      "upright": "婚姻、结盟、囚禁、奴役；另一种说法是仁慈与善良；灵感；问卜者所求助的人。",
+      "reversed": "社会、良好理解、和睦、过分仁慈、软弱。",
+      "contradiction": "正位与逆位并置时，教皇的张力在于“婚姻、结盟、囚禁、奴役”是否被推进、内化或过度。",
+      "situations": "适合阅读大阿尔卡那主题中的具体处境；不适用于确定性预测。",
+      "action": "把教皇当作观察条件，而不是命令。",
+      "emotion": "情感层：大阿尔卡那的体验需要被命名，而不是被判决。",
+      "career": "工作/创作层：大阿尔卡那的条件与代价需要被说明。",
+      "relationship": "关系层：只讨论提问者可见的参与方式，不读心。",
+      "reflection": "如果教皇不是答案，它要求你保留哪一个问题？",
+      "misreading": "把单张牌当作事件保证，或把逆位等同于坏事。",
+      "evidence": {
+        "record_id": "RSCH-0038",
+        "source_ids": [
+          "SRC-0108"
+        ],
+        "rights": "public_domain_verified",
+        "translation_status": "machine_draft",
+        "book_t": true
+      }
+    },
+    {
+      "card_id": "RWS-06",
+      "name_zh": "恋人",
+      "arcana": "major",
+      "tradition": "RWS / Waite 1910/1922",
+      "core": "吸引、爱、美、克服试炼",
+      "upright": "吸引、爱、美、克服试炼。",
+      "reversed": "失败、愚蠢的计划。另一种说法是婚姻受挫以及各种对立。",
+      "contradiction": "正位与逆位并置时，恋人的张力在于“吸引、爱、美、克服试炼”是否被推进、内化或过度。",
+      "situations": "适合阅读大阿尔卡那主题中的具体处境；不适用于确定性预测。",
+      "action": "把恋人当作观察条件，而不是命令。",
+      "emotion": "情感层：大阿尔卡那的体验需要被命名，而不是被判决。",
+      "career": "工作/创作层：大阿尔卡那的条件与代价需要被说明。",
+      "relationship": "关系层：只讨论提问者可见的参与方式，不读心。",
+      "reflection": "如果恋人不是答案，它要求你保留哪一个问题？",
+      "misreading": "把单张牌当作事件保证，或把逆位等同于坏事。",
+      "evidence": {
+        "record_id": "RSCH-0039",
+        "source_ids": [
+          "SRC-0108"
+        ],
+        "rights": "public_domain_verified",
+        "translation_status": "machine_draft",
+        "book_t": true
+      }
+    },
+    {
+      "card_id": "RWS-07",
+      "name_zh": "战车",
+      "arcana": "major",
+      "tradition": "RWS / Waite 1910/1922",
+      "core": "援助、天命/眷顾",
+      "upright": "援助、天命/眷顾；也有战争、胜利、僭越、复仇、麻烦。",
+      "reversed": "暴乱、争吵、争辩、诉讼、失败。",
+      "contradiction": "正位与逆位并置时，战车的张力在于“援助、天命/眷顾”是否被推进、内化或过度。",
+      "situations": "适合阅读大阿尔卡那主题中的具体处境；不适用于确定性预测。",
+      "action": "把战车当作观察条件，而不是命令。",
+      "emotion": "情感层：大阿尔卡那的体验需要被命名，而不是被判决。",
+      "career": "工作/创作层：大阿尔卡那的条件与代价需要被说明。",
+      "relationship": "关系层：只讨论提问者可见的参与方式，不读心。",
+      "reflection": "如果战车不是答案，它要求你保留哪一个问题？",
+      "misreading": "把单张牌当作事件保证，或把逆位等同于坏事。",
+      "evidence": {
+        "record_id": "RSCH-0040",
+        "source_ids": [
+          "SRC-0108"
+        ],
+        "rights": "public_domain_verified",
+        "translation_status": "machine_draft",
+        "book_t": true
+      }
+    },
+    {
+      "card_id": "RWS-08",
+      "name_zh": "力量",
+      "arcana": "major",
+      "tradition": "RWS / Waite 1910/1922",
+      "core": "力量、能量、行动、勇气、宽宏",
+      "upright": "力量、能量、行动、勇气、宽宏；也有完全的成功与荣誉。",
+      "reversed": "专制、滥用权力、软弱、不和，有时甚至失宠/耻辱。",
+      "contradiction": "正位与逆位并置时，力量的张力在于“力量、能量、行动、勇气、宽宏”是否被推进、内化或过度。",
+      "situations": "适合阅读大阿尔卡那主题中的具体处境；不适用于确定性预测。",
+      "action": "把力量当作观察条件，而不是命令。",
+      "emotion": "情感层：大阿尔卡那的体验需要被命名，而不是被判决。",
+      "career": "工作/创作层：大阿尔卡那的条件与代价需要被说明。",
+      "relationship": "关系层：只讨论提问者可见的参与方式，不读心。",
+      "reflection": "如果力量不是答案，它要求你保留哪一个问题？",
+      "misreading": "把单张牌当作事件保证，或把逆位等同于坏事。",
+      "evidence": {
+        "record_id": "RSCH-0041",
+        "source_ids": [
+          "SRC-0108"
+        ],
+        "rights": "public_domain_verified",
+        "translation_status": "machine_draft",
+        "book_t": true
+      }
+    },
+    {
+      "card_id": "RWS-09",
+      "name_zh": "隐者",
+      "arcana": "major",
+      "tradition": "RWS / Waite 1910/1922",
+      "core": "审慎、谨慎",
+      "upright": "审慎、谨慎；也尤其指叛变、伪装、欺诈、腐败。",
+      "reversed": "隐瞒、伪装、权谋、恐惧、无理由的谨慎。",
+      "contradiction": "正位与逆位并置时，隐者的张力在于“审慎、谨慎”是否被推进、内化或过度。",
+      "situations": "适合阅读大阿尔卡那主题中的具体处境；不适用于确定性预测。",
+      "action": "把隐者当作观察条件，而不是命令。",
+      "emotion": "情感层：大阿尔卡那的体验需要被命名，而不是被判决。",
+      "career": "工作/创作层：大阿尔卡那的条件与代价需要被说明。",
+      "relationship": "关系层：只讨论提问者可见的参与方式，不读心。",
+      "reflection": "如果隐者不是答案，它要求你保留哪一个问题？",
+      "misreading": "把单张牌当作事件保证，或把逆位等同于坏事。",
+      "evidence": {
+        "record_id": "RSCH-0042",
+        "source_ids": [
+          "SRC-0108"
+        ],
+        "rights": "public_domain_verified",
+        "translation_status": "machine_draft",
+        "book_t": true
+      }
+    },
+    {
+      "card_id": "RWS-10",
+      "name_zh": "命运之轮",
+      "arcana": "major",
+      "tradition": "RWS / Waite 1910/1922",
+      "core": "命运、机运、成功、提升、幸运、幸福",
+      "upright": "命运、机运、成功、提升、幸运、幸福。",
+      "reversed": "增加、丰盛、过剩。",
+      "contradiction": "正位与逆位并置时，命运之轮的张力在于“命运、机运、成功、提升、幸运、幸福”是否被推进、内化或过度。",
+      "situations": "适合阅读大阿尔卡那主题中的具体处境；不适用于确定性预测。",
+      "action": "把命运之轮当作观察条件，而不是命令。",
+      "emotion": "情感层：大阿尔卡那的体验需要被命名，而不是被判决。",
+      "career": "工作/创作层：大阿尔卡那的条件与代价需要被说明。",
+      "relationship": "关系层：只讨论提问者可见的参与方式，不读心。",
+      "reflection": "如果命运之轮不是答案，它要求你保留哪一个问题？",
+      "misreading": "把单张牌当作事件保证，或把逆位等同于坏事。",
+      "evidence": {
+        "record_id": "RSCH-0043",
+        "source_ids": [
+          "SRC-0108"
+        ],
+        "rights": "public_domain_verified",
+        "translation_status": "machine_draft",
+        "book_t": true
+      }
+    },
+    {
+      "card_id": "RWS-11",
+      "name_zh": "正义",
+      "arcana": "major",
+      "tradition": "RWS / Waite 1910/1922",
+      "core": "公平、正当、正直、执行力",
+      "upright": "公平、正当、正直、执行力；法律上应得一方获胜。",
+      "reversed": "法律各部门、法律纠纷、偏执、偏见、过分严厉。",
+      "contradiction": "正位与逆位并置时，正义的张力在于“公平、正当、正直、执行力”是否被推进、内化或过度。",
+      "situations": "适合阅读大阿尔卡那主题中的具体处境；不适用于确定性预测。",
+      "action": "把正义当作观察条件，而不是命令。",
+      "emotion": "情感层：大阿尔卡那的体验需要被命名，而不是被判决。",
+      "career": "工作/创作层：大阿尔卡那的条件与代价需要被说明。",
+      "relationship": "关系层：只讨论提问者可见的参与方式，不读心。",
+      "reflection": "如果正义不是答案，它要求你保留哪一个问题？",
+      "misreading": "把单张牌当作事件保证，或把逆位等同于坏事。",
+      "evidence": {
+        "record_id": "RSCH-0044",
+        "source_ids": [
+          "SRC-0108"
+        ],
+        "rights": "public_domain_verified",
+        "translation_status": "machine_draft",
+        "book_t": true
+      }
+    },
+    {
+      "card_id": "RWS-12",
+      "name_zh": "倒吊人",
+      "arcana": "major",
+      "tradition": "RWS / Waite 1910/1922",
+      "core": "智慧、谨慎、辨别、试炼、牺牲、直觉、占卜、预言",
+      "upright": "智慧、谨慎、辨别、试炼、牺牲、直觉、占卜、预言。",
+      "reversed": "自私、人群、政治体。",
+      "contradiction": "正位与逆位并置时，倒吊人的张力在于“智慧、谨慎、辨别、试炼、牺牲、直觉、占卜、预言”是否被推进、内化或过度。",
+      "situations": "适合阅读大阿尔卡那主题中的具体处境；不适用于确定性预测。",
+      "action": "把倒吊人当作观察条件，而不是命令。",
+      "emotion": "情感层：大阿尔卡那的体验需要被命名，而不是被判决。",
+      "career": "工作/创作层：大阿尔卡那的条件与代价需要被说明。",
+      "relationship": "关系层：只讨论提问者可见的参与方式，不读心。",
+      "reflection": "如果倒吊人不是答案，它要求你保留哪一个问题？",
+      "misreading": "把单张牌当作事件保证，或把逆位等同于坏事。",
+      "evidence": {
+        "record_id": "RSCH-0031",
+        "source_ids": [
+          "SRC-0108",
+          "SRC-0140"
+        ],
+        "rights": "public_domain_verified",
+        "translation_status": "machine_draft",
+        "book_t": true
+      }
+    },
+    {
+      "card_id": "RWS-13",
+      "name_zh": "死神",
+      "arcana": "major",
+      "tradition": "RWS / Waite 1910/1922",
+      "core": "终结、死亡、毁灭、腐坏",
+      "upright": "终结、死亡、毁灭、腐坏；对男性也指失去恩主；对女性指诸多对立；对少女指婚姻计划失败。",
+      "reversed": "惰性、睡眠、昏睡、僵化、梦游；希望破灭。",
+      "contradiction": "正位与逆位并置时，死神的张力在于“终结、死亡、毁灭、腐坏”是否被推进、内化或过度。",
+      "situations": "适合阅读大阿尔卡那主题中的具体处境；不适用于确定性预测。",
+      "action": "把死神当作观察条件，而不是命令。",
+      "emotion": "情感层：大阿尔卡那的体验需要被命名，而不是被判决。",
+      "career": "工作/创作层：大阿尔卡那的条件与代价需要被说明。",
+      "relationship": "关系层：只讨论提问者可见的参与方式，不读心。",
+      "reflection": "如果死神不是答案，它要求你保留哪一个问题？",
+      "misreading": "把单张牌当作事件保证，或把逆位等同于坏事。",
+      "evidence": {
+        "record_id": "RSCH-0045",
+        "source_ids": [
+          "SRC-0108"
+        ],
+        "rights": "public_domain_verified",
+        "translation_status": "machine_draft",
+        "book_t": true
+      }
+    },
+    {
+      "card_id": "RWS-14",
+      "name_zh": "节制",
+      "arcana": "major",
+      "tradition": "RWS / Waite 1910/1922",
+      "core": "节约、节制、俭省、管理、调适",
+      "upright": "节约、节制、俭省、管理、调适。",
+      "reversed": "与教会、宗教、教派、祭司有关之事，有时甚至指将为问卜者主持婚礼的祭司；也有分裂、不幸的结合、相互竞争的利益。",
+      "contradiction": "正位与逆位并置时，节制的张力在于“节约、节制、俭省、管理、调适”是否被推进、内化或过度。",
+      "situations": "适合阅读大阿尔卡那主题中的具体处境；不适用于确定性预测。",
+      "action": "把节制当作观察条件，而不是命令。",
+      "emotion": "情感层：大阿尔卡那的体验需要被命名，而不是被判决。",
+      "career": "工作/创作层：大阿尔卡那的条件与代价需要被说明。",
+      "relationship": "关系层：只讨论提问者可见的参与方式，不读心。",
+      "reflection": "如果节制不是答案，它要求你保留哪一个问题？",
+      "misreading": "把单张牌当作事件保证，或把逆位等同于坏事。",
+      "evidence": {
+        "record_id": "RSCH-0046",
+        "source_ids": [
+          "SRC-0108"
+        ],
+        "rights": "public_domain_verified",
+        "translation_status": "machine_draft",
+        "book_t": true
+      }
+    },
+    {
+      "card_id": "RWS-15",
+      "name_zh": "恶魔",
+      "arcana": "major",
+      "tradition": "RWS / Waite 1910/1922",
+      "core": "蹂躏、暴力、猛烈、异常的努力、力量、宿命",
+      "upright": "蹂躏、暴力、猛烈、异常的努力、力量、宿命；那被预定之事，但并不因此就是恶。",
+      "reversed": "邪恶的宿命、软弱、狭隘、盲目。",
+      "contradiction": "正位与逆位并置时，恶魔的张力在于“蹂躏、暴力、猛烈、异常的努力、力量、宿命”是否被推进、内化或过度。",
+      "situations": "适合阅读大阿尔卡那主题中的具体处境；不适用于确定性预测。",
+      "action": "把恶魔当作观察条件，而不是命令。",
+      "emotion": "情感层：大阿尔卡那的体验需要被命名，而不是被判决。",
+      "career": "工作/创作层：大阿尔卡那的条件与代价需要被说明。",
+      "relationship": "关系层：只讨论提问者可见的参与方式，不读心。",
+      "reflection": "如果恶魔不是答案，它要求你保留哪一个问题？",
+      "misreading": "把单张牌当作事件保证，或把逆位等同于坏事。",
+      "evidence": {
+        "record_id": "RSCH-0047",
+        "source_ids": [
+          "SRC-0108"
+        ],
+        "rights": "public_domain_verified",
+        "translation_status": "machine_draft",
+        "book_t": true
+      }
+    },
+    {
+      "card_id": "RWS-16",
+      "name_zh": "塔",
+      "arcana": "major",
+      "tradition": "RWS / Waite 1910/1922",
+      "core": "悲惨、困苦、贫困、逆境、灾难、失宠/耻辱、欺骗、毁灭",
+      "upright": "悲惨、困苦、贫困、逆境、灾难、失宠/耻辱、欺骗、毁灭。它尤其是一张表示未预见之灾的牌。",
+      "reversed": "一说为程度较轻的同一意义；也有压迫、监禁、暴政。",
+      "contradiction": "正位与逆位并置时，塔的张力在于“悲惨、困苦、贫困、逆境、灾难、失宠/耻辱、欺骗、毁灭”是否被推进、内化或过度。",
+      "situations": "适合阅读大阿尔卡那主题中的具体处境；不适用于确定性预测。",
+      "action": "把塔当作观察条件，而不是命令。",
+      "emotion": "情感层：大阿尔卡那的体验需要被命名，而不是被判决。",
+      "career": "工作/创作层：大阿尔卡那的条件与代价需要被说明。",
+      "relationship": "关系层：只讨论提问者可见的参与方式，不读心。",
+      "reflection": "如果塔不是答案，它要求你保留哪一个问题？",
+      "misreading": "把单张牌当作事件保证，或把逆位等同于坏事。",
+      "evidence": {
+        "record_id": "RSCH-0048",
+        "source_ids": [
+          "SRC-0108"
+        ],
+        "rights": "public_domain_verified",
+        "translation_status": "machine_draft",
+        "book_t": true
+      }
+    },
+    {
+      "card_id": "RWS-17",
+      "name_zh": "星星",
+      "arcana": "major",
+      "tradition": "RWS / Waite 1910/1922",
+      "core": "损失、盗窃、匮乏、被遗弃",
+      "upright": "损失、盗窃、匮乏、被遗弃；另一种读法说——希望与光明前景。",
+      "reversed": "傲慢、高傲、无能。",
+      "contradiction": "正位与逆位并置时，星星的张力在于“损失、盗窃、匮乏、被遗弃”是否被推进、内化或过度。",
+      "situations": "适合阅读大阿尔卡那主题中的具体处境；不适用于确定性预测。",
+      "action": "把星星当作观察条件，而不是命令。",
+      "emotion": "情感层：大阿尔卡那的体验需要被命名，而不是被判决。",
+      "career": "工作/创作层：大阿尔卡那的条件与代价需要被说明。",
+      "relationship": "关系层：只讨论提问者可见的参与方式，不读心。",
+      "reflection": "如果星星不是答案，它要求你保留哪一个问题？",
+      "misreading": "把单张牌当作事件保证，或把逆位等同于坏事。",
+      "evidence": {
+        "record_id": "RSCH-0049",
+        "source_ids": [
+          "SRC-0108"
+        ],
+        "rights": "public_domain_verified",
+        "translation_status": "machine_draft",
+        "book_t": true
+      }
+    },
+    {
+      "card_id": "RWS-18",
+      "name_zh": "月亮",
+      "arcana": "major",
+      "tradition": "RWS / Waite 1910/1922",
+      "core": "隐藏的敌人、危险、诽谤、黑暗、恐惧、欺骗、隐秘力量、错误",
+      "upright": "隐藏的敌人、危险、诽谤、黑暗、恐惧、欺骗、隐秘力量、错误。",
+      "reversed": "不稳定、反复无常、沉默、程度较轻的欺骗与错误。",
+      "contradiction": "正位与逆位并置时，月亮的张力在于“隐藏的敌人、危险、诽谤、黑暗、恐惧、欺骗、隐秘力量、错误”是否被推进、内化或过度。",
+      "situations": "适合阅读大阿尔卡那主题中的具体处境；不适用于确定性预测。",
+      "action": "把月亮当作观察条件，而不是命令。",
+      "emotion": "情感层：大阿尔卡那的体验需要被命名，而不是被判决。",
+      "career": "工作/创作层：大阿尔卡那的条件与代价需要被说明。",
+      "relationship": "关系层：只讨论提问者可见的参与方式，不读心。",
+      "reflection": "如果月亮不是答案，它要求你保留哪一个问题？",
+      "misreading": "把单张牌当作事件保证，或把逆位等同于坏事。",
+      "evidence": {
+        "record_id": "RSCH-0050",
+        "source_ids": [
+          "SRC-0108"
+        ],
+        "rights": "public_domain_verified",
+        "translation_status": "machine_draft",
+        "book_t": true
+      }
+    },
+    {
+      "card_id": "RWS-19",
+      "name_zh": "太阳",
+      "arcana": "major",
+      "tradition": "RWS / Waite 1910/1922",
+      "core": "物质幸福、幸运的婚姻、满足",
+      "upright": "物质幸福、幸运的婚姻、满足。",
+      "reversed": "同一意义，程度较轻。",
+      "contradiction": "正位与逆位并置时，太阳的张力在于“物质幸福、幸运的婚姻、满足”是否被推进、内化或过度。",
+      "situations": "适合阅读大阿尔卡那主题中的具体处境；不适用于确定性预测。",
+      "action": "把太阳当作观察条件，而不是命令。",
+      "emotion": "情感层：大阿尔卡那的体验需要被命名，而不是被判决。",
+      "career": "工作/创作层：大阿尔卡那的条件与代价需要被说明。",
+      "relationship": "关系层：只讨论提问者可见的参与方式，不读心。",
+      "reflection": "如果太阳不是答案，它要求你保留哪一个问题？",
+      "misreading": "把单张牌当作事件保证，或把逆位等同于坏事。",
+      "evidence": {
+        "record_id": "RSCH-0051",
+        "source_ids": [
+          "SRC-0108"
+        ],
+        "rights": "public_domain_verified",
+        "translation_status": "machine_draft",
+        "book_t": true
+      }
+    },
+    {
+      "card_id": "RWS-20",
+      "name_zh": "审判",
+      "arcana": "major",
+      "tradition": "RWS / Waite 1910/1922",
+      "core": "地位改变、更新、结果",
+      "upright": "地位改变、更新、结果。另一种说法特别指诉讼中的彻底失败。",
+      "reversed": "软弱、怯懦、单纯；也有商议、决定、判决。",
+      "contradiction": "正位与逆位并置时，审判的张力在于“地位改变、更新、结果”是否被推进、内化或过度。",
+      "situations": "适合阅读大阿尔卡那主题中的具体处境；不适用于确定性预测。",
+      "action": "把审判当作观察条件，而不是命令。",
+      "emotion": "情感层：大阿尔卡那的体验需要被命名，而不是被判决。",
+      "career": "工作/创作层：大阿尔卡那的条件与代价需要被说明。",
+      "relationship": "关系层：只讨论提问者可见的参与方式，不读心。",
+      "reflection": "如果审判不是答案，它要求你保留哪一个问题？",
+      "misreading": "把单张牌当作事件保证，或把逆位等同于坏事。",
+      "evidence": {
+        "record_id": "RSCH-0052",
+        "source_ids": [
+          "SRC-0108"
+        ],
+        "rights": "public_domain_verified",
+        "translation_status": "machine_draft",
+        "book_t": true
+      }
+    },
+    {
+      "card_id": "RWS-21",
+      "name_zh": "世界",
+      "arcana": "major",
+      "tradition": "RWS / Waite 1910/1922",
+      "core": "确定成功、报偿、旅行、路线、移居、逃离、地点改变",
+      "upright": "确定成功、报偿、旅行、路线、移居、逃离、地点改变。",
+      "reversed": "惰性、固定、停滞、永久不变。",
+      "contradiction": "正位与逆位并置时，世界的张力在于“确定成功、报偿、旅行、路线、移居、逃离、地点改变”是否被推进、内化或过度。",
+      "situations": "适合阅读大阿尔卡那主题中的具体处境；不适用于确定性预测。",
+      "action": "把世界当作观察条件，而不是命令。",
+      "emotion": "情感层：大阿尔卡那的体验需要被命名，而不是被判决。",
+      "career": "工作/创作层：大阿尔卡那的条件与代价需要被说明。",
+      "relationship": "关系层：只讨论提问者可见的参与方式，不读心。",
+      "reflection": "如果世界不是答案，它要求你保留哪一个问题？",
+      "misreading": "把单张牌当作事件保证，或把逆位等同于坏事。",
+      "evidence": {
+        "record_id": "RSCH-0053",
+        "source_ids": [
+          "SRC-0108"
+        ],
+        "rights": "public_domain_verified",
+        "translation_status": "machine_draft",
+        "book_t": true
+      }
+    },
+    {
+      "card_id": "RWS-22",
+      "name_zh": "权杖王牌",
+      "arcana": "minor",
+      "tradition": "RWS / Waite 1910/1922",
+      "core": "一只手从云中伸出，握住一根粗壮权杖或棍棒",
+      "upright": "一只手从云中伸出，握住一根粗壮权杖或棍棒。创造、发明、事业，以及导致这些的力量；原则、开端、源头；出生、家族、起源，并在某种意义上指其背后的阳刚之力；事业的起点；另一说指金钱、机运、遗产。",
+      "reversed": "坠落、衰败、毁灭、沉沦、灭亡；也指某种蒙上阴影的欢乐。\n**注**：virility 译“阳刚之力/生殖力”，不译“男子气概”以保留原义；clouded joy 译“蒙阴影的欢乐”。",
+      "contradiction": "正位与逆位并置时，权杖王牌的张力在于“一只手从云中伸出，握住一根粗壮权杖或棍棒”是否被推进、内化或过度。",
+      "situations": "适合阅读行动与意志主题中的具体处境；不适用于确定性预测。",
+      "action": "把权杖王牌当作观察条件，而不是命令。",
+      "emotion": "情感层：行动与意志的体验需要被命名，而不是被判决。",
+      "career": "工作/创作层：行动与意志的条件与代价需要被说明。",
+      "relationship": "关系层：只讨论提问者可见的参与方式，不读心。",
+      "reflection": "如果权杖王牌不是答案，它要求你保留哪一个问题？",
+      "misreading": "把单张牌当作事件保证，或把逆位等同于坏事。",
+      "evidence": {
+        "record_id": "RSCH-0067",
+        "source_ids": [
+          "SRC-0108"
+        ],
+        "rights": "public_domain_verified",
+        "translation_status": "machine_draft",
+        "book_t": true
+      }
+    },
+    {
+      "card_id": "RWS-23",
+      "name_zh": "权杖二",
+      "arcana": "minor",
+      "tradition": "RWS / Waite 1910/1922",
+      "core": "一个高个男人从有城垛的屋顶眺望海与岸",
+      "upright": "一个高个男人从有城垛的屋顶眺望海与岸；他右手持球，左手持杖倚在城垛上；另一根杖固定在环中。左侧的玫瑰、十字与百合应注意。两种替代读法之间无法调和；一方面为财富、机运、壮丽；另一方面为肉体痛苦、疾病、懊恼、悲伤、屈辱。设计给出一种暗示：一位领主俯瞰领地，又交替沉思一个球；这看起来像亚历山大在世间财富的壮丽中的病痛、屈辱与悲伤。",
+      "reversed": "惊讶、惊奇、迷醉、情绪、麻烦、恐惧。\n**注**：mortification 译“屈辱/羞辱/禁欲式痛苦”；Alexander 为历史典故，非牌名。",
+      "contradiction": "正位与逆位并置时，权杖二的张力在于“一个高个男人从有城垛的屋顶眺望海与岸”是否被推进、内化或过度。",
+      "situations": "适合阅读行动与意志主题中的具体处境；不适用于确定性预测。",
+      "action": "把权杖二当作观察条件，而不是命令。",
+      "emotion": "情感层：行动与意志的体验需要被命名，而不是被判决。",
+      "career": "工作/创作层：行动与意志的条件与代价需要被说明。",
+      "relationship": "关系层：只讨论提问者可见的参与方式，不读心。",
+      "reflection": "如果权杖二不是答案，它要求你保留哪一个问题？",
+      "misreading": "把单张牌当作事件保证，或把逆位等同于坏事。",
+      "evidence": {
+        "record_id": "RSCH-0066",
+        "source_ids": [
+          "SRC-0108"
+        ],
+        "rights": "public_domain_verified",
+        "translation_status": "machine_draft",
+        "book_t": true
+      }
+    },
+    {
+      "card_id": "RWS-24",
+      "name_zh": "权杖三",
+      "arcana": "minor",
+      "tradition": "RWS / Waite 1910/1922",
+      "core": "一个平静、庄严的人物背向观者，从悬崖边眺望海上驶过的船只",
+      "upright": "一个平静、庄严的人物背向观者，从悬崖边眺望海上驶过的船只。地上插着三根权杖，他略倚其中一根。他象征已确立的力量、事业、努力、贸易、商业、发现；那些是他的船，载着他的货物，正航行过海。这张牌也表示生意中能干的合作，仿佛成功的商界王子从他那边望向你这方，有意帮助你。",
+      "reversed": "烦恼结束，逆境、劳苦与失望的暂停或停止。\n**注**：established strength 译“已确立的力量”；merchant prince 译“商界王子/巨商”。",
+      "contradiction": "正位与逆位并置时，权杖三的张力在于“一个平静、庄严的人物背向观者，从悬崖边眺望海上驶过的船只”是否被推进、内化或过度。",
+      "situations": "适合阅读行动与意志主题中的具体处境；不适用于确定性预测。",
+      "action": "把权杖三当作观察条件，而不是命令。",
+      "emotion": "情感层：行动与意志的体验需要被命名，而不是被判决。",
+      "career": "工作/创作层：行动与意志的条件与代价需要被说明。",
+      "relationship": "关系层：只讨论提问者可见的参与方式，不读心。",
+      "reflection": "如果权杖三不是答案，它要求你保留哪一个问题？",
+      "misreading": "把单张牌当作事件保证，或把逆位等同于坏事。",
+      "evidence": {
+        "record_id": "RSCH-0065",
+        "source_ids": [
+          "SRC-0108"
+        ],
+        "rights": "public_domain_verified",
+        "translation_status": "machine_draft",
+        "book_t": true
+      }
+    },
+    {
+      "card_id": "RWS-25",
+      "name_zh": "权杖四",
+      "arcana": "minor",
+      "tradition": "RWS / Waite 1910/1922",
+      "core": "前景四根大杖之间悬着一个大花环",
+      "upright": "前景四根大杖之间悬着一个大花环；两个女性举起花束；她们身旁是跨越壕沟的桥，通向一座古老庄园。这一次意义几乎都在表面——乡间生活、避难所、一种家庭丰收归仓、休息、和睦、和谐、繁荣、和平，以及这些的圆满完成。",
+      "reversed": "意义不变；仍是繁荣、增加、幸福、美、装饰。\n**注**：harvest-home 译“丰收归仓/收获节”；Waite 明确逆位“意义不变”。",
+      "contradiction": "正位与逆位并置时，权杖四的张力在于“前景四根大杖之间悬着一个大花环”是否被推进、内化或过度。",
+      "situations": "适合阅读行动与意志主题中的具体处境；不适用于确定性预测。",
+      "action": "把权杖四当作观察条件，而不是命令。",
+      "emotion": "情感层：行动与意志的体验需要被命名，而不是被判决。",
+      "career": "工作/创作层：行动与意志的条件与代价需要被说明。",
+      "relationship": "关系层：只讨论提问者可见的参与方式，不读心。",
+      "reflection": "如果权杖四不是答案，它要求你保留哪一个问题？",
+      "misreading": "把单张牌当作事件保证，或把逆位等同于坏事。",
+      "evidence": {
+        "record_id": "RSCH-0064",
+        "source_ids": [
+          "SRC-0108"
+        ],
+        "rights": "public_domain_verified",
+        "translation_status": "machine_draft",
+        "book_t": true
+      }
+    },
+    {
+      "card_id": "RWS-26",
+      "name_zh": "权杖五",
+      "arcana": "minor",
+      "tradition": "RWS / Waite 1910/1922",
+      "core": "一群青年挥舞权杖，仿佛在游戏或争斗",
+      "upright": "一群青年挥舞权杖，仿佛在游戏或争斗。这是模拟战；与此相应的占卜义是：模仿，例如假战，但也指追求财富与机运的激烈竞争和奋斗。在这个意义上，它连到“人生之战”。因此有些归属说它是金钱、收益、富足之牌。",
+      "reversed": "诉讼、争执、欺诈、矛盾。\n**注**：mimic warfare 译“模拟战/假战”；Waite 保留“游戏”与“竞争”双面。",
+      "contradiction": "正位与逆位并置时，权杖五的张力在于“一群青年挥舞权杖，仿佛在游戏或争斗”是否被推进、内化或过度。",
+      "situations": "适合阅读行动与意志主题中的具体处境；不适用于确定性预测。",
+      "action": "把权杖五当作观察条件，而不是命令。",
+      "emotion": "情感层：行动与意志的体验需要被命名，而不是被判决。",
+      "career": "工作/创作层：行动与意志的条件与代价需要被说明。",
+      "relationship": "关系层：只讨论提问者可见的参与方式，不读心。",
+      "reflection": "如果权杖五不是答案，它要求你保留哪一个问题？",
+      "misreading": "把单张牌当作事件保证，或把逆位等同于坏事。",
+      "evidence": {
+        "record_id": "RSCH-0063",
+        "source_ids": [
+          "SRC-0108"
+        ],
+        "rights": "public_domain_verified",
+        "translation_status": "machine_draft",
+        "book_t": true
+      }
+    },
+    {
+      "card_id": "RWS-27",
+      "name_zh": "权杖六",
+      "arcana": "minor",
+      "tradition": "RWS / Waite 1910/1922",
+      "core": "一个戴桂冠的骑者持一根饰有桂冠的权杖",
+      "upright": "一个戴桂冠的骑者持一根饰有桂冠的权杖；持杖的步行者在他身旁。这张牌的设计使其可覆盖数种意义；表面上是胜利者凯旋，但也指重大消息，如国王信使郑重带来的消息；它是“期望被自己的愿望加冕”，是希望之冠，等等。",
+      "reversed": "忧惧、恐惧，仿佛胜利的敌人已到城门；背信、不忠，仿佛城门被向敌人打开；也指不确定的延迟。\n**注**：in state 译“隆重地/以正式仪仗”；crown of hope 保留“希望之冠”。",
+      "contradiction": "正位与逆位并置时，权杖六的张力在于“一个戴桂冠的骑者持一根饰有桂冠的权杖”是否被推进、内化或过度。",
+      "situations": "适合阅读行动与意志主题中的具体处境；不适用于确定性预测。",
+      "action": "把权杖六当作观察条件，而不是命令。",
+      "emotion": "情感层：行动与意志的体验需要被命名，而不是被判决。",
+      "career": "工作/创作层：行动与意志的条件与代价需要被说明。",
+      "relationship": "关系层：只讨论提问者可见的参与方式，不读心。",
+      "reflection": "如果权杖六不是答案，它要求你保留哪一个问题？",
+      "misreading": "把单张牌当作事件保证，或把逆位等同于坏事。",
+      "evidence": {
+        "record_id": "RSCH-0062",
+        "source_ids": [
+          "SRC-0108"
+        ],
+        "rights": "public_domain_verified",
+        "translation_status": "machine_draft",
+        "book_t": true
+      }
+    },
+    {
+      "card_id": "RWS-28",
+      "name_zh": "权杖七",
+      "arcana": "minor",
+      "tradition": "RWS / Waite 1910/1922",
+      "core": "一个青年站在崎岖高地上挥舞权杖",
+      "upright": "一个青年站在崎岖高地上挥舞权杖；另外六根杖从下方举向他。这是一张英勇之牌，因为表面上是六人攻一人，但那人占据优势位置。在智性层面，它表示讨论、口舌之争；在生意上——谈判、贸易战、以物易物、竞争。它进一步是成功之牌，因为战斗者在上方，敌人可能够不到他。",
+      "reversed": "困惑、窘迫、焦虑。它也是对优柔寡断的警告。\n**注**：vantage position 译“优势位置”；wordy strife 译“口舌/言辞之争”。",
+      "contradiction": "正位与逆位并置时，权杖七的张力在于“一个青年站在崎岖高地上挥舞权杖”是否被推进、内化或过度。",
+      "situations": "适合阅读行动与意志主题中的具体处境；不适用于确定性预测。",
+      "action": "把权杖七当作观察条件，而不是命令。",
+      "emotion": "情感层：行动与意志的体验需要被命名，而不是被判决。",
+      "career": "工作/创作层：行动与意志的条件与代价需要被说明。",
+      "relationship": "关系层：只讨论提问者可见的参与方式，不读心。",
+      "reflection": "如果权杖七不是答案，它要求你保留哪一个问题？",
+      "misreading": "把单张牌当作事件保证，或把逆位等同于坏事。",
+      "evidence": {
+        "record_id": "RSCH-0061",
+        "source_ids": [
+          "SRC-0108"
+        ],
+        "rights": "public_domain_verified",
+        "translation_status": "machine_draft",
+        "book_t": true
+      }
+    },
+    {
+      "card_id": "RWS-29",
+      "name_zh": "权杖八",
+      "arcana": "minor",
+      "tradition": "RWS / Waite 1910/1922",
+      "core": "这张牌表现“穿过不动之物的运动”——一列权杖飞过开阔乡野",
+      "upright": "这张牌表现“穿过不动之物的运动”——一列权杖飞过开阔乡野；但它们正接近行程终点。它们所表示的事已经临近，甚至可能就在门槛上。事业中的活动、这种活动的路径、迅捷如急使；极大的匆忙、极大的希望、朝一个许诺确定幸福的目标疾行；一般是“在移动中的事物”；也指爱之箭。",
+      "reversed": "嫉妒之箭、内部争执、良心刺痛、争吵；对已婚者则指家庭纠纷。\n**注**：immovable 译“不动之物”；express messenger 译“急使/专差”。",
+      "contradiction": "正位与逆位并置时，权杖八的张力在于“这张牌表现“穿过不动之物的运动”——一列权杖飞过开阔乡野”是否被推进、内化或过度。",
+      "situations": "适合阅读行动与意志主题中的具体处境；不适用于确定性预测。",
+      "action": "把权杖八当作观察条件，而不是命令。",
+      "emotion": "情感层：行动与意志的体验需要被命名，而不是被判决。",
+      "career": "工作/创作层：行动与意志的条件与代价需要被说明。",
+      "relationship": "关系层：只讨论提问者可见的参与方式，不读心。",
+      "reflection": "如果权杖八不是答案，它要求你保留哪一个问题？",
+      "misreading": "把单张牌当作事件保证，或把逆位等同于坏事。",
+      "evidence": {
+        "record_id": "RSCH-0060",
+        "source_ids": [
+          "SRC-0108"
+        ],
+        "rights": "public_domain_verified",
+        "translation_status": "machine_draft",
+        "book_t": true
+      }
+    },
+    {
+      "card_id": "RWS-30",
+      "name_zh": "权杖九",
+      "arcana": "minor",
+      "tradition": "RWS / Waite 1910/1922",
+      "core": "人物倚杖而立，神情期待，仿佛在等待敌人",
+      "upright": "人物倚杖而立，神情期待，仿佛在等待敌人。他身后另有八根权杖，直立、排列有序，像一道栅栏。这张牌表示“对抗中的力量”。若遭攻击，此人会勇敢迎击；其体格显示他可能成为难对付的敌手。与这一主要意义相伴的，还有一切可能的附属义——延迟、悬置、延期。",
+      "reversed": "障碍、逆境、灾祸。\n**注**：palisade 译“栅栏/木栅”；adjournment 译“延期/休会”。",
+      "contradiction": "正位与逆位并置时，权杖九的张力在于“人物倚杖而立，神情期待，仿佛在等待敌人”是否被推进、内化或过度。",
+      "situations": "适合阅读行动与意志主题中的具体处境；不适用于确定性预测。",
+      "action": "把权杖九当作观察条件，而不是命令。",
+      "emotion": "情感层：行动与意志的体验需要被命名，而不是被判决。",
+      "career": "工作/创作层：行动与意志的条件与代价需要被说明。",
+      "relationship": "关系层：只讨论提问者可见的参与方式，不读心。",
+      "reflection": "如果权杖九不是答案，它要求你保留哪一个问题？",
+      "misreading": "把单张牌当作事件保证，或把逆位等同于坏事。",
+      "evidence": {
+        "record_id": "RSCH-0059",
+        "source_ids": [
+          "SRC-0108"
+        ],
+        "rights": "public_domain_verified",
+        "translation_status": "machine_draft",
+        "book_t": true
+      }
+    },
+    {
+      "card_id": "RWS-31",
+      "name_zh": "权杖十",
+      "arcana": "minor",
+      "tradition": "RWS / Waite 1910/1922",
+      "core": "一个男人被所背负的十根权杖压得喘不过气",
+      "upright": "一个男人被所背负的十根权杖压得喘不过气。这是一张多义的牌，有些读法无法调和。我暂且搁置把它与“荣誉与诚信”相连的读法。主要意义只是压迫；但它也指财富、收益、任何一种成功，于是又成为“这些事物的压迫”。它也是虚假外表、伪装、背信的牌。人物所接近的地方，可能因他所带的杖而受害。若后面跟着宝剑九，成功便受挫；若问诉讼，则必有损失。",
+      "reversed": "矛盾、困难、阴谋，以及类似之事。\n**注**：Waite 自己承认多义不能调和；不可强行统一为“负担”。",
+      "contradiction": "正位与逆位并置时，权杖十的张力在于“一个男人被所背负的十根权杖压得喘不过气”是否被推进、内化或过度。",
+      "situations": "适合阅读行动与意志主题中的具体处境；不适用于确定性预测。",
+      "action": "把权杖十当作观察条件，而不是命令。",
+      "emotion": "情感层：行动与意志的体验需要被命名，而不是被判决。",
+      "career": "工作/创作层：行动与意志的条件与代价需要被说明。",
+      "relationship": "关系层：只讨论提问者可见的参与方式，不读心。",
+      "reflection": "如果权杖十不是答案，它要求你保留哪一个问题？",
+      "misreading": "把单张牌当作事件保证，或把逆位等同于坏事。",
+      "evidence": {
+        "record_id": "RSCH-0058",
+        "source_ids": [
+          "SRC-0108"
+        ],
+        "rights": "public_domain_verified",
+        "translation_status": "machine_draft",
+        "book_t": true
+      }
+    },
+    {
+      "card_id": "RWS-32",
+      "name_zh": "权杖侍从",
+      "arcana": "minor",
+      "tradition": "RWS / Waite 1910/1922",
+      "core": "在与前一幅相似的场景中，一个青年站着，正在宣告",
+      "upright": "在与前一幅相似的场景中，一个青年站着，正在宣告。他身份不明却忠实，带来的消息奇异。深色青年、忠实者、恋人、使者、邮差。若在男人旁边，他会为那人作有利见证。若后面跟着圣杯侍从，则是危险的对手。他具有本花色主要品质。他可能表示家族消息。",
+      "reversed": "轶事、公告、坏消息。也指优柔寡断以及随之而来的不稳定。\n**注**：proclamation 译“宣告/公开宣布”；family intelligence 译“家族消息/情报”。",
+      "contradiction": "正位与逆位并置时，权杖侍从的张力在于“在与前一幅相似的场景中，一个青年站着，正在宣告”是否被推进、内化或过度。",
+      "situations": "适合阅读行动与意志主题中的具体处境；不适用于确定性预测。",
+      "action": "把权杖侍从当作观察条件，而不是命令。",
+      "emotion": "情感层：行动与意志的体验需要被命名，而不是被判决。",
+      "career": "工作/创作层：行动与意志的条件与代价需要被说明。",
+      "relationship": "关系层：只讨论提问者可见的参与方式，不读心。",
+      "reflection": "如果权杖侍从不是答案，它要求你保留哪一个问题？",
+      "misreading": "把单张牌当作事件保证，或把逆位等同于坏事。",
+      "evidence": {
+        "record_id": "RSCH-0057",
+        "source_ids": [
+          "SRC-0108"
+        ],
+        "rights": "public_domain_verified",
+        "translation_status": "machine_draft",
+        "book_t": true
+      }
+    },
+    {
+      "card_id": "RWS-33",
+      "name_zh": "权杖骑士",
+      "arcana": "minor",
+      "tradition": "RWS / Waite 1910/1922",
+      "core": "他被画成正在旅途中，手持短杖",
+      "upright": "他被画成正在旅途中，手持短杖；虽然披甲，却不是执行战争任务。他正经过土丘或金字塔。马的运动是理解骑者性格的钥匙，暗示仓促/急躁的情绪，或与此相关之事。离开、缺席、逃走、移居。一个友善的深色青年。住所改变。",
+      "reversed": "破裂、分裂、中断、不和。\n**注**：precipitate 在此为“仓促、急躁”，不是化学“沉淀”。",
+      "contradiction": "正位与逆位并置时，权杖骑士的张力在于“他被画成正在旅途中，手持短杖”是否被推进、内化或过度。",
+      "situations": "适合阅读行动与意志主题中的具体处境；不适用于确定性预测。",
+      "action": "把权杖骑士当作观察条件，而不是命令。",
+      "emotion": "情感层：行动与意志的体验需要被命名，而不是被判决。",
+      "career": "工作/创作层：行动与意志的条件与代价需要被说明。",
+      "relationship": "关系层：只讨论提问者可见的参与方式，不读心。",
+      "reflection": "如果权杖骑士不是答案，它要求你保留哪一个问题？",
+      "misreading": "把单张牌当作事件保证，或把逆位等同于坏事。",
+      "evidence": {
+        "record_id": "RSCH-0056",
+        "source_ids": [
+          "SRC-0108"
+        ],
+        "rights": "public_domain_verified",
+        "translation_status": "machine_draft",
+        "book_t": true
+      }
+    },
+    {
+      "card_id": "RWS-34",
+      "name_zh": "权杖王后",
+      "arcana": "minor",
+      "tradition": "RWS / Waite 1910/1922",
+      "core": "本花色的权杖始终带叶，因为这是生命与活力的花色",
+      "upright": "本花色的权杖始终带叶，因为这是生命与活力的花色。在情感及其他方面，王后的性格与国王相应，但更具磁性。深色女子、乡下女子、友善、贞洁、有爱、可敬。若她旁边的牌表示男人，她对他怀有好意；若表示女人，则她对问卜者有兴趣。也指爱财，或生意上的某种成功。",
+      "reversed": "善良、节俭、乐于助人、有用。也表示——但在某些位置、并在邻近牌趋向此类方向时——反对、嫉妒，甚至欺骗与不忠。\n**注**：magnetic 译“有磁性/有吸引力”，不是物理磁力。",
+      "contradiction": "正位与逆位并置时，权杖王后的张力在于“本花色的权杖始终带叶，因为这是生命与活力的花色”是否被推进、内化或过度。",
+      "situations": "适合阅读行动与意志主题中的具体处境；不适用于确定性预测。",
+      "action": "把权杖王后当作观察条件，而不是命令。",
+      "emotion": "情感层：行动与意志的体验需要被命名，而不是被判决。",
+      "career": "工作/创作层：行动与意志的条件与代价需要被说明。",
+      "relationship": "关系层：只讨论提问者可见的参与方式，不读心。",
+      "reflection": "如果权杖王后不是答案，它要求你保留哪一个问题？",
+      "misreading": "把单张牌当作事件保证，或把逆位等同于坏事。",
+      "evidence": {
+        "record_id": "RSCH-0055",
+        "source_ids": [
+          "SRC-0108"
+        ],
+        "rights": "public_domain_verified",
+        "translation_status": "machine_draft",
+        "book_t": true
+      }
+    },
+    {
+      "card_id": "RWS-35",
+      "name_zh": "权杖国王",
+      "arcana": "minor",
+      "tradition": "RWS / Waite 1910/1922",
+      "core": "这张牌所归属的肉体与情感本性是深色的、热烈的、柔韧的、有生气的、充满激情而高贵的",
+      "upright": "这张牌所归属的肉体与情感本性是深色的、热烈的、柔韧的、有生气的、充满激情而高贵的。国王举起一根开花的权杖；像其余三个花色的对应牌一样，他在王冠下戴着所谓的“维护之帽”。他与狮子象征相连，狮子绘在其王座背面。深色男子、友善、乡下人、通常已婚、诚实尽责。这张牌总表示诚实，也可能指不久将有一笔意外遗产落到面前的消息。",
+      "reversed": "善良但严厉；朴素/严峻，却能宽容。\n**注**：cap of maintenance 为王权/纹章意义上的“维护之帽”，非普通帽子。",
+      "contradiction": "正位与逆位并置时，权杖国王的张力在于“这张牌所归属的肉体与情感本性是深色的、热烈的、柔韧的、有生气”是否被推进、内化或过度。",
+      "situations": "适合阅读行动与意志主题中的具体处境；不适用于确定性预测。",
+      "action": "把权杖国王当作观察条件，而不是命令。",
+      "emotion": "情感层：行动与意志的体验需要被命名，而不是被判决。",
+      "career": "工作/创作层：行动与意志的条件与代价需要被说明。",
+      "relationship": "关系层：只讨论提问者可见的参与方式，不读心。",
+      "reflection": "如果权杖国王不是答案，它要求你保留哪一个问题？",
+      "misreading": "把单张牌当作事件保证，或把逆位等同于坏事。",
+      "evidence": {
+        "record_id": "RSCH-0054",
+        "source_ids": [
+          "SRC-0108"
+        ],
+        "rights": "public_domain_verified",
+        "translation_status": "machine_draft",
+        "book_t": true
+      }
+    },
+    {
+      "card_id": "RWS-36",
+      "name_zh": "圣杯王牌",
+      "arcana": "minor",
+      "tradition": "RWS / Waite 1910/1922",
+      "core": "下方是水，水上有睡莲",
+      "upright": "下方是水，水上有睡莲；手从云中伸出，掌中托杯，四条水流从杯中倾出；一只鸽子喙衔带十字记号的圣饼（Host）降下，要把圣饼放入杯中；水滴从四面落下。这是对“小阿卡那背后可能所藏之物”的暗示。真心之家、欢乐、满足、居所、滋养、丰盛、生育；圣桌，及其福乐。",
+      "reversed": "虚假之心之家、变动、不稳定、革命。\n**注**：Host/Wafer 译“圣饼/圣体薄饼”，保留基督教礼仪语境；Holy Table 译“圣桌”。",
+      "contradiction": "正位与逆位并置时，圣杯王牌的张力在于“下方是水，水上有睡莲”是否被推进、内化或过度。",
+      "situations": "适合阅读情感与关系主题中的具体处境；不适用于确定性预测。",
+      "action": "把圣杯王牌当作观察条件，而不是命令。",
+      "emotion": "情感层：情感与关系的体验需要被命名，而不是被判决。",
+      "career": "工作/创作层：情感与关系的条件与代价需要被说明。",
+      "relationship": "关系层：只讨论提问者可见的参与方式，不读心。",
+      "reflection": "如果圣杯王牌不是答案，它要求你保留哪一个问题？",
+      "misreading": "把单张牌当作事件保证，或把逆位等同于坏事。",
+      "evidence": {
+        "record_id": "RSCH-0081",
+        "source_ids": [
+          "SRC-0108"
+        ],
+        "rights": "public_domain_verified",
+        "translation_status": "machine_draft",
+        "book_t": true
+      }
+    },
+    {
+      "card_id": "RWS-37",
+      "name_zh": "圣杯二",
+      "arcana": "minor",
+      "tradition": "RWS / Waite 1910/1922",
+      "core": "一个青年与少女彼此祝酒",
+      "upright": "一个青年与少女彼此祝酒；他们的杯上方升起 Hermes 的 Caduceus（双蛇杖），在巨翼之间出现一个狮头。这是少数旧牌例中可见之记号的变体；它附有一些奇特的象征意义，但此处与我们无关。爱、激情、友谊、亲和、结合、和睦、同情、两性相互关系；并且——作为脱离一切占卜职事的暗示——那种“不在自然中、却使自然成圣”的欲望。",
+      "reversed": "同上，但结果灾难性；另一说指受孕、分娩、增加、繁多。\n**注**：Caduceus 保留；Nature 大写译“自然”，保留神学意味。",
+      "contradiction": "正位与逆位并置时，圣杯二的张力在于“一个青年与少女彼此祝酒”是否被推进、内化或过度。",
+      "situations": "适合阅读情感与关系主题中的具体处境；不适用于确定性预测。",
+      "action": "把圣杯二当作观察条件，而不是命令。",
+      "emotion": "情感层：情感与关系的体验需要被命名，而不是被判决。",
+      "career": "工作/创作层：情感与关系的条件与代价需要被说明。",
+      "relationship": "关系层：只讨论提问者可见的参与方式，不读心。",
+      "reflection": "如果圣杯二不是答案，它要求你保留哪一个问题？",
+      "misreading": "把单张牌当作事件保证，或把逆位等同于坏事。",
+      "evidence": {
+        "record_id": "RSCH-0080",
+        "source_ids": [
+          "SRC-0108"
+        ],
+        "rights": "public_domain_verified",
+        "translation_status": "machine_draft",
+        "book_t": true
+      }
+    },
+    {
+      "card_id": "RWS-38",
+      "name_zh": "圣杯三",
+      "arcana": "minor",
+      "tradition": "RWS / Waite 1910/1922",
+      "core": "少女们在园地中举杯，仿佛彼此祝酒",
+      "upright": "少女们在园地中举杯，仿佛彼此祝酒。任何事情在丰盛、完美与欢宴中结束；幸福结局、胜利、完成、安慰、疗愈。",
+      "reversed": "迅速、派遣、成就、终结。它也指肉体享乐中过度的一面，以及感官之乐。\n**注**：pledging 译“祝酒/立誓”；expedition 在此为“迅速/速办”，非“远征”。",
+      "contradiction": "正位与逆位并置时，圣杯三的张力在于“少女们在园地中举杯，仿佛彼此祝酒”是否被推进、内化或过度。",
+      "situations": "适合阅读情感与关系主题中的具体处境；不适用于确定性预测。",
+      "action": "把圣杯三当作观察条件，而不是命令。",
+      "emotion": "情感层：情感与关系的体验需要被命名，而不是被判决。",
+      "career": "工作/创作层：情感与关系的条件与代价需要被说明。",
+      "relationship": "关系层：只讨论提问者可见的参与方式，不读心。",
+      "reflection": "如果圣杯三不是答案，它要求你保留哪一个问题？",
+      "misreading": "把单张牌当作事件保证，或把逆位等同于坏事。",
+      "evidence": {
+        "record_id": "RSCH-0079",
+        "source_ids": [
+          "SRC-0108"
+        ],
+        "rights": "public_domain_verified",
+        "translation_status": "machine_draft",
+        "book_t": true
+      }
+    },
+    {
+      "card_id": "RWS-39",
+      "name_zh": "圣杯四",
+      "arcana": "minor",
+      "tradition": "RWS / Waite 1910/1922",
+      "core": "一个青年坐在树下，凝视面前草地上三只杯",
+      "upright": "一个青年坐在树下，凝视面前草地上三只杯；一只手臂从云中伸出，递给他另一只杯。尽管如此，他的表情是对环境的不满。疲倦、厌恶、反感、想象的烦恼，仿佛此世之酒只带来饱腻；另一种酒，像仙赐，正递给这浪荡者，但他看不出其中安慰。这也是“混合快乐”之牌。",
+      "reversed": "新奇、预兆、新教导、新关系。\n**注**：wastrel 译“浪荡者/挥霍者”；blended pleasure 译“混合的快乐”。",
+      "contradiction": "正位与逆位并置时，圣杯四的张力在于“一个青年坐在树下，凝视面前草地上三只杯”是否被推进、内化或过度。",
+      "situations": "适合阅读情感与关系主题中的具体处境；不适用于确定性预测。",
+      "action": "把圣杯四当作观察条件，而不是命令。",
+      "emotion": "情感层：情感与关系的体验需要被命名，而不是被判决。",
+      "career": "工作/创作层：情感与关系的条件与代价需要被说明。",
+      "relationship": "关系层：只讨论提问者可见的参与方式，不读心。",
+      "reflection": "如果圣杯四不是答案，它要求你保留哪一个问题？",
+      "misreading": "把单张牌当作事件保证，或把逆位等同于坏事。",
+      "evidence": {
+        "record_id": "RSCH-0078",
+        "source_ids": [
+          "SRC-0108"
+        ],
+        "rights": "public_domain_verified",
+        "translation_status": "machine_draft",
+        "book_t": true
+      }
+    },
+    {
+      "card_id": "RWS-40",
+      "name_zh": "圣杯五",
+      "arcana": "minor",
+      "tradition": "RWS / Waite 1910/1922",
+      "core": "一个深色、披斗篷的人物侧望三只倾倒的杯",
+      "upright": "一个深色、披斗篷的人物侧望三只倾倒的杯；另两只在他身后直立；背景有桥，通向小城堡或领地。损失之牌，但仍有剩余；三只被取走，两只留下；是遗产、祖产、传递之牌，但不合预期；有些解释者视为婚姻牌，但不无苦涩或挫败。",
+      "reversed": "消息、联盟、亲缘、血缘、祖先、回归、虚假计划。\n**注**：keep/holding 译“小城堡/领地”；inheritance 保留“遗产/传承”双义。",
+      "contradiction": "正位与逆位并置时，圣杯五的张力在于“一个深色、披斗篷的人物侧望三只倾倒的杯”是否被推进、内化或过度。",
+      "situations": "适合阅读情感与关系主题中的具体处境；不适用于确定性预测。",
+      "action": "把圣杯五当作观察条件，而不是命令。",
+      "emotion": "情感层：情感与关系的体验需要被命名，而不是被判决。",
+      "career": "工作/创作层：情感与关系的条件与代价需要被说明。",
+      "relationship": "关系层：只讨论提问者可见的参与方式，不读心。",
+      "reflection": "如果圣杯五不是答案，它要求你保留哪一个问题？",
+      "misreading": "把单张牌当作事件保证，或把逆位等同于坏事。",
+      "evidence": {
+        "record_id": "RSCH-0033",
+        "source_ids": [
+          "SRC-0108",
+          "SRC-0140"
+        ],
+        "rights": "public_domain_verified",
+        "translation_status": "machine_draft",
+        "book_t": true
+      }
+    },
+    {
+      "card_id": "RWS-41",
+      "name_zh": "圣杯六",
+      "arcana": "minor",
+      "tradition": "RWS / Waite 1910/1922",
+      "core": "旧花园中的孩子们，杯中装满花",
+      "upright": "旧花园中的孩子们，杯中装满花。过去与记忆之牌，回望——例如童年；幸福、享受，但更多来自过去；已经消逝之物。另一种读法把它反过来，给出新关系、新知识、新环境，此时孩子们在一个不熟悉的区域内嬉戏。",
+      "reversed": "未来、更新、即将发生之事。\n**注**：disporting 译“嬉戏”；precinct 译“区域/境地”。",
+      "contradiction": "正位与逆位并置时，圣杯六的张力在于“旧花园中的孩子们，杯中装满花”是否被推进、内化或过度。",
+      "situations": "适合阅读情感与关系主题中的具体处境；不适用于确定性预测。",
+      "action": "把圣杯六当作观察条件，而不是命令。",
+      "emotion": "情感层：情感与关系的体验需要被命名，而不是被判决。",
+      "career": "工作/创作层：情感与关系的条件与代价需要被说明。",
+      "relationship": "关系层：只讨论提问者可见的参与方式，不读心。",
+      "reflection": "如果圣杯六不是答案，它要求你保留哪一个问题？",
+      "misreading": "把单张牌当作事件保证，或把逆位等同于坏事。",
+      "evidence": {
+        "record_id": "RSCH-0076",
+        "source_ids": [
+          "SRC-0108"
+        ],
+        "rights": "public_domain_verified",
+        "translation_status": "machine_draft",
+        "book_t": true
+      }
+    },
+    {
+      "card_id": "RWS-42",
+      "name_zh": "圣杯七",
+      "arcana": "minor",
+      "tradition": "RWS / Waite 1910/1922",
+      "core": "奇异的异象之杯，但其中的图像更特别属于“幻想之灵”",
+      "upright": "奇异的异象之杯，但其中的图像更特别属于“幻想之灵”。仙赐、反思的图像、情感、想象、在默观之镜中看见的事物；在这些层面有所达成，但并未暗示任何永久或实质之物。",
+      "reversed": "欲望、意志、决心、计划。\n**注**：fantastic spirit 译“幻想之灵”；Fairy favours 译“仙赐”。",
+      "contradiction": "正位与逆位并置时，圣杯七的张力在于“奇异的异象之杯，但其中的图像更特别属于“幻想之灵””是否被推进、内化或过度。",
+      "situations": "适合阅读情感与关系主题中的具体处境；不适用于确定性预测。",
+      "action": "把圣杯七当作观察条件，而不是命令。",
+      "emotion": "情感层：情感与关系的体验需要被命名，而不是被判决。",
+      "career": "工作/创作层：情感与关系的条件与代价需要被说明。",
+      "relationship": "关系层：只讨论提问者可见的参与方式，不读心。",
+      "reflection": "如果圣杯七不是答案，它要求你保留哪一个问题？",
+      "misreading": "把单张牌当作事件保证，或把逆位等同于坏事。",
+      "evidence": {
+        "record_id": "RSCH-0075",
+        "source_ids": [
+          "SRC-0108"
+        ],
+        "rights": "public_domain_verified",
+        "translation_status": "machine_draft",
+        "book_t": true
+      }
+    },
+    {
+      "card_id": "RWS-43",
+      "name_zh": "圣杯八",
+      "arcana": "minor",
+      "tradition": "RWS / Waite 1910/1922",
+      "core": "一个神情沮丧的男人正离开他幸福、事业、承担或先前关切的圣杯",
+      "upright": "一个神情沮丧的男人正离开他幸福、事业、承担或先前关切的圣杯。这张牌表面自明，但其他读法完全相反——给出欢乐、温和、胆怯、荣誉、谦逊。实践中通常发现，它表示一件事的衰退，或一件本以为重要的事其实无关紧要——无论为善为恶。",
+      "reversed": "巨大欢乐、幸福、宴饮。\n**注**：felicity 译“幸福/福乐”；Waite 明确读法可相反。",
+      "contradiction": "正位与逆位并置时，圣杯八的张力在于“一个神情沮丧的男人正离开他幸福、事业、承担或先前关切的圣杯”是否被推进、内化或过度。",
+      "situations": "适合阅读情感与关系主题中的具体处境；不适用于确定性预测。",
+      "action": "把圣杯八当作观察条件，而不是命令。",
+      "emotion": "情感层：情感与关系的体验需要被命名，而不是被判决。",
+      "career": "工作/创作层：情感与关系的条件与代价需要被说明。",
+      "relationship": "关系层：只讨论提问者可见的参与方式，不读心。",
+      "reflection": "如果圣杯八不是答案，它要求你保留哪一个问题？",
+      "misreading": "把单张牌当作事件保证，或把逆位等同于坏事。",
+      "evidence": {
+        "record_id": "RSCH-0074",
+        "source_ids": [
+          "SRC-0108"
+        ],
+        "rights": "public_domain_verified",
+        "translation_status": "machine_draft",
+        "book_t": true
+      }
+    },
+    {
+      "card_id": "RWS-44",
+      "name_zh": "圣杯九",
+      "arcana": "minor",
+      "tradition": "RWS / Waite 1910/1922",
+      "core": "一位体面人物已尽情宴饮，身后拱形柜台上有丰盛的酒，似乎表示未来也有保障",
+      "upright": "一位体面人物已尽情宴饮，身后拱形柜台上有丰盛的酒，似乎表示未来也有保障。画面只呈现物质一面，但还有其他面向。和睦、满足、身体舒适；也指胜利、成功、利益；问卜者或代问者的满足。",
+      "reversed": "真理、忠诚、自由；但读法不一，也包括错误、不完美等。\n**注**：bien-être 保留法文“身体舒适/福祉”。",
+      "contradiction": "正位与逆位并置时，圣杯九的张力在于“一位体面人物已尽情宴饮，身后拱形柜台上有丰盛的酒，似乎表示未”是否被推进、内化或过度。",
+      "situations": "适合阅读情感与关系主题中的具体处境；不适用于确定性预测。",
+      "action": "把圣杯九当作观察条件，而不是命令。",
+      "emotion": "情感层：情感与关系的体验需要被命名，而不是被判决。",
+      "career": "工作/创作层：情感与关系的条件与代价需要被说明。",
+      "relationship": "关系层：只讨论提问者可见的参与方式，不读心。",
+      "reflection": "如果圣杯九不是答案，它要求你保留哪一个问题？",
+      "misreading": "把单张牌当作事件保证，或把逆位等同于坏事。",
+      "evidence": {
+        "record_id": "RSCH-0073",
+        "source_ids": [
+          "SRC-0108"
+        ],
+        "rights": "public_domain_verified",
+        "translation_status": "machine_draft",
+        "book_t": true
+      }
+    },
+    {
+      "card_id": "RWS-45",
+      "name_zh": "圣杯十",
+      "arcana": "minor",
+      "tradition": "RWS / Waite 1910/1922",
+      "core": "圣杯出现在彩虹中",
+      "upright": "圣杯出现在彩虹中；下方一对男女以惊奇与狂喜凝视，显然是夫妻。他右臂环抱她，左臂上举；她举起右臂。旁边两个跳舞的孩子没有注意这奇景，却以自己的方式快乐。远处是家庭场景。满足、整颗心的安息；这种状态的完美；也指人间爱与友谊的完美；若与数张人物牌同现，指一个掌管问卜者利益的人；也指问卜者居住的城镇、村庄或国家。",
+      "reversed": "虚假之心的安息、愤慨、暴力。\n**注**：repose 译“安息/安宁”；“虚假之心”不是现代“情绪稳定”。",
+      "contradiction": "正位与逆位并置时，圣杯十的张力在于“圣杯出现在彩虹中”是否被推进、内化或过度。",
+      "situations": "适合阅读情感与关系主题中的具体处境；不适用于确定性预测。",
+      "action": "把圣杯十当作观察条件，而不是命令。",
+      "emotion": "情感层：情感与关系的体验需要被命名，而不是被判决。",
+      "career": "工作/创作层：情感与关系的条件与代价需要被说明。",
+      "relationship": "关系层：只讨论提问者可见的参与方式，不读心。",
+      "reflection": "如果圣杯十不是答案，它要求你保留哪一个问题？",
+      "misreading": "把单张牌当作事件保证，或把逆位等同于坏事。",
+      "evidence": {
+        "record_id": "RSCH-0072",
+        "source_ids": [
+          "SRC-0108"
+        ],
+        "rights": "public_domain_verified",
+        "translation_status": "machine_draft",
+        "book_t": true
+      }
+    },
+    {
+      "card_id": "RWS-46",
+      "name_zh": "圣杯侍从",
+      "arcana": "minor",
+      "tradition": "RWS / Waite 1910/1922",
+      "core": "一个白皙、悦目、略带女性气的侍从，神情好学而专注，凝视一条从杯中升起、回望他的鱼",
+      "upright": "一个白皙、悦目、略带女性气的侍从，神情好学而专注，凝视一条从杯中升起、回望他的鱼。这是“心智的图像正在成形”。白皙青年、被推动去服务的人、问卜者将与之有关联的人；好学的青年；消息、信息；专注、反思、冥想；也指这些事转向生意。",
+      "reversed": "品味、倾向、依恋、诱惑、欺骗、诡计。\n**注**：effeminate 保留历史用词“带女性气”，不现代化为贬义。",
+      "contradiction": "正位与逆位并置时，圣杯侍从的张力在于“一个白皙、悦目、略带女性气的侍从，神情好学而专注，凝视一条从”是否被推进、内化或过度。",
+      "situations": "适合阅读情感与关系主题中的具体处境；不适用于确定性预测。",
+      "action": "把圣杯侍从当作观察条件，而不是命令。",
+      "emotion": "情感层：情感与关系的体验需要被命名，而不是被判决。",
+      "career": "工作/创作层：情感与关系的条件与代价需要被说明。",
+      "relationship": "关系层：只讨论提问者可见的参与方式，不读心。",
+      "reflection": "如果圣杯侍从不是答案，它要求你保留哪一个问题？",
+      "misreading": "把单张牌当作事件保证，或把逆位等同于坏事。",
+      "evidence": {
+        "record_id": "RSCH-0071",
+        "source_ids": [
+          "SRC-0108"
+        ],
+        "rights": "public_domain_verified",
+        "translation_status": "machine_draft",
+        "book_t": true
+      }
+    },
+    {
+      "card_id": "RWS-47",
+      "name_zh": "圣杯骑士",
+      "arcana": "minor",
+      "tradition": "RWS / Waite 1910/1922",
+      "core": "优雅而不尚武",
+      "upright": "优雅而不尚武；安静骑行，戴有翼头盔，指这张牌有时具有的较高想象恩赐。他也是梦想者，但感官一侧的影像在他的异象中纠缠他。到达、接近——有时是使者到来；进展、提议、举止、邀请、激励。",
+      "reversed": "欺骗、诡计、精细、诈骗、两面、欺诈。\n**注**：side of sense 译“感官一侧”；incitement 译“激励/煽动”。",
+      "contradiction": "正位与逆位并置时，圣杯骑士的张力在于“优雅而不尚武”是否被推进、内化或过度。",
+      "situations": "适合阅读情感与关系主题中的具体处境；不适用于确定性预测。",
+      "action": "把圣杯骑士当作观察条件，而不是命令。",
+      "emotion": "情感层：情感与关系的体验需要被命名，而不是被判决。",
+      "career": "工作/创作层：情感与关系的条件与代价需要被说明。",
+      "relationship": "关系层：只讨论提问者可见的参与方式，不读心。",
+      "reflection": "如果圣杯骑士不是答案，它要求你保留哪一个问题？",
+      "misreading": "把单张牌当作事件保证，或把逆位等同于坏事。",
+      "evidence": {
+        "record_id": "RSCH-0070",
+        "source_ids": [
+          "SRC-0108"
+        ],
+        "rights": "public_domain_verified",
+        "translation_status": "machine_draft",
+        "book_t": true
+      }
+    },
+    {
+      "card_id": "RWS-48",
+      "name_zh": "圣杯王后",
+      "arcana": "minor",
+      "tradition": "RWS / Waite 1910/1922",
+      "core": "美丽、白皙、如梦——像一个在杯中看见异象的人",
+      "upright": "美丽、白皙、如梦——像一个在杯中看见异象的人。然而这只是她的一个面向；她看见，但也行动，她的行动滋养她的梦。善良美丽的女子；诚实、奉献、愿为问卜者服务的女子；有爱的智力，因此有异象的恩赐；成功、幸福、快乐；也指智慧、德性；完美的配偶与好母亲。",
+      "reversed": "说法不一；好女人；否则是杰出却不可信任的女人；乖僻的女人；恶习、耻辱、堕落。\n**注**：loving intelligence 译“有爱的智力/知性”，不是“爱的智能”。",
+      "contradiction": "正位与逆位并置时，圣杯王后的张力在于“美丽、白皙、如梦——像一个在杯中看见异象的人”是否被推进、内化或过度。",
+      "situations": "适合阅读情感与关系主题中的具体处境；不适用于确定性预测。",
+      "action": "把圣杯王后当作观察条件，而不是命令。",
+      "emotion": "情感层：情感与关系的体验需要被命名，而不是被判决。",
+      "career": "工作/创作层：情感与关系的条件与代价需要被说明。",
+      "relationship": "关系层：只讨论提问者可见的参与方式，不读心。",
+      "reflection": "如果圣杯王后不是答案，它要求你保留哪一个问题？",
+      "misreading": "把单张牌当作事件保证，或把逆位等同于坏事。",
+      "evidence": {
+        "record_id": "RSCH-0069",
+        "source_ids": [
+          "SRC-0108"
+        ],
+        "rights": "public_domain_verified",
+        "translation_status": "machine_draft",
+        "book_t": true
+      }
+    },
+    {
+      "card_id": "RWS-49",
+      "name_zh": "圣杯国王",
+      "arcana": "minor",
+      "tradition": "RWS / Waite 1910/1922",
+      "core": "他左手持短权杖，右手持大杯",
+      "upright": "他左手持短权杖，右手持大杯；王座设在海上；一边有船航行，另一边有海豚跃起。隐含之意是：圣杯记号自然指水，而水出现在所有宫廷牌中。公正的男子、商人、法律或神职人士；负责任、愿意帮助问卜者；也指公平、艺术与科学，包括以科学、法律、艺术为业者；创造性的智力。",
+      "reversed": "不诚实、两面派的人；欺诈、勒索、不义、恶习、丑闻、掠夺、重大损失。\n**注**：divinity 在此指神职/神学，不译“神性”。",
+      "contradiction": "正位与逆位并置时，圣杯国王的张力在于“他左手持短权杖，右手持大杯”是否被推进、内化或过度。",
+      "situations": "适合阅读情感与关系主题中的具体处境；不适用于确定性预测。",
+      "action": "把圣杯国王当作观察条件，而不是命令。",
+      "emotion": "情感层：情感与关系的体验需要被命名，而不是被判决。",
+      "career": "工作/创作层：情感与关系的条件与代价需要被说明。",
+      "relationship": "关系层：只讨论提问者可见的参与方式，不读心。",
+      "reflection": "如果圣杯国王不是答案，它要求你保留哪一个问题？",
+      "misreading": "把单张牌当作事件保证，或把逆位等同于坏事。",
+      "evidence": {
+        "record_id": "RSCH-0068",
+        "source_ids": [
+          "SRC-0108"
+        ],
+        "rights": "public_domain_verified",
+        "translation_status": "machine_draft",
+        "book_t": true
+      }
+    },
+    {
+      "card_id": "RWS-50",
+      "name_zh": "宝剑王牌",
+      "arcana": "minor",
+      "tradition": "RWS / Waite 1910/1922",
+      "core": "一只手从云中伸出，握住一把剑，剑尖被王冠环绕",
+      "upright": "一只手从云中伸出，握住一把剑，剑尖被王冠环绕。胜利、一切事物中的过度、征服、力量的胜利。这是一张大力之牌，在爱中如在恨中。王冠可能带有远高于通常算命领域的意义。",
+      "reversed": "同上，但结果灾难性；另一说指受孕、分娩、增加、繁多。\n**注**：excessive degree 译“过度/极致”；Waite 保留王冠的更高意义。",
+      "contradiction": "正位与逆位并置时，宝剑王牌的张力在于“一只手从云中伸出，握住一把剑，剑尖被王冠环绕”是否被推进、内化或过度。",
+      "situations": "适合阅读思维与冲突主题中的具体处境；不适用于确定性预测。",
+      "action": "把宝剑王牌当作观察条件，而不是命令。",
+      "emotion": "情感层：思维与冲突的体验需要被命名，而不是被判决。",
+      "career": "工作/创作层：思维与冲突的条件与代价需要被说明。",
+      "relationship": "关系层：只讨论提问者可见的参与方式，不读心。",
+      "reflection": "如果宝剑王牌不是答案，它要求你保留哪一个问题？",
+      "misreading": "把单张牌当作事件保证，或把逆位等同于坏事。",
+      "evidence": {
+        "record_id": "RSCH-0095",
+        "source_ids": [
+          "SRC-0108"
+        ],
+        "rights": "public_domain_verified",
+        "translation_status": "machine_draft",
+        "book_t": true
+      }
+    },
+    {
+      "card_id": "RWS-51",
+      "name_zh": "宝剑二",
+      "arcana": "minor",
+      "tradition": "RWS / Waite 1910/1922",
+      "core": "一个蒙眼女性在双肩上平衡两把剑",
+      "upright": "一个蒙眼女性在双肩上平衡两把剑。顺从及其暗示的平衡、勇气、友谊、武装状态中的和睦；另一读法给出温柔、 affection、亲密。和谐暗示及其他有利读法必须有限定地看，因为宝剑一般而言并不象征人间事务中的仁慈力量。",
+      "reversed": "欺骗、虚假、两面、不忠。\n**注**：concord in a state of arms 译“武装状态下的和睦”；Waite 明确警告宝剑的“有利”读法。",
+      "contradiction": "正位与逆位并置时，宝剑二的张力在于“一个蒙眼女性在双肩上平衡两把剑”是否被推进、内化或过度。",
+      "situations": "适合阅读思维与冲突主题中的具体处境；不适用于确定性预测。",
+      "action": "把宝剑二当作观察条件，而不是命令。",
+      "emotion": "情感层：思维与冲突的体验需要被命名，而不是被判决。",
+      "career": "工作/创作层：思维与冲突的条件与代价需要被说明。",
+      "relationship": "关系层：只讨论提问者可见的参与方式，不读心。",
+      "reflection": "如果宝剑二不是答案，它要求你保留哪一个问题？",
+      "misreading": "把单张牌当作事件保证，或把逆位等同于坏事。",
+      "evidence": {
+        "record_id": "RSCH-0094",
+        "source_ids": [
+          "SRC-0108"
+        ],
+        "rights": "public_domain_verified",
+        "translation_status": "machine_draft",
+        "book_t": true
+      }
+    },
+    {
+      "card_id": "RWS-52",
+      "name_zh": "宝剑三",
+      "arcana": "minor",
+      "tradition": "RWS / Waite 1910/1922",
+      "core": "三把剑刺穿一颗心",
+      "upright": "三把剑刺穿一颗心；背后有云与雨。移除、缺席、延迟、分裂、破裂、驱散，以及设计自然表示的一切；这些太简单明显，无须逐一列举。",
+      "reversed": "精神错乱/疏离、错误、损失、分心、混乱、困惑。\n**注**：mental alienation 译“精神疏离/错乱”，保留历史词。",
+      "contradiction": "正位与逆位并置时，宝剑三的张力在于“三把剑刺穿一颗心”是否被推进、内化或过度。",
+      "situations": "适合阅读思维与冲突主题中的具体处境；不适用于确定性预测。",
+      "action": "把宝剑三当作观察条件，而不是命令。",
+      "emotion": "情感层：思维与冲突的体验需要被命名，而不是被判决。",
+      "career": "工作/创作层：思维与冲突的条件与代价需要被说明。",
+      "relationship": "关系层：只讨论提问者可见的参与方式，不读心。",
+      "reflection": "如果宝剑三不是答案，它要求你保留哪一个问题？",
+      "misreading": "把单张牌当作事件保证，或把逆位等同于坏事。",
+      "evidence": {
+        "record_id": "RSCH-0093",
+        "source_ids": [
+          "SRC-0108"
+        ],
+        "rights": "public_domain_verified",
+        "translation_status": "machine_draft",
+        "book_t": true
+      }
+    },
+    {
+      "card_id": "RWS-53",
+      "name_zh": "宝剑四",
+      "arcana": "minor",
+      "tradition": "RWS / Waite 1910/1922",
+      "core": "一个骑士的雕像呈祈祷姿势，全身平卧于墓上",
+      "upright": "一个骑士的雕像呈祈祷姿势，全身平卧于墓上。警戒、退隐、孤独、隐士的安息、流放、坟墓与棺材。正是最后这些提示了设计。",
+      "reversed": "明智的管理、谨慎、节约、贪婪、预防、遗嘱。\n**注**：effigy 译“雕像/卧像”；Waite 说设计由“墓/棺”而来。",
+      "contradiction": "正位与逆位并置时，宝剑四的张力在于“一个骑士的雕像呈祈祷姿势，全身平卧于墓上”是否被推进、内化或过度。",
+      "situations": "适合阅读思维与冲突主题中的具体处境；不适用于确定性预测。",
+      "action": "把宝剑四当作观察条件，而不是命令。",
+      "emotion": "情感层：思维与冲突的体验需要被命名，而不是被判决。",
+      "career": "工作/创作层：思维与冲突的条件与代价需要被说明。",
+      "relationship": "关系层：只讨论提问者可见的参与方式，不读心。",
+      "reflection": "如果宝剑四不是答案，它要求你保留哪一个问题？",
+      "misreading": "把单张牌当作事件保证，或把逆位等同于坏事。",
+      "evidence": {
+        "record_id": "RSCH-0092",
+        "source_ids": [
+          "SRC-0108"
+        ],
+        "rights": "public_domain_verified",
+        "translation_status": "machine_draft",
+        "book_t": true
+      }
+    },
+    {
+      "card_id": "RWS-54",
+      "name_zh": "宝剑五",
+      "arcana": "minor",
+      "tradition": "RWS / Waite 1910/1922",
+      "core": "一个轻蔑的男人目送两个退去、沮丧的人",
+      "upright": "一个轻蔑的男人目送两个退去、沮丧的人。他们的剑在地上。他左肩扛着另外两把，右手持第三把，剑尖朝地。他是占领战场的主人。贬黜、毁灭、撤销、恶名、耻辱、损失，及其变体与类似义。",
+      "reversed": "同上；埋葬与丧礼。\n**注**：revocation 译“撤销/召回”；obsequies 译“丧礼”。",
+      "contradiction": "正位与逆位并置时，宝剑五的张力在于“一个轻蔑的男人目送两个退去、沮丧的人”是否被推进、内化或过度。",
+      "situations": "适合阅读思维与冲突主题中的具体处境；不适用于确定性预测。",
+      "action": "把宝剑五当作观察条件，而不是命令。",
+      "emotion": "情感层：思维与冲突的体验需要被命名，而不是被判决。",
+      "career": "工作/创作层：思维与冲突的条件与代价需要被说明。",
+      "relationship": "关系层：只讨论提问者可见的参与方式，不读心。",
+      "reflection": "如果宝剑五不是答案，它要求你保留哪一个问题？",
+      "misreading": "把单张牌当作事件保证，或把逆位等同于坏事。",
+      "evidence": {
+        "record_id": "RSCH-0032",
+        "source_ids": [
+          "SRC-0108",
+          "SRC-0140"
+        ],
+        "rights": "public_domain_verified",
+        "translation_status": "machine_draft",
+        "book_t": true
+      }
+    },
+    {
+      "card_id": "RWS-55",
+      "name_zh": "宝剑六",
+      "arcana": "minor",
+      "tradition": "RWS / Waite 1910/1922",
+      "core": "一个摆渡者用平底船把乘客载向彼岸",
+      "upright": "一个摆渡者用平底船把乘客载向彼岸。航程平稳；由于负载轻，可以看出这工作并未超出他的力量。水路旅行、路线、道路、使者、专员、权宜手段。",
+      "reversed": "宣告、忏悔、公开；有一说指求婚。\n**注**：punt 译“平底船”；commissionary 译“专员/受托者”。",
+      "contradiction": "正位与逆位并置时，宝剑六的张力在于“一个摆渡者用平底船把乘客载向彼岸”是否被推进、内化或过度。",
+      "situations": "适合阅读思维与冲突主题中的具体处境；不适用于确定性预测。",
+      "action": "把宝剑六当作观察条件，而不是命令。",
+      "emotion": "情感层：思维与冲突的体验需要被命名，而不是被判决。",
+      "career": "工作/创作层：思维与冲突的条件与代价需要被说明。",
+      "relationship": "关系层：只讨论提问者可见的参与方式，不读心。",
+      "reflection": "如果宝剑六不是答案，它要求你保留哪一个问题？",
+      "misreading": "把单张牌当作事件保证，或把逆位等同于坏事。",
+      "evidence": {
+        "record_id": "RSCH-0090",
+        "source_ids": [
+          "SRC-0108"
+        ],
+        "rights": "public_domain_verified",
+        "translation_status": "machine_draft",
+        "book_t": true
+      }
+    },
+    {
+      "card_id": "RWS-56",
+      "name_zh": "宝剑七",
+      "arcana": "minor",
+      "tradition": "RWS / Waite 1910/1922",
+      "core": "一个男人正迅速带走五把剑",
+      "upright": "一个男人正迅速带走五把剑；牌中另外两把仍插在地上。近处有营地。设计、尝试、愿望、希望、信心；也指争吵、可能失败的计划、烦恼。设计在含义上不确定，因为诸意义彼此差异很大。",
+      "reversed": "好建议、劝告、教导、诽谤、饶舌。\n**注**：design 双关“图谋/设计”；Waite 自己说意义不确定。",
+      "contradiction": "正位与逆位并置时，宝剑七的张力在于“一个男人正迅速带走五把剑”是否被推进、内化或过度。",
+      "situations": "适合阅读思维与冲突主题中的具体处境；不适用于确定性预测。",
+      "action": "把宝剑七当作观察条件，而不是命令。",
+      "emotion": "情感层：思维与冲突的体验需要被命名，而不是被判决。",
+      "career": "工作/创作层：思维与冲突的条件与代价需要被说明。",
+      "relationship": "关系层：只讨论提问者可见的参与方式，不读心。",
+      "reflection": "如果宝剑七不是答案，它要求你保留哪一个问题？",
+      "misreading": "把单张牌当作事件保证，或把逆位等同于坏事。",
+      "evidence": {
+        "record_id": "RSCH-0089",
+        "source_ids": [
+          "SRC-0108"
+        ],
+        "rights": "public_domain_verified",
+        "translation_status": "machine_draft",
+        "book_t": true
+      }
+    },
+    {
+      "card_id": "RWS-57",
+      "name_zh": "宝剑八",
+      "arcana": "minor",
+      "tradition": "RWS / Waite 1910/1922",
+      "core": "一个女人被捆绑、蒙眼，牌中的剑围着她",
+      "upright": "一个女人被捆绑、蒙眼，牌中的剑围着她。然而这更像是暂时禁闭，而非不可挽回的奴役。坏消息、剧烈懊恼、危机、责难、受束缚的力量、冲突、诽谤；也指疾病。",
+      "reversed": "不安、困难、反对、事故、背叛；未预见之事；宿命。\n**注**：durance 译“禁闭/拘禁”；trammels 译“束缚”。",
+      "contradiction": "正位与逆位并置时，宝剑八的张力在于“一个女人被捆绑、蒙眼，牌中的剑围着她”是否被推进、内化或过度。",
+      "situations": "适合阅读思维与冲突主题中的具体处境；不适用于确定性预测。",
+      "action": "把宝剑八当作观察条件，而不是命令。",
+      "emotion": "情感层：思维与冲突的体验需要被命名，而不是被判决。",
+      "career": "工作/创作层：思维与冲突的条件与代价需要被说明。",
+      "relationship": "关系层：只讨论提问者可见的参与方式，不读心。",
+      "reflection": "如果宝剑八不是答案，它要求你保留哪一个问题？",
+      "misreading": "把单张牌当作事件保证，或把逆位等同于坏事。",
+      "evidence": {
+        "record_id": "RSCH-0088",
+        "source_ids": [
+          "SRC-0108"
+        ],
+        "rights": "public_domain_verified",
+        "translation_status": "machine_draft",
+        "book_t": true
+      }
+    },
+    {
+      "card_id": "RWS-58",
+      "name_zh": "宝剑九",
+      "arcana": "minor",
+      "tradition": "RWS / Waite 1910/1922",
+      "core": "一个人坐在榻上哀哭，宝剑悬在她上方",
+      "upright": "一个人坐在榻上哀哭，宝剑悬在她上方。她仿佛认为没有一种悲伤比得上自己的。这是一张彻底荒凉之牌。死亡、失败、流产/未成、延迟、欺骗、失望、绝望。",
+      "reversed": "监禁、猜疑、怀疑、合理的恐惧、羞耻。\n**注**：miscarriage 可指“流产”或“计划失败”，保留双义。",
+      "contradiction": "正位与逆位并置时，宝剑九的张力在于“一个人坐在榻上哀哭，宝剑悬在她上方”是否被推进、内化或过度。",
+      "situations": "适合阅读思维与冲突主题中的具体处境；不适用于确定性预测。",
+      "action": "把宝剑九当作观察条件，而不是命令。",
+      "emotion": "情感层：思维与冲突的体验需要被命名，而不是被判决。",
+      "career": "工作/创作层：思维与冲突的条件与代价需要被说明。",
+      "relationship": "关系层：只讨论提问者可见的参与方式，不读心。",
+      "reflection": "如果宝剑九不是答案，它要求你保留哪一个问题？",
+      "misreading": "把单张牌当作事件保证，或把逆位等同于坏事。",
+      "evidence": {
+        "record_id": "RSCH-0087",
+        "source_ids": [
+          "SRC-0108"
+        ],
+        "rights": "public_domain_verified",
+        "translation_status": "machine_draft",
+        "book_t": true
+      }
+    },
+    {
+      "card_id": "RWS-59",
+      "name_zh": "宝剑十",
+      "arcana": "minor",
+      "tradition": "RWS / Waite 1910/1922",
+      "core": "一个俯伏的人物，被这张牌所有的剑刺穿",
+      "upright": "一个俯伏的人物，被这张牌所有的剑刺穿。凡设计所暗示者；也指痛苦、折磨、眼泪、悲伤、荒凉。它并非特别表示暴力死亡。",
+      "reversed": "利益、利润、成功、恩宠，但无一永久；也指权力与权威。\n**注**：Waite 明确否定“特别=暴死”，不可按现代“背叛”套语。",
+      "contradiction": "正位与逆位并置时，宝剑十的张力在于“一个俯伏的人物，被这张牌所有的剑刺穿”是否被推进、内化或过度。",
+      "situations": "适合阅读思维与冲突主题中的具体处境；不适用于确定性预测。",
+      "action": "把宝剑十当作观察条件，而不是命令。",
+      "emotion": "情感层：思维与冲突的体验需要被命名，而不是被判决。",
+      "career": "工作/创作层：思维与冲突的条件与代价需要被说明。",
+      "relationship": "关系层：只讨论提问者可见的参与方式，不读心。",
+      "reflection": "如果宝剑十不是答案，它要求你保留哪一个问题？",
+      "misreading": "把单张牌当作事件保证，或把逆位等同于坏事。",
+      "evidence": {
+        "record_id": "RSCH-0086",
+        "source_ids": [
+          "SRC-0108"
+        ],
+        "rights": "public_domain_verified",
+        "translation_status": "machine_draft",
+        "book_t": true
+      }
+    },
+    {
+      "card_id": "RWS-60",
+      "name_zh": "宝剑侍从",
+      "arcana": "minor",
+      "tradition": "RWS / Waite 1910/1922",
+      "core": "一个柔韧、活跃的人物双手竖持一剑，正快步行走",
+      "upright": "一个柔韧、活跃的人物双手竖持一剑，正快步行走。他经过崎岖之地，沿途云层狂乱聚集。他警觉而柔韧，东张西望，仿佛预期的敌人随时可能出现。权威、监督、秘密服务、警戒、侦察、审查，以及属于这些的品质。",
+      "reversed": "这些品质较恶的一面；未预见之事、未准备状态；也暗示疾病。\n**注**：secret service 译“秘密服务/情报工作”，非现代机构名。",
+      "contradiction": "正位与逆位并置时，宝剑侍从的张力在于“一个柔韧、活跃的人物双手竖持一剑，正快步行走”是否被推进、内化或过度。",
+      "situations": "适合阅读思维与冲突主题中的具体处境；不适用于确定性预测。",
+      "action": "把宝剑侍从当作观察条件，而不是命令。",
+      "emotion": "情感层：思维与冲突的体验需要被命名，而不是被判决。",
+      "career": "工作/创作层：思维与冲突的条件与代价需要被说明。",
+      "relationship": "关系层：只讨论提问者可见的参与方式，不读心。",
+      "reflection": "如果宝剑侍从不是答案，它要求你保留哪一个问题？",
+      "misreading": "把单张牌当作事件保证，或把逆位等同于坏事。",
+      "evidence": {
+        "record_id": "RSCH-0085",
+        "source_ids": [
+          "SRC-0108"
+        ],
+        "rights": "public_domain_verified",
+        "translation_status": "machine_draft",
+        "book_t": true
+      }
+    },
+    {
+      "card_id": "RWS-61",
+      "name_zh": "宝剑骑士",
+      "arcana": "minor",
+      "tradition": "RWS / Waite 1910/1922",
+      "core": "他全速骑行，仿佛在驱散敌人",
+      "upright": "他全速骑行，仿佛在驱散敌人。就设计而言，他其实是浪漫骑士精神的原型英雄；几乎可以是 Galahad，其剑迅疾而准确，因为他心地洁净。技巧、勇敢、能力、防卫、机敏、敌意、愤怒、战争、毁灭、对抗、抵抗、毁灭。因此，在一种意义上这张牌表示死亡；但只有靠近其他“宿命”牌时才带此义。",
+      "reversed": "轻率、无能、挥霍。\n**注**：Galahad 保留；in full course 译“全速奔驰”。",
+      "contradiction": "正位与逆位并置时，宝剑骑士的张力在于“他全速骑行，仿佛在驱散敌人”是否被推进、内化或过度。",
+      "situations": "适合阅读思维与冲突主题中的具体处境；不适用于确定性预测。",
+      "action": "把宝剑骑士当作观察条件，而不是命令。",
+      "emotion": "情感层：思维与冲突的体验需要被命名，而不是被判决。",
+      "career": "工作/创作层：思维与冲突的条件与代价需要被说明。",
+      "relationship": "关系层：只讨论提问者可见的参与方式，不读心。",
+      "reflection": "如果宝剑骑士不是答案，它要求你保留哪一个问题？",
+      "misreading": "把单张牌当作事件保证，或把逆位等同于坏事。",
+      "evidence": {
+        "record_id": "RSCH-0084",
+        "source_ids": [
+          "SRC-0108"
+        ],
+        "rights": "public_domain_verified",
+        "translation_status": "machine_draft",
+        "book_t": true
+      }
+    },
+    {
+      "card_id": "RWS-62",
+      "name_zh": "宝剑王后",
+      "arcana": "minor",
+      "tradition": "RWS / Waite 1910/1922",
+      "core": "她右手将武器竖直举起，剑柄靠在王座扶手上",
+      "upright": "她右手将武器竖直举起，剑柄靠在王座扶手上；左手伸出，手臂抬起；面容严厉却受磨炼，暗示她熟悉悲伤。她不代表怜悯；尽管有剑，也几乎不是力量的象征。守寡、女性的悲伤与窘迫、缺席、不育、哀悼、匮乏、分离。",
+      "reversed": "恶意、偏执、诡计、假正经、灾祸、欺骗。\n**注**：chastened 译“受磨炼/被惩戒”；prudery 译“假正经/过度拘谨”。",
+      "contradiction": "正位与逆位并置时，宝剑王后的张力在于“她右手将武器竖直举起，剑柄靠在王座扶手上”是否被推进、内化或过度。",
+      "situations": "适合阅读思维与冲突主题中的具体处境；不适用于确定性预测。",
+      "action": "把宝剑王后当作观察条件，而不是命令。",
+      "emotion": "情感层：思维与冲突的体验需要被命名，而不是被判决。",
+      "career": "工作/创作层：思维与冲突的条件与代价需要被说明。",
+      "relationship": "关系层：只讨论提问者可见的参与方式，不读心。",
+      "reflection": "如果宝剑王后不是答案，它要求你保留哪一个问题？",
+      "misreading": "把单张牌当作事件保证，或把逆位等同于坏事。",
+      "evidence": {
+        "record_id": "RSCH-0083",
+        "source_ids": [
+          "SRC-0108"
+        ],
+        "rights": "public_domain_verified",
+        "translation_status": "machine_draft",
+        "book_t": true
+      }
+    },
+    {
+      "card_id": "RWS-63",
+      "name_zh": "宝剑国王",
+      "arcana": "minor",
+      "tradition": "RWS / Waite 1910/1922",
+      "core": "他坐着审判，手持本花色出鞘的记号",
+      "upright": "他坐着审判，手持本花色出鞘的记号。他当然令人想到大阿卡那中传统的“正义”象征，也可能代表这一德性；但按其职分，他更是生杀之力。凡从“审判”观念及其一切关联中生出者——权力、命令、权威、好战的智性、法律、王冠的官职等等。",
+      "reversed": "残酷、乖僻、野蛮、背信、恶意。\n**注**：militant intelligence 译“好战的智性”，不译“军事智能”。",
+      "contradiction": "正位与逆位并置时，宝剑国王的张力在于“他坐着审判，手持本花色出鞘的记号”是否被推进、内化或过度。",
+      "situations": "适合阅读思维与冲突主题中的具体处境；不适用于确定性预测。",
+      "action": "把宝剑国王当作观察条件，而不是命令。",
+      "emotion": "情感层：思维与冲突的体验需要被命名，而不是被判决。",
+      "career": "工作/创作层：思维与冲突的条件与代价需要被说明。",
+      "relationship": "关系层：只讨论提问者可见的参与方式，不读心。",
+      "reflection": "如果宝剑国王不是答案，它要求你保留哪一个问题？",
+      "misreading": "把单张牌当作事件保证，或把逆位等同于坏事。",
+      "evidence": {
+        "record_id": "RSCH-0082",
+        "source_ids": [
+          "SRC-0108"
+        ],
+        "rights": "public_domain_verified",
+        "translation_status": "machine_draft",
+        "book_t": true
+      }
+    },
+    {
+      "card_id": "RWS-64",
+      "name_zh": "星币王牌",
+      "arcana": "minor",
+      "tradition": "RWS / Waite 1910/1922",
+      "core": "一只手——照例从云中伸出——举起一枚星币",
+      "upright": "一只手——照例从云中伸出——举起一枚星币。完美满足、福乐、狂喜；也指迅速的消息/智力；黄金。",
+      "reversed": "财富的恶的一面、坏消息/坏智性；也指巨大财富。无论如何，它显示繁荣、舒适的物质条件；但这些是否对拥有者有利，取决于牌是否逆位。\n**注**：intelligence 双关“消息/智力”，保留两义；Waite 以正逆判利益。",
+      "contradiction": "正位与逆位并置时，星币王牌的张力在于“一只手——照例从云中伸出——举起一枚星币”是否被推进、内化或过度。",
+      "situations": "适合阅读资源与建造主题中的具体处境；不适用于确定性预测。",
+      "action": "把星币王牌当作观察条件，而不是命令。",
+      "emotion": "情感层：资源与建造的体验需要被命名，而不是被判决。",
+      "career": "工作/创作层：资源与建造的条件与代价需要被说明。",
+      "relationship": "关系层：只讨论提问者可见的参与方式，不读心。",
+      "reflection": "如果星币王牌不是答案，它要求你保留哪一个问题？",
+      "misreading": "把单张牌当作事件保证，或把逆位等同于坏事。",
+      "evidence": {
+        "record_id": "RSCH-0109",
+        "source_ids": [
+          "SRC-0108"
+        ],
+        "rights": "public_domain_verified",
+        "translation_status": "machine_draft",
+        "book_t": true
+      }
+    },
+    {
+      "card_id": "RWS-65",
+      "name_zh": "星币二",
+      "arcana": "minor",
+      "tradition": "RWS / Waite 1910/1922",
+      "core": "一个青年正在跳舞，两手各持一枚星币，两枚由一条像倒置数字 8 的无尽之绳相连",
+      "upright": "一个青年正在跳舞，两手各持一枚星币，两枚由一条像倒置数字 8 的无尽之绳相连。一方面，它被表现为欢乐、娱乐及其关联之牌，这也是设计主题；但它也被读作书面消息与信息，以及障碍、激动、麻烦、纠纷。",
+      "reversed": "强作的欢乐、模拟的享受、字面意义、笔迹、作文、汇票。\n**注**：letters of exchange 译“汇票/兑换书”；embroilment 译“纠纷/牵连”。",
+      "contradiction": "正位与逆位并置时，星币二的张力在于“一个青年正在跳舞，两手各持一枚星币，两枚由一条像倒置数字 8”是否被推进、内化或过度。",
+      "situations": "适合阅读资源与建造主题中的具体处境；不适用于确定性预测。",
+      "action": "把星币二当作观察条件，而不是命令。",
+      "emotion": "情感层：资源与建造的体验需要被命名，而不是被判决。",
+      "career": "工作/创作层：资源与建造的条件与代价需要被说明。",
+      "relationship": "关系层：只讨论提问者可见的参与方式，不读心。",
+      "reflection": "如果星币二不是答案，它要求你保留哪一个问题？",
+      "misreading": "把单张牌当作事件保证，或把逆位等同于坏事。",
+      "evidence": {
+        "record_id": "RSCH-0108",
+        "source_ids": [
+          "SRC-0108"
+        ],
+        "rights": "public_domain_verified",
+        "translation_status": "machine_draft",
+        "book_t": true
+      }
+    },
+    {
+      "card_id": "RWS-66",
+      "name_zh": "星币三",
+      "arcana": "minor",
+      "tradition": "RWS / Waite 1910/1922",
+      "core": "一个雕刻师在修道院中工作",
+      "upright": "一个雕刻师在修道院中工作。可与钱币八的设计比较：那里的学徒或业余者已得到报偿，现在认真工作。行业、手艺、熟练劳动；但通常被视为高贵、贵族、名声、荣耀之牌。",
+      "reversed": "平庸——在工作及其他方面、幼稚、狭隘、软弱。\n**注**：métier 保留法文“行业/本行”。",
+      "contradiction": "正位与逆位并置时，星币三的张力在于“一个雕刻师在修道院中工作”是否被推进、内化或过度。",
+      "situations": "适合阅读资源与建造主题中的具体处境；不适用于确定性预测。",
+      "action": "把星币三当作观察条件，而不是命令。",
+      "emotion": "情感层：资源与建造的体验需要被命名，而不是被判决。",
+      "career": "工作/创作层：资源与建造的条件与代价需要被说明。",
+      "relationship": "关系层：只讨论提问者可见的参与方式，不读心。",
+      "reflection": "如果星币三不是答案，它要求你保留哪一个问题？",
+      "misreading": "把单张牌当作事件保证，或把逆位等同于坏事。",
+      "evidence": {
+        "record_id": "RSCH-0107",
+        "source_ids": [
+          "SRC-0108"
+        ],
+        "rights": "public_domain_verified",
+        "translation_status": "machine_draft",
+        "book_t": true
+      }
+    },
+    {
+      "card_id": "RWS-67",
+      "name_zh": "星币四",
+      "arcana": "minor",
+      "tradition": "RWS / Waite 1910/1922",
+      "core": "一个戴冠人物，头顶一枚星币，双手双臂紧抱另一枚",
+      "upright": "一个戴冠人物，头顶一枚星币，双手双臂紧抱另一枚；两枚星币在他脚下。他紧抓自己所有。财产的保障、紧守所有、礼物、遗赠、继承。",
+      "reversed": "悬置、延迟、反对。\n**注**：surety 译“保障/担保”；cleaving 译“紧附/紧守”。",
+      "contradiction": "正位与逆位并置时，星币四的张力在于“一个戴冠人物，头顶一枚星币，双手双臂紧抱另一枚”是否被推进、内化或过度。",
+      "situations": "适合阅读资源与建造主题中的具体处境；不适用于确定性预测。",
+      "action": "把星币四当作观察条件，而不是命令。",
+      "emotion": "情感层：资源与建造的体验需要被命名，而不是被判决。",
+      "career": "工作/创作层：资源与建造的条件与代价需要被说明。",
+      "relationship": "关系层：只讨论提问者可见的参与方式，不读心。",
+      "reflection": "如果星币四不是答案，它要求你保留哪一个问题？",
+      "misreading": "把单张牌当作事件保证，或把逆位等同于坏事。",
+      "evidence": {
+        "record_id": "RSCH-0106",
+        "source_ids": [
+          "SRC-0108"
+        ],
+        "rights": "public_domain_verified",
+        "translation_status": "machine_draft",
+        "book_t": true
+      }
+    },
+    {
+      "card_id": "RWS-68",
+      "name_zh": "星币五",
+      "arcana": "minor",
+      "tradition": "RWS / Waite 1910/1922",
+      "core": "两个乞讨者在暴风雪中经过一扇亮灯的窗",
+      "upright": "两个乞讨者在暴风雪中经过一扇亮灯的窗。这张牌首先预示物质困难，无论是否以图中所画的贫困形式出现。对某些纸牌占卜者，它是爱与恋人之牌——妻子、丈夫、朋友、情人；也指和谐、亲和。这些替代义无法调和。",
+      "reversed": "无序、混乱、毁灭、不和、放荡。\n**注**：casement 译“窗扇/窗”；Waite 明说两套意义不能调和。",
+      "contradiction": "正位与逆位并置时，星币五的张力在于“两个乞讨者在暴风雪中经过一扇亮灯的窗”是否被推进、内化或过度。",
+      "situations": "适合阅读资源与建造主题中的具体处境；不适用于确定性预测。",
+      "action": "把星币五当作观察条件，而不是命令。",
+      "emotion": "情感层：资源与建造的体验需要被命名，而不是被判决。",
+      "career": "工作/创作层：资源与建造的条件与代价需要被说明。",
+      "relationship": "关系层：只讨论提问者可见的参与方式，不读心。",
+      "reflection": "如果星币五不是答案，它要求你保留哪一个问题？",
+      "misreading": "把单张牌当作事件保证，或把逆位等同于坏事。",
+      "evidence": {
+        "record_id": "RSCH-0105",
+        "source_ids": [
+          "SRC-0108"
+        ],
+        "rights": "public_domain_verified",
+        "translation_status": "machine_draft",
+        "book_t": true
+      }
+    },
+    {
+      "card_id": "RWS-69",
+      "name_zh": "星币六",
+      "arcana": "minor",
+      "tradition": "RWS / Waite 1910/1922",
+      "core": "一个商人模样的人用天平称钱，分给穷困与受苦者",
+      "upright": "一个商人模样的人用天平称钱，分给穷困与受苦者。这既见证他今生的成功，也见证他心地善良。礼物、赠予、满足；另一说指注意、警觉；“现在正是悦纳的时候”、当前繁荣等等。",
+      "reversed": "欲望、贪欲、羡慕、嫉妒、幻象。\n**注**：“accepted time”保留圣经语感，译“悦纳的时候”。",
+      "contradiction": "正位与逆位并置时，星币六的张力在于“一个商人模样的人用天平称钱，分给穷困与受苦者”是否被推进、内化或过度。",
+      "situations": "适合阅读资源与建造主题中的具体处境；不适用于确定性预测。",
+      "action": "把星币六当作观察条件，而不是命令。",
+      "emotion": "情感层：资源与建造的体验需要被命名，而不是被判决。",
+      "career": "工作/创作层：资源与建造的条件与代价需要被说明。",
+      "relationship": "关系层：只讨论提问者可见的参与方式，不读心。",
+      "reflection": "如果星币六不是答案，它要求你保留哪一个问题？",
+      "misreading": "把单张牌当作事件保证，或把逆位等同于坏事。",
+      "evidence": {
+        "record_id": "RSCH-0104",
+        "source_ids": [
+          "SRC-0108"
+        ],
+        "rights": "public_domain_verified",
+        "translation_status": "machine_draft",
+        "book_t": true
+      }
+    },
+    {
+      "card_id": "RWS-70",
+      "name_zh": "星币七",
+      "arcana": "minor",
+      "tradition": "RWS / Waite 1910/1922",
+      "core": "一个青年倚杖，专注看着右侧一丛绿植上挂着的七枚星币",
+      "upright": "一个青年倚杖，专注看着右侧一丛绿植上挂着的七枚星币；可以说这些是他的财宝，他的心也在那里。这些意义极其矛盾；大体上是一张金钱、商业、以物易物之牌；但一种读法给争吵、 quarrel，另一种给天真、灵巧、净化。",
+      "reversed": "关于可能借出的金钱而产生焦虑的理由。\n**注**：purgation 译“净化/清洗”；Waite 明说意义矛盾。",
+      "contradiction": "正位与逆位并置时，星币七的张力在于“一个青年倚杖，专注看着右侧一丛绿植上挂着的七枚星币”是否被推进、内化或过度。",
+      "situations": "适合阅读资源与建造主题中的具体处境；不适用于确定性预测。",
+      "action": "把星币七当作观察条件，而不是命令。",
+      "emotion": "情感层：资源与建造的体验需要被命名，而不是被判决。",
+      "career": "工作/创作层：资源与建造的条件与代价需要被说明。",
+      "relationship": "关系层：只讨论提问者可见的参与方式，不读心。",
+      "reflection": "如果星币七不是答案，它要求你保留哪一个问题？",
+      "misreading": "把单张牌当作事件保证，或把逆位等同于坏事。",
+      "evidence": {
+        "record_id": "RSCH-0103",
+        "source_ids": [
+          "SRC-0108"
+        ],
+        "rights": "public_domain_verified",
+        "translation_status": "machine_draft",
+        "book_t": true
+      }
+    },
+    {
+      "card_id": "RWS-71",
+      "name_zh": "星币八",
+      "arcana": "minor",
+      "tradition": "RWS / Waite 1910/1922",
+      "core": "一个石匠在工作，把成品以“战利品/纪念物”的形式展示",
+      "upright": "一个石匠在工作，把成品以“战利品/纪念物”的形式展示。工作、雇佣、委托、手艺、工艺与商业中的技能，也许处于准备阶段。",
+      "reversed": "落空的野心、虚荣、贪欲、勒索、高利贷。也可能表示拥有技艺——即灵巧心智转向狡诈与阴谋。\n**注**：artist in stone 译“石匠/石雕师”；trophies 译“纪念物/战利品”。",
+      "contradiction": "正位与逆位并置时，星币八的张力在于“一个石匠在工作，把成品以“战利品/纪念物”的形式展示”是否被推进、内化或过度。",
+      "situations": "适合阅读资源与建造主题中的具体处境；不适用于确定性预测。",
+      "action": "把星币八当作观察条件，而不是命令。",
+      "emotion": "情感层：资源与建造的体验需要被命名，而不是被判决。",
+      "career": "工作/创作层：资源与建造的条件与代价需要被说明。",
+      "relationship": "关系层：只讨论提问者可见的参与方式，不读心。",
+      "reflection": "如果星币八不是答案，它要求你保留哪一个问题？",
+      "misreading": "把单张牌当作事件保证，或把逆位等同于坏事。",
+      "evidence": {
+        "record_id": "RSCH-0102",
+        "source_ids": [
+          "SRC-0108"
+        ],
+        "rights": "public_domain_verified",
+        "translation_status": "machine_draft",
+        "book_t": true
+      }
+    },
+    {
+      "card_id": "RWS-72",
+      "name_zh": "星币九",
+      "arcana": "minor",
+      "tradition": "RWS / Waite 1910/1922",
+      "core": "一个女人腕上停着鸟，站在庄园花园中丰盛的葡萄藤之间",
+      "upright": "一个女人腕上停着鸟，站在庄园花园中丰盛的葡萄藤之间。这是一片广阔领地，暗示万物丰足；也许是她自己的产业，见证物质安康。审慎、安全、成功、成就、确信、辨别。",
+      "reversed": "欺诈、欺骗、落空的计划、不诚信。\n**注**：certitude 译“确信”；voided project 译“作废/落空的计划”。",
+      "contradiction": "正位与逆位并置时，星币九的张力在于“一个女人腕上停着鸟，站在庄园花园中丰盛的葡萄藤之间”是否被推进、内化或过度。",
+      "situations": "适合阅读资源与建造主题中的具体处境；不适用于确定性预测。",
+      "action": "把星币九当作观察条件，而不是命令。",
+      "emotion": "情感层：资源与建造的体验需要被命名，而不是被判决。",
+      "career": "工作/创作层：资源与建造的条件与代价需要被说明。",
+      "relationship": "关系层：只讨论提问者可见的参与方式，不读心。",
+      "reflection": "如果星币九不是答案，它要求你保留哪一个问题？",
+      "misreading": "把单张牌当作事件保证，或把逆位等同于坏事。",
+      "evidence": {
+        "record_id": "RSCH-0101",
+        "source_ids": [
+          "SRC-0108"
+        ],
+        "rights": "public_domain_verified",
+        "translation_status": "machine_draft",
+        "book_t": true
+      }
+    },
+    {
+      "card_id": "RWS-73",
+      "name_zh": "星币十",
+      "arcana": "minor",
+      "tradition": "RWS / Waite 1910/1922",
+      "core": "一男一女站在通向房屋与领地的拱门下",
+      "upright": "一男一女站在通向房屋与领地的拱门下。他们带着一个孩子；孩子好奇地看着两条狗向前景中坐着的老人迎去，孩子的手放在其中一条狗身上。收益、财富；家族事务、档案、出身、家族居所。",
+      "reversed": "偶然、宿命、损失、抢劫、赌博；有时指礼物、嫁妆、养老金。\n**注**：extraction 译“出身/家世”；games of hazard 译“赌博/碰运气”。",
+      "contradiction": "正位与逆位并置时，星币十的张力在于“一男一女站在通向房屋与领地的拱门下”是否被推进、内化或过度。",
+      "situations": "适合阅读资源与建造主题中的具体处境；不适用于确定性预测。",
+      "action": "把星币十当作观察条件，而不是命令。",
+      "emotion": "情感层：资源与建造的体验需要被命名，而不是被判决。",
+      "career": "工作/创作层：资源与建造的条件与代价需要被说明。",
+      "relationship": "关系层：只讨论提问者可见的参与方式，不读心。",
+      "reflection": "如果星币十不是答案，它要求你保留哪一个问题？",
+      "misreading": "把单张牌当作事件保证，或把逆位等同于坏事。",
+      "evidence": {
+        "record_id": "RSCH-0100",
+        "source_ids": [
+          "SRC-0108"
+        ],
+        "rights": "public_domain_verified",
+        "translation_status": "machine_draft",
+        "book_t": true
+      }
+    },
+    {
+      "card_id": "RWS-74",
+      "name_zh": "星币侍从",
+      "arcana": "minor",
+      "tradition": "RWS / Waite 1910/1922",
+      "core": "一个青年专注凝视悬在他举起双手之上的星币",
+      "upright": "一个青年专注凝视悬在他举起双手之上的星币。他缓慢移动，对周围事物无所知觉。专注、学习、学问、反思；另一说指消息、信息及其带来者；也指规则、管理。",
+      "reversed": "挥霍、放荡、慷慨、奢侈；不利消息。\n**注**：application 译“专注/用功”；prodigality 译“挥霍”。",
+      "contradiction": "正位与逆位并置时，星币侍从的张力在于“一个青年专注凝视悬在他举起双手之上的星币”是否被推进、内化或过度。",
+      "situations": "适合阅读资源与建造主题中的具体处境；不适用于确定性预测。",
+      "action": "把星币侍从当作观察条件，而不是命令。",
+      "emotion": "情感层：资源与建造的体验需要被命名，而不是被判决。",
+      "career": "工作/创作层：资源与建造的条件与代价需要被说明。",
+      "relationship": "关系层：只讨论提问者可见的参与方式，不读心。",
+      "reflection": "如果星币侍从不是答案，它要求你保留哪一个问题？",
+      "misreading": "把单张牌当作事件保证，或把逆位等同于坏事。",
+      "evidence": {
+        "record_id": "RSCH-0099",
+        "source_ids": [
+          "SRC-0108"
+        ],
+        "rights": "public_domain_verified",
+        "translation_status": "machine_draft",
+        "book_t": true
+      }
+    },
+    {
+      "card_id": "RWS-75",
+      "name_zh": "星币骑士",
+      "arcana": "minor",
+      "tradition": "RWS / Waite 1910/1922",
+      "core": "他骑一匹缓慢、耐久、沉重的马，其外貌与马相应",
+      "upright": "他骑一匹缓慢、耐久、沉重的马，其外貌与马相应。他展示自己的象征，却不向其中观看。实用、有用、利益、责任、正直——全在正常而外在的层面。",
+      "reversed": "惰性、闲散、那种安息、停滞；也指平静、沮丧、粗心。\n**注**：interest 在此为“利益/关切”，非“兴趣”。",
+      "contradiction": "正位与逆位并置时，星币骑士的张力在于“他骑一匹缓慢、耐久、沉重的马，其外貌与马相应”是否被推进、内化或过度。",
+      "situations": "适合阅读资源与建造主题中的具体处境；不适用于确定性预测。",
+      "action": "把星币骑士当作观察条件，而不是命令。",
+      "emotion": "情感层：资源与建造的体验需要被命名，而不是被判决。",
+      "career": "工作/创作层：资源与建造的条件与代价需要被说明。",
+      "relationship": "关系层：只讨论提问者可见的参与方式，不读心。",
+      "reflection": "如果星币骑士不是答案，它要求你保留哪一个问题？",
+      "misreading": "把单张牌当作事件保证，或把逆位等同于坏事。",
+      "evidence": {
+        "record_id": "RSCH-0098",
+        "source_ids": [
+          "SRC-0108"
+        ],
+        "rights": "public_domain_verified",
+        "translation_status": "machine_draft",
+        "book_t": true
+      }
+    },
+    {
+      "card_id": "RWS-76",
+      "name_zh": "星币王后",
+      "arcana": "minor",
+      "tradition": "RWS / Waite 1910/1922",
+      "core": "面容暗示一个深色女子，其品质可概括为“灵魂的伟大”",
+      "upright": "面容暗示一个深色女子，其品质可概括为“灵魂的伟大”；她也有严肃的智性气质；她凝视自己的象征，也许能在其中看见世界。富足、慷慨、壮丽、安全、自由。",
+      "reversed": "邪恶、猜疑、悬置、恐惧、不信任。\n**注**：greatness of soul 译“灵魂的伟大”，保留 Waite 的 soul 术语。",
+      "contradiction": "正位与逆位并置时，星币王后的张力在于“面容暗示一个深色女子，其品质可概括为“灵魂的伟大””是否被推进、内化或过度。",
+      "situations": "适合阅读资源与建造主题中的具体处境；不适用于确定性预测。",
+      "action": "把星币王后当作观察条件，而不是命令。",
+      "emotion": "情感层：资源与建造的体验需要被命名，而不是被判决。",
+      "career": "工作/创作层：资源与建造的条件与代价需要被说明。",
+      "relationship": "关系层：只讨论提问者可见的参与方式，不读心。",
+      "reflection": "如果星币王后不是答案，它要求你保留哪一个问题？",
+      "misreading": "把单张牌当作事件保证，或把逆位等同于坏事。",
+      "evidence": {
+        "record_id": "RSCH-0097",
+        "source_ids": [
+          "SRC-0108"
+        ],
+        "rights": "public_domain_verified",
+        "translation_status": "machine_draft",
+        "book_t": true
+      }
+    },
+    {
+      "card_id": "RWS-77",
+      "name_zh": "星币国王",
+      "arcana": "minor",
+      "tradition": "RWS / Waite 1910/1922",
+      "core": "人物无须特别描述",
+      "upright": "人物无须特别描述；面容较深，也暗示勇气，但性情有些迟钝。应注意王座上反复出现的公牛头。本花色的记号在整副牌中以五角星刻绘或装饰，象征人性中四元素的对应，以及支配它们者。在许多旧塔罗牌中，这花色代表流通钱币、金钱、deniers。我并未发明“星币”替代，也不特别维护另一名称；但占卜义的共识倾向于“某种改变”，因为这些牌并不恰好专谈金钱问题。英勇、实现性的智力、商业与正常智性才能，有时是数学天赋及此类成就；在这些道路上的成功。",
+      "reversed": "恶习、软弱、丑陋、乖僻、腐败、危险。\n**注**：deniers 保留原词；lethargic 译“迟钝/ lethargic”，不是医学诊断。",
+      "contradiction": "正位与逆位并置时，星币国王的张力在于“人物无须特别描述”是否被推进、内化或过度。",
+      "situations": "适合阅读资源与建造主题中的具体处境；不适用于确定性预测。",
+      "action": "把星币国王当作观察条件，而不是命令。",
+      "emotion": "情感层：资源与建造的体验需要被命名，而不是被判决。",
+      "career": "工作/创作层：资源与建造的条件与代价需要被说明。",
+      "relationship": "关系层：只讨论提问者可见的参与方式，不读心。",
+      "reflection": "如果星币国王不是答案，它要求你保留哪一个问题？",
+      "misreading": "把单张牌当作事件保证，或把逆位等同于坏事。",
+      "evidence": {
+        "record_id": "RSCH-0096",
+        "source_ids": [
+          "SRC-0108"
+        ],
+        "rights": "public_domain_verified",
+        "translation_status": "machine_draft",
+        "book_t": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>秘典 · 秘仪</title>
+<meta name="description" content="秘仪七十八张牌的公共索引：牌面、研究深度、来源与权利。" />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" /><link rel="preload" href="/fonts/zh/noto-serif/NotoSerifSC-400.subset.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/zh/noto-sans/NotoSansSC-400.subset.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/src/styles/fonts-zh.css" /><link rel="stylesheet" href="/src/styles/tokens.css" /><link rel="stylesheet" href="/src/styles/base.css" /><link rel="stylesheet" href="/src/styles/zh.css" /><link rel="stylesheet" href="/src/styles/atlas.css" />
+</head>
+<body class="atlas folio">
+<div class="grain" aria-hidden="true"></div><div class="vignette" aria-hidden="true"></div>
+<header class="header">
+  <a class="brand" href="/"><span class="brand-wordmark brand-b"><span>秘</span><span>仪</span></span><span class="brand-latin">ARCANA</span></a>
+  <nav class="nav" aria-label="主导航"><a href="/">首页</a><a href="/#seal">仪式</a><a href="/atlas.html" aria-current="page">秘典</a><a href="/oracle.html?demo=1">释读</a><a href="/journal.html">手记</a><a href="/collection.html">收藏</a><a href="/decks.html">牌组</a><a href="/constellation.html">星图</a><a href="/timeline.html">时间</a><a href="/settings.html">设置</a><span class="soon">札记 · M5</span></nav>
+</header>
+<main class="atlas-shell">
+  <section class="atlas-hero">
+    <div><p class="eyebrow">一项私人研究实践的公开索引 · ATLAS</p><h1>秘<span class="outline">典</span></h1><p class="cn">七十八张牌的知识地形</p></div>
+    <div><p class="atlas-snapshot" id="atlasSnapshot">本地快照 011a0a8 · 10/22 Part II；观察到的 Atlas 最新 2b2cc2b · 22/22，未接入本次索引。</p>
+    <p class="atlas-intro">每张牌都按它实际拥有的研究深度呈现。基础摘录不会被包装成完成的解释。秘典是一张证据地图，不是完整性的承诺。</p><div class="atlas-stats"><div class="stat"><b>78</b><span>张 RWS 牌 / 知识映射</span></div><div class="stat"><b><i>5</i></b><span>张 L3 深度档案</span></div><div class="stat"><b><i>22</i></b><span>张 Part II 机器翻译</span></div><div class="stat"><b><i>0</i></b><span>张人工审校</span></div></div></div>
+  </section>
+  <div class="atlas-tools">
+    <div class="filters" role="group" aria-label="筛选牌面"><button class="filter on" data-filter="all">全部 78</button><button class="filter" data-filter="major">大阿尔卡那</button><button class="filter" data-filter="Wands">权杖</button><button class="filter" data-filter="Cups">圣杯</button><button class="filter" data-filter="Swords">宝剑</button><button class="filter" data-filter="Pentacles">星币</button><button class="filter" data-filter="deep">仅深度档案</button></div>
+    <label class="search"><span>⌕</span><input id="search" type="search" placeholder="搜索牌名、编号或中文名" autocomplete="off" /></label>
+  </div>
+  <p class="count" id="count">78 张牌</p>
+  <div class="grid" id="grid"></div>
+  <div class="legend"><span><i class="dot deep"></i> 深度档案</span><span><i class="dot base"></i> 仅基础摘录</span><span><i class="dot observed"></i> 图像已实际观察</span><span>图像：RWS 1909/1910 · 公共领域</span></div>
+</main>
+<div class="drawer-bg" id="drawerBg"></div>
+<aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" aria-hidden="true">
+  <button class="drawer-close" id="drawerClose" type="button" aria-label="关闭牌面详情">×</button>
+  <div id="drawerContent"></div>
+</aside>
+<link rel="stylesheet" href="/src/styles/folio.css" />
+<script type="module" src="/src/pages/atlas.js"></script>
+</body>
+</html>

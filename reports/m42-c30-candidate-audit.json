@@ -1,0 +1,252 @@
+{
+  "generated_at": "2026-11-29T15:03:33.371Z",
+  "snapshot": {
+    "id": "atlas-c30bc5e",
+    "commit": "c30bc5e",
+    "records": 1231,
+    "source_count_manifest": 152,
+    "source_records": 152,
+    "atlas_report_source_count": 151,
+    "note": "M66 report 151 vs manifest 152; source type count corrected to SourceDocument (152)."
+  },
+  "waite": {
+    "cards_with_rsch0123": 16,
+    "support": [
+      {
+        "card_id": "RWS-01",
+        "locator": "1. The Magus / Magician / Juggler",
+        "quote_found": false,
+        "translation_found": false,
+        "matching_records": [
+          "RSCH-0034",
+          "RSCH-0110"
+        ],
+        "status": "machine_draft"
+      },
+      {
+        "card_id": "RWS-02",
+        "locator": "2. The High Priestess / Pope Joan",
+        "quote_found": false,
+        "translation_found": false,
+        "matching_records": [
+          "RSCH-0035",
+          "RSCH-0110"
+        ],
+        "status": "machine_draft"
+      },
+      {
+        "card_id": "RWS-03",
+        "locator": "3. The Empress",
+        "quote_found": false,
+        "translation_found": false,
+        "matching_records": [
+          "RSCH-0036",
+          "RSCH-0110"
+        ],
+        "status": "machine_draft"
+      },
+      {
+        "card_id": "RWS-04",
+        "locator": "4. The Emperor",
+        "quote_found": false,
+        "translation_found": false,
+        "matching_records": [
+          "RSCH-0037",
+          "RSCH-0110"
+        ],
+        "status": "machine_draft"
+      },
+      {
+        "card_id": "RWS-05",
+        "locator": "5. The High Priest / Hierophant",
+        "quote_found": false,
+        "translation_found": false,
+        "matching_records": [
+          "RSCH-0038",
+          "RSCH-0110"
+        ],
+        "status": "machine_draft"
+      },
+      {
+        "card_id": "RWS-06",
+        "locator": "6. The Lovers / Marriage",
+        "quote_found": false,
+        "translation_found": false,
+        "matching_records": [
+          "RSCH-0039",
+          "RSCH-0110"
+        ],
+        "status": "machine_draft"
+      },
+      {
+        "card_id": "RWS-07",
+        "locator": "7. The Chariot",
+        "quote_found": false,
+        "translation_found": false,
+        "matching_records": [
+          "RSCH-0040",
+          "RSCH-0110"
+        ],
+        "status": "machine_draft"
+      },
+      {
+        "card_id": "RWS-09",
+        "locator": "9. The Hermit",
+        "quote_found": false,
+        "translation_found": false,
+        "matching_records": [
+          "RSCH-0042",
+          "RSCH-0110"
+        ],
+        "status": "machine_draft"
+      },
+      {
+        "card_id": "RWS-10",
+        "locator": "10. Wheel of Fortune",
+        "quote_found": false,
+        "translation_found": false,
+        "matching_records": [
+          "RSCH-0110"
+        ],
+        "status": "machine_draft"
+      },
+      {
+        "card_id": "RWS-11",
+        "locator": "11. Justice",
+        "quote_found": false,
+        "translation_found": false,
+        "matching_records": [
+          "RSCH-0044",
+          "RSCH-0110"
+        ],
+        "status": "machine_draft"
+      },
+      {
+        "card_id": "RWS-12",
+        "locator": "12. The Hanged Man",
+        "quote_found": false,
+        "translation_found": false,
+        "matching_records": [
+          "RSCH-0031",
+          "RSCH-0110"
+        ],
+        "status": "machine_draft"
+      },
+      {
+        "card_id": "RWS-13",
+        "locator": "13. Death",
+        "quote_found": false,
+        "translation_found": false,
+        "matching_records": [
+          "RSCH-0045",
+          "RSCH-0110"
+        ],
+        "status": "machine_draft"
+      },
+      {
+        "card_id": "RWS-14",
+        "locator": "14. Temperance",
+        "quote_found": false,
+        "translation_found": false,
+        "matching_records": [
+          "RSCH-0046",
+          "RSCH-0110"
+        ],
+        "status": "machine_draft"
+      },
+      {
+        "card_id": "RWS-15",
+        "locator": "15. The Devil",
+        "quote_found": false,
+        "translation_found": false,
+        "matching_records": [
+          "RSCH-0047",
+          "RSCH-0110"
+        ],
+        "status": "machine_draft"
+      },
+      {
+        "card_id": "RWS-18",
+        "locator": "18. The Moon",
+        "quote_found": false,
+        "translation_found": false,
+        "matching_records": [
+          "RSCH-0050",
+          "RSCH-0110"
+        ],
+        "status": "machine_draft"
+      },
+      {
+        "card_id": "RWS-19",
+        "locator": "19. The Sun",
+        "quote_found": false,
+        "translation_found": false,
+        "matching_records": [
+          "RSCH-0051",
+          "RSCH-0110"
+        ],
+        "status": "machine_draft"
+      }
+    ],
+    "all_quote_found": false,
+    "all_translation_found": false,
+    "label": 78,
+    "status_note": "RSCH-0123 is machine_draft; locator updates do not make it human-reviewed."
+  },
+  "book_t": {
+    "cards_present": 78,
+    "translated_cards": 0,
+    "status": "0/7 batches translated (M66); 78 cards have extraction/attribution only"
+  },
+  "relations": {
+    "accepted": 582,
+    "proposed": 182,
+    "derived": 78,
+    "packet_statuses": [
+      "derived"
+    ],
+    "policy": "proposed is not accepted"
+  },
+  "court": {
+    "total": 16,
+    "candidates": 16
+  },
+  "rights": {
+    "metadata_only": 538,
+    "public_domain_verified": 517,
+    "open_license_verified": 130,
+    "restricted": 46
+  },
+  "packets": {
+    "total": 14,
+    "pass": 14
+  },
+  "gaps": [
+    {
+      "id": "KB-01",
+      "task": "Reconcile Atlas M66 151 vs manifest 152 Source counts",
+      "severity": "medium"
+    },
+    {
+      "id": "KB-02",
+      "task": "Translate Book T 7 batches; do not call extraction translation",
+      "severity": "high"
+    },
+    {
+      "id": "KB-03",
+      "task": "Human review 0/78; image observation 3/78; L4 0",
+      "severity": "high"
+    },
+    {
+      "id": "KB-04",
+      "task": "Resolve 23 wikilinks and 16 court candidates",
+      "severity": "medium"
+    },
+    {
+      "id": "KB-05",
+      "task": "Paragraph-level audit of Waite 18 sections / 178 units",
+      "severity": "medium"
+    }
+  ],
+  "status": "REJECTED — 16 card locators do not support card quotes/translations"
+}

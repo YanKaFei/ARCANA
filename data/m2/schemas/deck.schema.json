@@ -1,0 +1,18 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://arcana.local/schemas/deck.schema.json",
+  "title": "Tarot Deck",
+  "type": "object",
+  "required": ["schema_version","deck_id","tradition_id","count","cards"],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "deck_id": {"type": "string"},
+    "tradition_id": {"type": "string"},
+    "name": {"type": "string"},
+    "name_zh": {"type": "string"},
+    "count": {"const": 78},
+    "asset_policy": {"type": "string"},
+    "cards": {"type": "array", "minItems": 78, "maxItems": 78, "items": {"$ref": "card.schema.json"}}
+  },
+  "additionalProperties": true
+}

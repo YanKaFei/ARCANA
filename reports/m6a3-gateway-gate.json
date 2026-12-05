@@ -1,0 +1,70 @@
+{
+  "validClaim": {
+    "status": 503,
+    "body": {
+      "status": "MODEL_BLOCKED",
+      "message": "cloud calls are disabled; set M4_ALLOW_CLOUD=1 explicitly"
+    }
+  },
+  "defectClaim": {
+    "status": 403,
+    "body": {
+      "status": "DEFECT_QUARANTINED",
+      "message": "claim evidence policy blocked"
+    }
+  },
+  "forgedLevel": {
+    "status": 403,
+    "body": {
+      "status": "EVIDENCE_VERIFICATION_FAILED",
+      "message": "server evidence verification failed"
+    }
+  },
+  "noOrigin": {
+    "status": 403,
+    "body": {
+      "status": "ORIGIN_DENIED",
+      "message": "origin not allowed"
+    }
+  },
+  "real_calls": 0,
+  "health": {
+    "ok": true,
+    "service": "arcana-m4-gateway",
+    "allow_cloud": false,
+    "allowed_snapshot": "7c4fc15",
+    "ai_min_evidence": "QUOTE_VERIFIED",
+    "providers": {
+      "mock": {
+        "configured": true,
+        "kind": "local-mock"
+      },
+      "deepseek": {
+        "configured": false,
+        "kind": "openai-compatible"
+      },
+      "openai": {
+        "configured": false,
+        "kind": "openai-compatible"
+      },
+      "anthropic": {
+        "configured": false,
+        "kind": "anthropic"
+      },
+      "ollama": {
+        "configured": false,
+        "kind": "openai-compatible"
+      },
+      "lmstudio": {
+        "configured": false,
+        "kind": "openai-compatible"
+      }
+    },
+    "budget": {
+      "max_calls": 0,
+      "token_budget": 0,
+      "calls": 0,
+      "tokens_used": 0
+    }
+  }
+}

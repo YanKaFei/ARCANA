@@ -1,0 +1,4361 @@
+{
+  "generated_at": "2026-11-29T15:03:56.842Z",
+  "summary": {
+    "snapshot": {
+      "id": "7c4fc15",
+      "commit": "7c4fc15"
+    },
+    "cases": 161,
+    "exact_id_accuracy": 1,
+    "search_cases": 42,
+    "search_precision_at_5": 0.2,
+    "search_hit_rate_at_5": 1,
+    "search_recall_at_5": 0.9881,
+    "mrr": 0.9306,
+    "citation_resolution_rate": 1,
+    "citations_checked": 282,
+    "unknown_accuracy": 1,
+    "negative_cases": 8,
+    "packet_schema_pass": true,
+    "packet_cases": 5,
+    "duplicate_evidence_rate": 0,
+    "tradition_leakage_rate": 0,
+    "unsupported_claim_rate": 0,
+    "missing_knowledge_disclosure_rate": 1,
+    "court_candidates": 16,
+    "court_total": 16,
+    "passed": 161,
+    "failed": 0
+  },
+  "results": [
+    {
+      "id": "exact-RWS-00",
+      "type": "exact-card",
+      "query": "RWS-00",
+      "expected": [
+        "card:RWS-00"
+      ],
+      "actual": [
+        "card:RWS-00"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "RWS-00",
+        "normalized": "rws-00",
+        "strategy": [
+          "exact-card-id"
+        ],
+        "candidates": 0,
+        "exact": "RWS-00",
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        }
+      }
+    },
+    {
+      "id": "exact-RWS-01",
+      "type": "exact-card",
+      "query": "RWS-01",
+      "expected": [
+        "card:RWS-01"
+      ],
+      "actual": [
+        "card:RWS-01"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "RWS-01",
+        "normalized": "rws-01",
+        "strategy": [
+          "exact-card-id"
+        ],
+        "candidates": 0,
+        "exact": "RWS-01",
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        }
+      }
+    },
+    {
+      "id": "exact-RWS-02",
+      "type": "exact-card",
+      "query": "RWS-02",
+      "expected": [
+        "card:RWS-02"
+      ],
+      "actual": [
+        "card:RWS-02"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "RWS-02",
+        "normalized": "rws-02",
+        "strategy": [
+          "exact-card-id"
+        ],
+        "candidates": 0,
+        "exact": "RWS-02",
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        }
+      }
+    },
+    {
+      "id": "exact-RWS-03",
+      "type": "exact-card",
+      "query": "RWS-03",
+      "expected": [
+        "card:RWS-03"
+      ],
+      "actual": [
+        "card:RWS-03"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "RWS-03",
+        "normalized": "rws-03",
+        "strategy": [
+          "exact-card-id"
+        ],
+        "candidates": 0,
+        "exact": "RWS-03",
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        }
+      }
+    },
+    {
+      "id": "exact-RWS-04",
+      "type": "exact-card",
+      "query": "RWS-04",
+      "expected": [
+        "card:RWS-04"
+      ],
+      "actual": [
+        "card:RWS-04"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "RWS-04",
+        "normalized": "rws-04",
+        "strategy": [
+          "exact-card-id"
+        ],
+        "candidates": 0,
+        "exact": "RWS-04",
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        }
+      }
+    },
+    {
+      "id": "exact-RWS-05",
+      "type": "exact-card",
+      "query": "RWS-05",
+      "expected": [
+        "card:RWS-05"
+      ],
+      "actual": [
+        "card:RWS-05"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "RWS-05",
+        "normalized": "rws-05",
+        "strategy": [
+          "exact-card-id"
+        ],
+        "candidates": 0,
+        "exact": "RWS-05",
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        }
+      }
+    },
+    {
+      "id": "exact-RWS-06",
+      "type": "exact-card",
+      "query": "RWS-06",
+      "expected": [
+        "card:RWS-06"
+      ],
+      "actual": [
+        "card:RWS-06"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "RWS-06",
+        "normalized": "rws-06",
+        "strategy": [
+          "exact-card-id"
+        ],
+        "candidates": 0,
+        "exact": "RWS-06",
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        }
+      }
+    },
+    {
+      "id": "exact-RWS-07",
+      "type": "exact-card",
+      "query": "RWS-07",
+      "expected": [
+        "card:RWS-07"
+      ],
+      "actual": [
+        "card:RWS-07"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "RWS-07",
+        "normalized": "rws-07",
+        "strategy": [
+          "exact-card-id"
+        ],
+        "candidates": 0,
+        "exact": "RWS-07",
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        }
+      }
+    },
+    {
+      "id": "exact-RWS-08",
+      "type": "exact-card",
+      "query": "RWS-08",
+      "expected": [
+        "card:RWS-08"
+      ],
+      "actual": [
+        "card:RWS-08"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "RWS-08",
+        "normalized": "rws-08",
+        "strategy": [
+          "exact-card-id"
+        ],
+        "candidates": 0,
+        "exact": "RWS-08",
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        }
+      }
+    },
+    {
+      "id": "exact-RWS-09",
+      "type": "exact-card",
+      "query": "RWS-09",
+      "expected": [
+        "card:RWS-09"
+      ],
+      "actual": [
+        "card:RWS-09"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "RWS-09",
+        "normalized": "rws-09",
+        "strategy": [
+          "exact-card-id"
+        ],
+        "candidates": 0,
+        "exact": "RWS-09",
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        }
+      }
+    },
+    {
+      "id": "exact-RWS-10",
+      "type": "exact-card",
+      "query": "RWS-10",
+      "expected": [
+        "card:RWS-10"
+      ],
+      "actual": [
+        "card:RWS-10"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "RWS-10",
+        "normalized": "rws-10",
+        "strategy": [
+          "exact-card-id"
+        ],
+        "candidates": 0,
+        "exact": "RWS-10",
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        }
+      }
+    },
+    {
+      "id": "exact-RWS-11",
+      "type": "exact-card",
+      "query": "RWS-11",
+      "expected": [
+        "card:RWS-11"
+      ],
+      "actual": [
+        "card:RWS-11"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "RWS-11",
+        "normalized": "rws-11",
+        "strategy": [
+          "exact-card-id"
+        ],
+        "candidates": 0,
+        "exact": "RWS-11",
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        }
+      }
+    },
+    {
+      "id": "exact-RWS-12",
+      "type": "exact-card",
+      "query": "RWS-12",
+      "expected": [
+        "card:RWS-12"
+      ],
+      "actual": [
+        "card:RWS-12"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "RWS-12",
+        "normalized": "rws-12",
+        "strategy": [
+          "exact-card-id"
+        ],
+        "candidates": 0,
+        "exact": "RWS-12",
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        }
+      }
+    },
+    {
+      "id": "exact-RWS-13",
+      "type": "exact-card",
+      "query": "RWS-13",
+      "expected": [
+        "card:RWS-13"
+      ],
+      "actual": [
+        "card:RWS-13"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "RWS-13",
+        "normalized": "rws-13",
+        "strategy": [
+          "exact-card-id"
+        ],
+        "candidates": 0,
+        "exact": "RWS-13",
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        }
+      }
+    },
+    {
+      "id": "exact-RWS-14",
+      "type": "exact-card",
+      "query": "RWS-14",
+      "expected": [
+        "card:RWS-14"
+      ],
+      "actual": [
+        "card:RWS-14"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "RWS-14",
+        "normalized": "rws-14",
+        "strategy": [
+          "exact-card-id"
+        ],
+        "candidates": 0,
+        "exact": "RWS-14",
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        }
+      }
+    },
+    {
+      "id": "exact-RWS-15",
+      "type": "exact-card",
+      "query": "RWS-15",
+      "expected": [
+        "card:RWS-15"
+      ],
+      "actual": [
+        "card:RWS-15"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "RWS-15",
+        "normalized": "rws-15",
+        "strategy": [
+          "exact-card-id"
+        ],
+        "candidates": 0,
+        "exact": "RWS-15",
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        }
+      }
+    },
+    {
+      "id": "exact-RWS-16",
+      "type": "exact-card",
+      "query": "RWS-16",
+      "expected": [
+        "card:RWS-16"
+      ],
+      "actual": [
+        "card:RWS-16"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "RWS-16",
+        "normalized": "rws-16",
+        "strategy": [
+          "exact-card-id"
+        ],
+        "candidates": 0,
+        "exact": "RWS-16",
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        }
+      }
+    },
+    {
+      "id": "exact-RWS-17",
+      "type": "exact-card",
+      "query": "RWS-17",
+      "expected": [
+        "card:RWS-17"
+      ],
+      "actual": [
+        "card:RWS-17"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "RWS-17",
+        "normalized": "rws-17",
+        "strategy": [
+          "exact-card-id"
+        ],
+        "candidates": 0,
+        "exact": "RWS-17",
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        }
+      }
+    },
+    {
+      "id": "exact-RWS-18",
+      "type": "exact-card",
+      "query": "RWS-18",
+      "expected": [
+        "card:RWS-18"
+      ],
+      "actual": [
+        "card:RWS-18"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "RWS-18",
+        "normalized": "rws-18",
+        "strategy": [
+          "exact-card-id"
+        ],
+        "candidates": 0,
+        "exact": "RWS-18",
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        }
+      }
+    },
+    {
+      "id": "exact-RWS-19",
+      "type": "exact-card",
+      "query": "RWS-19",
+      "expected": [
+        "card:RWS-19"
+      ],
+      "actual": [
+        "card:RWS-19"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "RWS-19",
+        "normalized": "rws-19",
+        "strategy": [
+          "exact-card-id"
+        ],
+        "candidates": 0,
+        "exact": "RWS-19",
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        }
+      }
+    },
+    {
+      "id": "exact-RWS-20",
+      "type": "exact-card",
+      "query": "RWS-20",
+      "expected": [
+        "card:RWS-20"
+      ],
+      "actual": [
+        "card:RWS-20"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "RWS-20",
+        "normalized": "rws-20",
+        "strategy": [
+          "exact-card-id"
+        ],
+        "candidates": 0,
+        "exact": "RWS-20",
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        }
+      }
+    },
+    {
+      "id": "exact-RWS-21",
+      "type": "exact-card",
+      "query": "RWS-21",
+      "expected": [
+        "card:RWS-21"
+      ],
+      "actual": [
+        "card:RWS-21"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "RWS-21",
+        "normalized": "rws-21",
+        "strategy": [
+          "exact-card-id"
+        ],
+        "candidates": 0,
+        "exact": "RWS-21",
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        }
+      }
+    },
+    {
+      "id": "exact-RWS-22",
+      "type": "exact-card",
+      "query": "RWS-22",
+      "expected": [
+        "card:RWS-22"
+      ],
+      "actual": [
+        "card:RWS-22"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "RWS-22",
+        "normalized": "rws-22",
+        "strategy": [
+          "exact-card-id"
+        ],
+        "candidates": 0,
+        "exact": "RWS-22",
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        }
+      }
+    },
+    {
+      "id": "exact-RWS-23",
+      "type": "exact-card",
+      "query": "RWS-23",
+      "expected": [
+        "card:RWS-23"
+      ],
+      "actual": [
+        "card:RWS-23"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "RWS-23",
+        "normalized": "rws-23",
+        "strategy": [
+          "exact-card-id"
+        ],
+        "candidates": 0,
+        "exact": "RWS-23",
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        }
+      }
+    },
+    {
+      "id": "exact-RWS-24",
+      "type": "exact-card",
+      "query": "RWS-24",
+      "expected": [
+        "card:RWS-24"
+      ],
+      "actual": [
+        "card:RWS-24"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "RWS-24",
+        "normalized": "rws-24",
+        "strategy": [
+          "exact-card-id"
+        ],
+        "candidates": 0,
+        "exact": "RWS-24",
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        }
+      }
+    },
+    {
+      "id": "exact-RWS-25",
+      "type": "exact-card",
+      "query": "RWS-25",
+      "expected": [
+        "card:RWS-25"
+      ],
+      "actual": [
+        "card:RWS-25"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "RWS-25",
+        "normalized": "rws-25",
+        "strategy": [
+          "exact-card-id"
+        ],
+        "candidates": 0,
+        "exact": "RWS-25",
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        }
+      }
+    },
+    {
+      "id": "exact-RWS-26",
+      "type": "exact-card",
+      "query": "RWS-26",
+      "expected": [
+        "card:RWS-26"
+      ],
+      "actual": [
+        "card:RWS-26"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "RWS-26",
+        "normalized": "rws-26",
+        "strategy": [
+          "exact-card-id"
+        ],
+        "candidates": 0,
+        "exact": "RWS-26",
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        }
+      }
+    },
+    {
+      "id": "exact-RWS-27",
+      "type": "exact-card",
+      "query": "RWS-27",
+      "expected": [
+        "card:RWS-27"
+      ],
+      "actual": [
+        "card:RWS-27"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "RWS-27",
+        "normalized": "rws-27",
+        "strategy": [
+          "exact-card-id"
+        ],
+        "candidates": 0,
+        "exact": "RWS-27",
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        }
+      }
+    },
+    {
+      "id": "exact-RWS-28",
+      "type": "exact-card",
+      "query": "RWS-28",
+      "expected": [
+        "card:RWS-28"
+      ],
+      "actual": [
+        "card:RWS-28"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "RWS-28",
+        "normalized": "rws-28",
+        "strategy": [
+          "exact-card-id"
+        ],
+        "candidates": 0,
+        "exact": "RWS-28",
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        }
+      }
+    },
+    {
+      "id": "exact-RWS-29",
+      "type": "exact-card",
+      "query": "RWS-29",
+      "expected": [
+        "card:RWS-29"
+      ],
+      "actual": [
+        "card:RWS-29"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "RWS-29",
+        "normalized": "rws-29",
+        "strategy": [
+          "exact-card-id"
+        ],
+        "candidates": 0,
+        "exact": "RWS-29",
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        }
+      }
+    },
+    {
+      "id": "exact-RWS-30",
+      "type": "exact-card",
+      "query": "RWS-30",
+      "expected": [
+        "card:RWS-30"
+      ],
+      "actual": [
+        "card:RWS-30"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "RWS-30",
+        "normalized": "rws-30",
+        "strategy": [
+          "exact-card-id"
+        ],
+        "candidates": 0,
+        "exact": "RWS-30",
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        }
+      }
+    },
+    {
+      "id": "exact-RWS-31",
+      "type": "exact-card",
+      "query": "RWS-31",
+      "expected": [
+        "card:RWS-31"
+      ],
+      "actual": [
+        "card:RWS-31"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "RWS-31",
+        "normalized": "rws-31",
+        "strategy": [
+          "exact-card-id"
+        ],
+        "candidates": 0,
+        "exact": "RWS-31",
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        }
+      }
+    },
+    {
+      "id": "exact-RWS-32",
+      "type": "exact-card",
+      "query": "RWS-32",
+      "expected": [
+        "card:RWS-32"
+      ],
+      "actual": [
+        "card:RWS-32"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "RWS-32",
+        "normalized": "rws-32",
+        "strategy": [
+          "exact-card-id"
+        ],
+        "candidates": 0,
+        "exact": "RWS-32",
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        }
+      }
+    },
+    {
+      "id": "exact-RWS-33",
+      "type": "exact-card",
+      "query": "RWS-33",
+      "expected": [
+        "card:RWS-33"
+      ],
+      "actual": [
+        "card:RWS-33"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "RWS-33",
+        "normalized": "rws-33",
+        "strategy": [
+          "exact-card-id"
+        ],
+        "candidates": 0,
+        "exact": "RWS-33",
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        }
+      }
+    },
+    {
+      "id": "exact-RWS-34",
+      "type": "exact-card",
+      "query": "RWS-34",
+      "expected": [
+        "card:RWS-34"
+      ],
+      "actual": [
+        "card:RWS-34"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "RWS-34",
+        "normalized": "rws-34",
+        "strategy": [
+          "exact-card-id"
+        ],
+        "candidates": 0,
+        "exact": "RWS-34",
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        }
+      }
+    },
+    {
+      "id": "exact-RWS-35",
+      "type": "exact-card",
+      "query": "RWS-35",
+      "expected": [
+        "card:RWS-35"
+      ],
+      "actual": [
+        "card:RWS-35"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "RWS-35",
+        "normalized": "rws-35",
+        "strategy": [
+          "exact-card-id"
+        ],
+        "candidates": 0,
+        "exact": "RWS-35",
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        }
+      }
+    },
+    {
+      "id": "exact-RWS-36",
+      "type": "exact-card",
+      "query": "RWS-36",
+      "expected": [
+        "card:RWS-36"
+      ],
+      "actual": [
+        "card:RWS-36"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "RWS-36",
+        "normalized": "rws-36",
+        "strategy": [
+          "exact-card-id"
+        ],
+        "candidates": 0,
+        "exact": "RWS-36",
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        }
+      }
+    },
+    {
+      "id": "exact-RWS-37",
+      "type": "exact-card",
+      "query": "RWS-37",
+      "expected": [
+        "card:RWS-37"
+      ],
+      "actual": [
+        "card:RWS-37"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "RWS-37",
+        "normalized": "rws-37",
+        "strategy": [
+          "exact-card-id"
+        ],
+        "candidates": 0,
+        "exact": "RWS-37",
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        }
+      }
+    },
+    {
+      "id": "exact-RWS-38",
+      "type": "exact-card",
+      "query": "RWS-38",
+      "expected": [
+        "card:RWS-38"
+      ],
+      "actual": [
+        "card:RWS-38"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "RWS-38",
+        "normalized": "rws-38",
+        "strategy": [
+          "exact-card-id"
+        ],
+        "candidates": 0,
+        "exact": "RWS-38",
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        }
+      }
+    },
+    {
+      "id": "exact-RWS-39",
+      "type": "exact-card",
+      "query": "RWS-39",
+      "expected": [
+        "card:RWS-39"
+      ],
+      "actual": [
+        "card:RWS-39"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "RWS-39",
+        "normalized": "rws-39",
+        "strategy": [
+          "exact-card-id"
+        ],
+        "candidates": 0,
+        "exact": "RWS-39",
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        }
+      }
+    },
+    {
+      "id": "exact-RWS-40",
+      "type": "exact-card",
+      "query": "RWS-40",
+      "expected": [
+        "card:RWS-40"
+      ],
+      "actual": [
+        "card:RWS-40"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "RWS-40",
+        "normalized": "rws-40",
+        "strategy": [
+          "exact-card-id"
+        ],
+        "candidates": 0,
+        "exact": "RWS-40",
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        }
+      }
+    },
+    {
+      "id": "exact-RWS-41",
+      "type": "exact-card",
+      "query": "RWS-41",
+      "expected": [
+        "card:RWS-41"
+      ],
+      "actual": [
+        "card:RWS-41"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "RWS-41",
+        "normalized": "rws-41",
+        "strategy": [
+          "exact-card-id"
+        ],
+        "candidates": 0,
+        "exact": "RWS-41",
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        }
+      }
+    },
+    {
+      "id": "exact-RWS-42",
+      "type": "exact-card",
+      "query": "RWS-42",
+      "expected": [
+        "card:RWS-42"
+      ],
+      "actual": [
+        "card:RWS-42"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "RWS-42",
+        "normalized": "rws-42",
+        "strategy": [
+          "exact-card-id"
+        ],
+        "candidates": 0,
+        "exact": "RWS-42",
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        }
+      }
+    },
+    {
+      "id": "exact-RWS-43",
+      "type": "exact-card",
+      "query": "RWS-43",
+      "expected": [
+        "card:RWS-43"
+      ],
+      "actual": [
+        "card:RWS-43"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "RWS-43",
+        "normalized": "rws-43",
+        "strategy": [
+          "exact-card-id"
+        ],
+        "candidates": 0,
+        "exact": "RWS-43",
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        }
+      }
+    },
+    {
+      "id": "exact-RWS-44",
+      "type": "exact-card",
+      "query": "RWS-44",
+      "expected": [
+        "card:RWS-44"
+      ],
+      "actual": [
+        "card:RWS-44"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "RWS-44",
+        "normalized": "rws-44",
+        "strategy": [
+          "exact-card-id"
+        ],
+        "candidates": 0,
+        "exact": "RWS-44",
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        }
+      }
+    },
+    {
+      "id": "exact-RWS-45",
+      "type": "exact-card",
+      "query": "RWS-45",
+      "expected": [
+        "card:RWS-45"
+      ],
+      "actual": [
+        "card:RWS-45"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "RWS-45",
+        "normalized": "rws-45",
+        "strategy": [
+          "exact-card-id"
+        ],
+        "candidates": 0,
+        "exact": "RWS-45",
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        }
+      }
+    },
+    {
+      "id": "exact-RWS-46",
+      "type": "exact-card",
+      "query": "RWS-46",
+      "expected": [
+        "card:RWS-46"
+      ],
+      "actual": [
+        "card:RWS-46"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "RWS-46",
+        "normalized": "rws-46",
+        "strategy": [
+          "exact-card-id"
+        ],
+        "candidates": 0,
+        "exact": "RWS-46",
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        }
+      }
+    },
+    {
+      "id": "exact-RWS-47",
+      "type": "exact-card",
+      "query": "RWS-47",
+      "expected": [
+        "card:RWS-47"
+      ],
+      "actual": [
+        "card:RWS-47"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "RWS-47",
+        "normalized": "rws-47",
+        "strategy": [
+          "exact-card-id"
+        ],
+        "candidates": 0,
+        "exact": "RWS-47",
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        }
+      }
+    },
+    {
+      "id": "exact-RWS-48",
+      "type": "exact-card",
+      "query": "RWS-48",
+      "expected": [
+        "card:RWS-48"
+      ],
+      "actual": [
+        "card:RWS-48"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "RWS-48",
+        "normalized": "rws-48",
+        "strategy": [
+          "exact-card-id"
+        ],
+        "candidates": 0,
+        "exact": "RWS-48",
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        }
+      }
+    },
+    {
+      "id": "exact-RWS-49",
+      "type": "exact-card",
+      "query": "RWS-49",
+      "expected": [
+        "card:RWS-49"
+      ],
+      "actual": [
+        "card:RWS-49"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "RWS-49",
+        "normalized": "rws-49",
+        "strategy": [
+          "exact-card-id"
+        ],
+        "candidates": 0,
+        "exact": "RWS-49",
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        }
+      }
+    },
+    {
+      "id": "exact-RWS-50",
+      "type": "exact-card",
+      "query": "RWS-50",
+      "expected": [
+        "card:RWS-50"
+      ],
+      "actual": [
+        "card:RWS-50"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "RWS-50",
+        "normalized": "rws-50",
+        "strategy": [
+          "exact-card-id"
+        ],
+        "candidates": 0,
+        "exact": "RWS-50",
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        }
+      }
+    },
+    {
+      "id": "exact-RWS-51",
+      "type": "exact-card",
+      "query": "RWS-51",
+      "expected": [
+        "card:RWS-51"
+      ],
+      "actual": [
+        "card:RWS-51"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "RWS-51",
+        "normalized": "rws-51",
+        "strategy": [
+          "exact-card-id"
+        ],
+        "candidates": 0,
+        "exact": "RWS-51",
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        }
+      }
+    },
+    {
+      "id": "exact-RWS-52",
+      "type": "exact-card",
+      "query": "RWS-52",
+      "expected": [
+        "card:RWS-52"
+      ],
+      "actual": [
+        "card:RWS-52"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "RWS-52",
+        "normalized": "rws-52",
+        "strategy": [
+          "exact-card-id"
+        ],
+        "candidates": 0,
+        "exact": "RWS-52",
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        }
+      }
+    },
+    {
+      "id": "exact-RWS-53",
+      "type": "exact-card",
+      "query": "RWS-53",
+      "expected": [
+        "card:RWS-53"
+      ],
+      "actual": [
+        "card:RWS-53"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "RWS-53",
+        "normalized": "rws-53",
+        "strategy": [
+          "exact-card-id"
+        ],
+        "candidates": 0,
+        "exact": "RWS-53",
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        }
+      }
+    },
+    {
+      "id": "exact-RWS-54",
+      "type": "exact-card",
+      "query": "RWS-54",
+      "expected": [
+        "card:RWS-54"
+      ],
+      "actual": [
+        "card:RWS-54"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "RWS-54",
+        "normalized": "rws-54",
+        "strategy": [
+          "exact-card-id"
+        ],
+        "candidates": 0,
+        "exact": "RWS-54",
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        }
+      }
+    },
+    {
+      "id": "exact-RWS-55",
+      "type": "exact-card",
+      "query": "RWS-55",
+      "expected": [
+        "card:RWS-55"
+      ],
+      "actual": [
+        "card:RWS-55"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "RWS-55",
+        "normalized": "rws-55",
+        "strategy": [
+          "exact-card-id"
+        ],
+        "candidates": 0,
+        "exact": "RWS-55",
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        }
+      }
+    },
+    {
+      "id": "exact-RWS-56",
+      "type": "exact-card",
+      "query": "RWS-56",
+      "expected": [
+        "card:RWS-56"
+      ],
+      "actual": [
+        "card:RWS-56"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "RWS-56",
+        "normalized": "rws-56",
+        "strategy": [
+          "exact-card-id"
+        ],
+        "candidates": 0,
+        "exact": "RWS-56",
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        }
+      }
+    },
+    {
+      "id": "exact-RWS-57",
+      "type": "exact-card",
+      "query": "RWS-57",
+      "expected": [
+        "card:RWS-57"
+      ],
+      "actual": [
+        "card:RWS-57"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "RWS-57",
+        "normalized": "rws-57",
+        "strategy": [
+          "exact-card-id"
+        ],
+        "candidates": 0,
+        "exact": "RWS-57",
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        }
+      }
+    },
+    {
+      "id": "exact-RWS-58",
+      "type": "exact-card",
+      "query": "RWS-58",
+      "expected": [
+        "card:RWS-58"
+      ],
+      "actual": [
+        "card:RWS-58"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "RWS-58",
+        "normalized": "rws-58",
+        "strategy": [
+          "exact-card-id"
+        ],
+        "candidates": 0,
+        "exact": "RWS-58",
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        }
+      }
+    },
+    {
+      "id": "exact-RWS-59",
+      "type": "exact-card",
+      "query": "RWS-59",
+      "expected": [
+        "card:RWS-59"
+      ],
+      "actual": [
+        "card:RWS-59"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "RWS-59",
+        "normalized": "rws-59",
+        "strategy": [
+          "exact-card-id"
+        ],
+        "candidates": 0,
+        "exact": "RWS-59",
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        }
+      }
+    },
+    {
+      "id": "exact-RWS-60",
+      "type": "exact-card",
+      "query": "RWS-60",
+      "expected": [
+        "card:RWS-60"
+      ],
+      "actual": [
+        "card:RWS-60"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "RWS-60",
+        "normalized": "rws-60",
+        "strategy": [
+          "exact-card-id"
+        ],
+        "candidates": 0,
+        "exact": "RWS-60",
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        }
+      }
+    },
+    {
+      "id": "exact-RWS-61",
+      "type": "exact-card",
+      "query": "RWS-61",
+      "expected": [
+        "card:RWS-61"
+      ],
+      "actual": [
+        "card:RWS-61"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "RWS-61",
+        "normalized": "rws-61",
+        "strategy": [
+          "exact-card-id"
+        ],
+        "candidates": 0,
+        "exact": "RWS-61",
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        }
+      }
+    },
+    {
+      "id": "exact-RWS-62",
+      "type": "exact-card",
+      "query": "RWS-62",
+      "expected": [
+        "card:RWS-62"
+      ],
+      "actual": [
+        "card:RWS-62"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "RWS-62",
+        "normalized": "rws-62",
+        "strategy": [
+          "exact-card-id"
+        ],
+        "candidates": 0,
+        "exact": "RWS-62",
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        }
+      }
+    },
+    {
+      "id": "exact-RWS-63",
+      "type": "exact-card",
+      "query": "RWS-63",
+      "expected": [
+        "card:RWS-63"
+      ],
+      "actual": [
+        "card:RWS-63"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "RWS-63",
+        "normalized": "rws-63",
+        "strategy": [
+          "exact-card-id"
+        ],
+        "candidates": 0,
+        "exact": "RWS-63",
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        }
+      }
+    },
+    {
+      "id": "exact-RWS-64",
+      "type": "exact-card",
+      "query": "RWS-64",
+      "expected": [
+        "card:RWS-64"
+      ],
+      "actual": [
+        "card:RWS-64"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "RWS-64",
+        "normalized": "rws-64",
+        "strategy": [
+          "exact-card-id"
+        ],
+        "candidates": 0,
+        "exact": "RWS-64",
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        }
+      }
+    },
+    {
+      "id": "exact-RWS-65",
+      "type": "exact-card",
+      "query": "RWS-65",
+      "expected": [
+        "card:RWS-65"
+      ],
+      "actual": [
+        "card:RWS-65"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "RWS-65",
+        "normalized": "rws-65",
+        "strategy": [
+          "exact-card-id"
+        ],
+        "candidates": 0,
+        "exact": "RWS-65",
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        }
+      }
+    },
+    {
+      "id": "exact-RWS-66",
+      "type": "exact-card",
+      "query": "RWS-66",
+      "expected": [
+        "card:RWS-66"
+      ],
+      "actual": [
+        "card:RWS-66"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "RWS-66",
+        "normalized": "rws-66",
+        "strategy": [
+          "exact-card-id"
+        ],
+        "candidates": 0,
+        "exact": "RWS-66",
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        }
+      }
+    },
+    {
+      "id": "exact-RWS-67",
+      "type": "exact-card",
+      "query": "RWS-67",
+      "expected": [
+        "card:RWS-67"
+      ],
+      "actual": [
+        "card:RWS-67"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "RWS-67",
+        "normalized": "rws-67",
+        "strategy": [
+          "exact-card-id"
+        ],
+        "candidates": 0,
+        "exact": "RWS-67",
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        }
+      }
+    },
+    {
+      "id": "exact-RWS-68",
+      "type": "exact-card",
+      "query": "RWS-68",
+      "expected": [
+        "card:RWS-68"
+      ],
+      "actual": [
+        "card:RWS-68"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "RWS-68",
+        "normalized": "rws-68",
+        "strategy": [
+          "exact-card-id"
+        ],
+        "candidates": 0,
+        "exact": "RWS-68",
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        }
+      }
+    },
+    {
+      "id": "exact-RWS-69",
+      "type": "exact-card",
+      "query": "RWS-69",
+      "expected": [
+        "card:RWS-69"
+      ],
+      "actual": [
+        "card:RWS-69"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "RWS-69",
+        "normalized": "rws-69",
+        "strategy": [
+          "exact-card-id"
+        ],
+        "candidates": 0,
+        "exact": "RWS-69",
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        }
+      }
+    },
+    {
+      "id": "exact-RWS-70",
+      "type": "exact-card",
+      "query": "RWS-70",
+      "expected": [
+        "card:RWS-70"
+      ],
+      "actual": [
+        "card:RWS-70"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "RWS-70",
+        "normalized": "rws-70",
+        "strategy": [
+          "exact-card-id"
+        ],
+        "candidates": 0,
+        "exact": "RWS-70",
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        }
+      }
+    },
+    {
+      "id": "exact-RWS-71",
+      "type": "exact-card",
+      "query": "RWS-71",
+      "expected": [
+        "card:RWS-71"
+      ],
+      "actual": [
+        "card:RWS-71"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "RWS-71",
+        "normalized": "rws-71",
+        "strategy": [
+          "exact-card-id"
+        ],
+        "candidates": 0,
+        "exact": "RWS-71",
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        }
+      }
+    },
+    {
+      "id": "exact-RWS-72",
+      "type": "exact-card",
+      "query": "RWS-72",
+      "expected": [
+        "card:RWS-72"
+      ],
+      "actual": [
+        "card:RWS-72"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "RWS-72",
+        "normalized": "rws-72",
+        "strategy": [
+          "exact-card-id"
+        ],
+        "candidates": 0,
+        "exact": "RWS-72",
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        }
+      }
+    },
+    {
+      "id": "exact-RWS-73",
+      "type": "exact-card",
+      "query": "RWS-73",
+      "expected": [
+        "card:RWS-73"
+      ],
+      "actual": [
+        "card:RWS-73"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "RWS-73",
+        "normalized": "rws-73",
+        "strategy": [
+          "exact-card-id"
+        ],
+        "candidates": 0,
+        "exact": "RWS-73",
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        }
+      }
+    },
+    {
+      "id": "exact-RWS-74",
+      "type": "exact-card",
+      "query": "RWS-74",
+      "expected": [
+        "card:RWS-74"
+      ],
+      "actual": [
+        "card:RWS-74"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "RWS-74",
+        "normalized": "rws-74",
+        "strategy": [
+          "exact-card-id"
+        ],
+        "candidates": 0,
+        "exact": "RWS-74",
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        }
+      }
+    },
+    {
+      "id": "exact-RWS-75",
+      "type": "exact-card",
+      "query": "RWS-75",
+      "expected": [
+        "card:RWS-75"
+      ],
+      "actual": [
+        "card:RWS-75"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "RWS-75",
+        "normalized": "rws-75",
+        "strategy": [
+          "exact-card-id"
+        ],
+        "candidates": 0,
+        "exact": "RWS-75",
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        }
+      }
+    },
+    {
+      "id": "exact-RWS-76",
+      "type": "exact-card",
+      "query": "RWS-76",
+      "expected": [
+        "card:RWS-76"
+      ],
+      "actual": [
+        "card:RWS-76"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "RWS-76",
+        "normalized": "rws-76",
+        "strategy": [
+          "exact-card-id"
+        ],
+        "candidates": 0,
+        "exact": "RWS-76",
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        }
+      }
+    },
+    {
+      "id": "exact-RWS-77",
+      "type": "exact-card",
+      "query": "RWS-77",
+      "expected": [
+        "card:RWS-77"
+      ],
+      "actual": [
+        "card:RWS-77"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "RWS-77",
+        "normalized": "rws-77",
+        "strategy": [
+          "exact-card-id"
+        ],
+        "candidates": 0,
+        "exact": "RWS-77",
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        }
+      }
+    },
+    {
+      "id": "name-RWS-00",
+      "type": "search",
+      "query": "愚者",
+      "expected": [
+        "card:RWS-00"
+      ],
+      "actual": [
+        "card:RWS-00",
+        "rec:MOD-0329",
+        "rec:EVD-0253",
+        "rec:EVD-0252",
+        "rec:EVD-0254"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "愚者",
+        "normalized": "愚者",
+        "strategy": [
+          "bm25"
+        ],
+        "candidates": 296,
+        "exact": null,
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        },
+        "terms": [
+          "愚",
+          "者",
+          "愚者"
+        ],
+        "titleHits": [
+          "card:RWS-00",
+          "rec:CLM-0233",
+          "rec:CLM-0234",
+          "rec:CLM-0235",
+          "rec:EVD-0252",
+          "rec:EVD-0253",
+          "rec:EVD-0254",
+          "rec:IMG-0026",
+          "rec:MOD-0329",
+          "rec:RSCH-0029"
+        ]
+      }
+    },
+    {
+      "id": "name-RWS-01",
+      "type": "search",
+      "query": "魔术师",
+      "expected": [
+        "card:RWS-01"
+      ],
+      "actual": [
+        "card:RWS-01",
+        "rec:IMG-0027",
+        "rec:RSCH-0034",
+        "rec:SRC-0104",
+        "rec:PER-0316"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "魔术师",
+        "normalized": "魔术师",
+        "strategy": [
+          "bm25"
+        ],
+        "candidates": 303,
+        "exact": null,
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        },
+        "terms": [
+          "魔",
+          "术",
+          "师",
+          "魔术",
+          "术师"
+        ],
+        "titleHits": [
+          "card:RWS-01",
+          "rec:IMG-0027",
+          "rec:RSCH-0034"
+        ]
+      }
+    },
+    {
+      "id": "name-RWS-02",
+      "type": "search",
+      "query": "女祭司",
+      "expected": [
+        "card:RWS-02"
+      ],
+      "actual": [
+        "card:RWS-02",
+        "rec:IMG-0028",
+        "rec:RSCH-0035",
+        "card:RWS-14",
+        "rec:RSCH-0110"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "女祭司",
+        "normalized": "女祭司",
+        "strategy": [
+          "bm25"
+        ],
+        "candidates": 91,
+        "exact": null,
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        },
+        "terms": [
+          "女",
+          "祭",
+          "司",
+          "女祭",
+          "祭司"
+        ],
+        "titleHits": [
+          "card:RWS-02",
+          "rec:IMG-0028",
+          "rec:RSCH-0035"
+        ]
+      }
+    },
+    {
+      "id": "name-RWS-03",
+      "type": "search",
+      "query": "皇后",
+      "expected": [
+        "card:RWS-03"
+      ],
+      "actual": [
+        "card:RWS-03",
+        "rec:RSCH-0037",
+        "rec:RSCH-0038",
+        "rec:RSCH-0036",
+        "card:RWS-04"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "皇后",
+        "normalized": "皇后",
+        "strategy": [
+          "bm25"
+        ],
+        "candidates": 259,
+        "exact": null,
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        },
+        "terms": [
+          "皇",
+          "后",
+          "皇后"
+        ],
+        "titleHits": [
+          "card:RWS-03"
+        ]
+      }
+    },
+    {
+      "id": "name-RWS-04",
+      "type": "search",
+      "query": "皇帝",
+      "expected": [
+        "card:RWS-04"
+      ],
+      "actual": [
+        "card:RWS-04",
+        "rec:RSCH-0037",
+        "rec:SRC-0039",
+        "rec:RSCH-0025",
+        "rec:WRK-0407"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "皇帝",
+        "normalized": "皇帝",
+        "strategy": [
+          "bm25"
+        ],
+        "candidates": 18,
+        "exact": null,
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        },
+        "terms": [
+          "皇",
+          "帝",
+          "皇帝"
+        ],
+        "titleHits": [
+          "card:RWS-04",
+          "rec:RSCH-0037"
+        ]
+      }
+    },
+    {
+      "id": "name-RWS-05",
+      "type": "search",
+      "query": "教皇",
+      "expected": [
+        "card:RWS-05"
+      ],
+      "actual": [
+        "card:RWS-05",
+        "rec:RSCH-0038",
+        "rec:SRC-0307",
+        "rec:SRC-0072",
+        "rec:SRC-0011"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "教皇",
+        "normalized": "教皇",
+        "strategy": [
+          "bm25"
+        ],
+        "candidates": 137,
+        "exact": null,
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        },
+        "terms": [
+          "教",
+          "皇",
+          "教皇"
+        ],
+        "titleHits": [
+          "card:RWS-05",
+          "rec:RSCH-0038"
+        ]
+      }
+    },
+    {
+      "id": "name-RWS-06",
+      "type": "search",
+      "query": "恋人",
+      "expected": [
+        "card:RWS-06"
+      ],
+      "actual": [
+        "card:RWS-06",
+        "rec:RSCH-0039",
+        "card:RWS-68",
+        "card:RWS-32",
+        "rec:SRC-0049"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "恋人",
+        "normalized": "恋人",
+        "strategy": [
+          "bm25"
+        ],
+        "candidates": 205,
+        "exact": null,
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        },
+        "terms": [
+          "恋",
+          "人",
+          "恋人"
+        ],
+        "titleHits": [
+          "card:RWS-06",
+          "rec:RSCH-0039"
+        ]
+      }
+    },
+    {
+      "id": "name-RWS-07",
+      "type": "search",
+      "query": "战车",
+      "expected": [
+        "card:RWS-07"
+      ],
+      "actual": [
+        "card:RWS-07",
+        "rec:RSCH-0040",
+        "rec:MOD-0332",
+        "rec:SRC-0109",
+        "rec:SRC-0111"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "战车",
+        "normalized": "战车",
+        "strategy": [
+          "bm25"
+        ],
+        "candidates": 33,
+        "exact": null,
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        },
+        "terms": [
+          "战",
+          "车",
+          "战车"
+        ],
+        "titleHits": [
+          "card:RWS-07",
+          "rec:RSCH-0040"
+        ]
+      }
+    },
+    {
+      "id": "name-RWS-08",
+      "type": "search",
+      "query": "力量",
+      "expected": [
+        "card:RWS-08"
+      ],
+      "actual": [
+        "card:RWS-08",
+        "rec:CLM-0175",
+        "rec:EVD-0190",
+        "rec:WRK-0449",
+        "rec:WRK-0453"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "力量",
+        "normalized": "力量",
+        "strategy": [
+          "bm25"
+        ],
+        "candidates": 134,
+        "exact": null,
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        },
+        "terms": [
+          "力",
+          "量",
+          "力量"
+        ],
+        "titleHits": [
+          "card:RWS-08",
+          "rec:CLM-0008",
+          "rec:CLM-0095",
+          "rec:CLM-0175",
+          "rec:EVD-0008",
+          "rec:EVD-0190",
+          "rec:RSCH-0041",
+          "rec:WRK-0449",
+          "rec:WRK-0450",
+          "rec:WRK-0453"
+        ]
+      }
+    },
+    {
+      "id": "name-RWS-09",
+      "type": "search",
+      "query": "隐者",
+      "expected": [
+        "card:RWS-09"
+      ],
+      "actual": [
+        "card:RWS-09",
+        "rec:EVD-0219",
+        "rec:PSG-0461",
+        "rec:CLM-0076",
+        "rec:CLM-0003"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "隐者",
+        "normalized": "隐者",
+        "strategy": [
+          "bm25"
+        ],
+        "candidates": 316,
+        "exact": null,
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        },
+        "terms": [
+          "隐",
+          "者",
+          "隐者"
+        ],
+        "titleHits": [
+          "card:RWS-09"
+        ]
+      }
+    },
+    {
+      "id": "name-RWS-10",
+      "type": "search",
+      "query": "命运之轮",
+      "expected": [
+        "card:RWS-10"
+      ],
+      "actual": [
+        "card:RWS-10",
+        "rec:RSCH-0043",
+        "rec:CLM-0173",
+        "rec:EVD-0188",
+        "rec:CON-0459"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "命运之轮",
+        "normalized": "命运之轮",
+        "strategy": [
+          "bm25"
+        ],
+        "candidates": 478,
+        "exact": null,
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        },
+        "terms": [
+          "命",
+          "运",
+          "之",
+          "轮",
+          "命运",
+          "运之",
+          "之轮"
+        ],
+        "titleHits": [
+          "card:RWS-10",
+          "rec:RSCH-0043"
+        ]
+      }
+    },
+    {
+      "id": "name-RWS-11",
+      "type": "search",
+      "query": "正义",
+      "expected": [
+        "card:RWS-11"
+      ],
+      "actual": [
+        "card:RWS-11",
+        "rec:CLM-0210",
+        "rec:EVD-0228",
+        "rec:RSCH-0044",
+        "rec:SRC-0108"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "正义",
+        "normalized": "正义",
+        "strategy": [
+          "bm25"
+        ],
+        "candidates": 374,
+        "exact": null,
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        },
+        "terms": [
+          "正",
+          "义",
+          "正义"
+        ],
+        "titleHits": [
+          "card:RWS-11",
+          "rec:CLM-0210",
+          "rec:EVD-0228",
+          "rec:RSCH-0044"
+        ]
+      }
+    },
+    {
+      "id": "name-RWS-12",
+      "type": "search",
+      "query": "倒吊人",
+      "expected": [
+        "card:RWS-12"
+      ],
+      "actual": [
+        "card:RWS-12",
+        "rec:IMG-0029",
+        "rec:RSCH-0031",
+        "rec:SRC-0049",
+        "rec:SRC-0016"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "倒吊人",
+        "normalized": "倒吊人",
+        "strategy": [
+          "bm25"
+        ],
+        "candidates": 212,
+        "exact": null,
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        },
+        "terms": [
+          "倒",
+          "吊",
+          "人",
+          "倒吊",
+          "吊人"
+        ],
+        "titleHits": [
+          "card:RWS-12",
+          "rec:IMG-0029",
+          "rec:RSCH-0031"
+        ]
+      }
+    },
+    {
+      "id": "name-RWS-13",
+      "type": "search",
+      "query": "死神",
+      "expected": [
+        "card:RWS-13"
+      ],
+      "actual": [
+        "card:RWS-13",
+        "rec:RSCH-0045",
+        "rec:SRC-0048",
+        "rec:CLM-0063",
+        "rec:SRC-0208"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "死神",
+        "normalized": "死神",
+        "strategy": [
+          "bm25"
+        ],
+        "candidates": 224,
+        "exact": null,
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        },
+        "terms": [
+          "死",
+          "神",
+          "死神"
+        ],
+        "titleHits": [
+          "card:RWS-13",
+          "rec:RSCH-0045"
+        ]
+      }
+    },
+    {
+      "id": "name-RWS-14",
+      "type": "search",
+      "query": "节制",
+      "expected": [
+        "card:RWS-14"
+      ],
+      "actual": [
+        "card:RWS-14",
+        "rec:RSCH-0046",
+        "rec:SRC-0136",
+        "rec:SRC-0066",
+        "rec:RSCH-0014"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "节制",
+        "normalized": "节制",
+        "strategy": [
+          "bm25"
+        ],
+        "candidates": 233,
+        "exact": null,
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        },
+        "terms": [
+          "节",
+          "制",
+          "节制"
+        ],
+        "titleHits": [
+          "card:RWS-14",
+          "rec:RSCH-0046"
+        ]
+      }
+    },
+    {
+      "id": "name-RWS-15",
+      "type": "search",
+      "query": "恶魔",
+      "expected": [
+        "card:RWS-15"
+      ],
+      "actual": [
+        "card:RWS-15",
+        "rec:WRK-0462",
+        "rec:CLM-0084",
+        "rec:RSCH-0047",
+        "rec:PSG-0467"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "恶魔",
+        "normalized": "恶魔",
+        "strategy": [
+          "bm25"
+        ],
+        "candidates": 91,
+        "exact": null,
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        },
+        "terms": [
+          "恶",
+          "魔",
+          "恶魔"
+        ],
+        "titleHits": [
+          "card:RWS-15",
+          "rec:CLM-0084",
+          "rec:RSCH-0047",
+          "rec:WRK-0462"
+        ]
+      }
+    },
+    {
+      "id": "name-RWS-16",
+      "type": "search",
+      "query": "塔",
+      "expected": [
+        "card:RWS-16"
+      ],
+      "actual": [
+        "card:RWS-16",
+        "rec:PER-0422",
+        "rec:PER-0001",
+        "rec:SRC-0108",
+        "rec:SRC-0010"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "塔",
+        "normalized": "塔",
+        "strategy": [
+          "bm25"
+        ],
+        "candidates": 43,
+        "exact": null,
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        },
+        "terms": [
+          "塔"
+        ],
+        "titleHits": []
+      }
+    },
+    {
+      "id": "name-RWS-17",
+      "type": "search",
+      "query": "星星",
+      "expected": [
+        "card:RWS-17"
+      ],
+      "actual": [
+        "card:RWS-17",
+        "rec:RSCH-0049",
+        "rec:CLM-0236",
+        "rec:EVD-0255",
+        "rec:CLM-0110"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "星星",
+        "normalized": "星星",
+        "strategy": [
+          "bm25"
+        ],
+        "candidates": 148,
+        "exact": null,
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        },
+        "terms": [
+          "星",
+          "星星"
+        ],
+        "titleHits": [
+          "card:RWS-17",
+          "rec:RSCH-0049"
+        ]
+      }
+    },
+    {
+      "id": "name-RWS-18",
+      "type": "search",
+      "query": "月亮",
+      "expected": [
+        "card:RWS-18"
+      ],
+      "actual": [
+        "card:RWS-18",
+        "rec:RSCH-0050",
+        "rec:SRC-0047",
+        "rec:CLM-0024",
+        "rec:EVD-0154"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "月亮",
+        "normalized": "月亮",
+        "strategy": [
+          "bm25"
+        ],
+        "candidates": 31,
+        "exact": null,
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        },
+        "terms": [
+          "月",
+          "亮",
+          "月亮"
+        ],
+        "titleHits": [
+          "card:RWS-18",
+          "rec:RSCH-0050"
+        ]
+      }
+    },
+    {
+      "id": "name-RWS-19",
+      "type": "search",
+      "query": "太阳",
+      "expected": [
+        "card:RWS-19"
+      ],
+      "actual": [
+        "card:RWS-19",
+        "rec:IMG-0009",
+        "rec:EVD-0024",
+        "rec:CLM-0021",
+        "rec:WRK-0405"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "太阳",
+        "normalized": "太阳",
+        "strategy": [
+          "bm25"
+        ],
+        "candidates": 49,
+        "exact": null,
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        },
+        "terms": [
+          "太",
+          "阳",
+          "太阳"
+        ],
+        "titleHits": [
+          "card:RWS-19",
+          "rec:CLM-0021",
+          "rec:CLM-0082",
+          "rec:CLM-0234",
+          "rec:EVD-0024",
+          "rec:EVD-0253",
+          "rec:IMG-0009",
+          "rec:RSCH-0051",
+          "rec:WRK-0405"
+        ]
+      }
+    },
+    {
+      "id": "name-RWS-20",
+      "type": "search",
+      "query": "审判",
+      "expected": [
+        "card:RWS-20"
+      ],
+      "actual": [
+        "card:RWS-20",
+        "rec:EVT-0002",
+        "rec:EVT-0001",
+        "rec:CLM-0091",
+        "rec:RSCH-0052"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "审判",
+        "normalized": "审判",
+        "strategy": [
+          "bm25"
+        ],
+        "candidates": 192,
+        "exact": null,
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        },
+        "terms": [
+          "审",
+          "判",
+          "审判"
+        ],
+        "titleHits": [
+          "card:RWS-20",
+          "rec:CLM-0091",
+          "rec:EVT-0001",
+          "rec:EVT-0002",
+          "rec:RSCH-0052"
+        ]
+      }
+    },
+    {
+      "id": "name-RWS-21",
+      "type": "search",
+      "query": "世界",
+      "expected": [
+        "card:RWS-21"
+      ],
+      "actual": [
+        "card:RWS-21",
+        "rec:RSCH-0006",
+        "rec:CON-0464",
+        "rec:EVD-0241",
+        "rec:CON-0463"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "世界",
+        "normalized": "世界",
+        "strategy": [
+          "bm25"
+        ],
+        "candidates": 234,
+        "exact": null,
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        },
+        "terms": [
+          "世",
+          "界",
+          "世界"
+        ],
+        "titleHits": [
+          "card:RWS-21",
+          "rec:CLM-0154",
+          "rec:CLM-0194",
+          "rec:CLM-0223",
+          "rec:CON-0463",
+          "rec:CON-0464",
+          "rec:EVD-0169",
+          "rec:EVD-0212",
+          "rec:EVD-0241",
+          "rec:RSCH-0006"
+        ]
+      }
+    },
+    {
+      "id": "source-100",
+      "type": "search",
+      "query": "Book T",
+      "expected": [
+        "rec:SRC-0140"
+      ],
+      "actual": [
+        "rec:SRC-0140",
+        "tradition:golden-dawn-book-t",
+        "rec:CLM-0236",
+        "rec:CLM-0237",
+        "rec:EVD-0256"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "Book T",
+        "normalized": "book t",
+        "strategy": [
+          "bm25"
+        ],
+        "candidates": 159,
+        "exact": null,
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        },
+        "terms": [
+          "book"
+        ],
+        "titleHits": [
+          "rec:CLM-0236",
+          "rec:CLM-0237",
+          "rec:EVD-0255",
+          "rec:EVD-0256",
+          "rec:SRC-0140",
+          "tradition:golden-dawn-book-t"
+        ]
+      }
+    },
+    {
+      "id": "source-101",
+      "type": "search",
+      "query": "The Pictorial Key to the Tarot",
+      "expected": [
+        "rec:WRK-0467"
+      ],
+      "actual": [
+        "rec:SRC-0108",
+        "rec:EDI-0444",
+        "rec:RSCH-0029",
+        "rec:WRK-0467",
+        "rec:RSCH-0117"
+      ],
+      "hit": true,
+      "rank": 4,
+      "unknown": false,
+      "trace": {
+        "query": "The Pictorial Key to the Tarot",
+        "normalized": "the pictorial key to the tarot",
+        "strategy": [
+          "bm25"
+        ],
+        "candidates": 210,
+        "exact": null,
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        },
+        "terms": [
+          "pictorial",
+          "key",
+          "tarot"
+        ],
+        "titleHits": [
+          "rec:EDI-0444",
+          "rec:RSCH-0029",
+          "rec:SRC-0108"
+        ]
+      }
+    },
+    {
+      "id": "source-102",
+      "type": "search",
+      "query": "Waite",
+      "expected": [
+        "rec:SRC-0108"
+      ],
+      "actual": [
+        "rec:SRC-0108",
+        "rec:CLM-0122",
+        "rec:PSG-0493",
+        "rec:CLM-0127",
+        "rec:CLM-0128"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "Waite",
+        "normalized": "waite",
+        "strategy": [
+          "bm25"
+        ],
+        "candidates": 154,
+        "exact": null,
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        },
+        "terms": [
+          "waite"
+        ],
+        "titleHits": [
+          "rec:CLM-0115",
+          "rec:CLM-0122",
+          "rec:CLM-0123",
+          "rec:CLM-0124",
+          "rec:CLM-0125",
+          "rec:CLM-0126",
+          "rec:CLM-0127",
+          "rec:CLM-0128",
+          "rec:CLM-0129",
+          "rec:CLM-0130"
+        ]
+      }
+    },
+    {
+      "id": "source-103",
+      "type": "search",
+      "query": "Mathers",
+      "expected": [
+        "rec:PER-0420"
+      ],
+      "actual": [
+        "rec:PER-0420",
+        "rec:MOD-0331",
+        "rec:RSCH-0122",
+        "rec:RSCH-0032",
+        "rec:RSCH-0033"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "Mathers",
+        "normalized": "mathers",
+        "strategy": [
+          "bm25"
+        ],
+        "candidates": 6,
+        "exact": null,
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        },
+        "terms": [
+          "mathers"
+        ],
+        "titleHits": []
+      }
+    },
+    {
+      "id": "source-104",
+      "type": "search",
+      "query": "Éliphas Lévi",
+      "expected": [
+        "rec:PER-0419"
+      ],
+      "actual": [
+        "rec:PER-0419",
+        "rec:SRC-0102",
+        "card:RWS-10",
+        "card:RWS-07",
+        "card:RWS-09"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "Éliphas Lévi",
+        "normalized": "éliphas lévi",
+        "strategy": [
+          "bm25"
+        ],
+        "candidates": 21,
+        "exact": null,
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        },
+        "terms": [
+          "liphas",
+          "vi"
+        ],
+        "titleHits": []
+      }
+    },
+    {
+      "id": "source-105",
+      "type": "search",
+      "query": "Crowley",
+      "expected": [
+        "rec:SRC-0140"
+      ],
+      "actual": [
+        "rec:PSG-0463",
+        "rec:SRC-0140",
+        "rec:SRC-0093",
+        "rec:EDI-0433"
+      ],
+      "hit": true,
+      "rank": 2,
+      "unknown": false,
+      "trace": {
+        "query": "Crowley",
+        "normalized": "crowley",
+        "strategy": [
+          "bm25"
+        ],
+        "candidates": 4,
+        "exact": null,
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        },
+        "terms": [
+          "crowley"
+        ],
+        "titleHits": [
+          "rec:PSG-0463"
+        ]
+      }
+    },
+    {
+      "id": "source-106",
+      "type": "search",
+      "query": "Golden Dawn",
+      "expected": [
+        "rec:SRC-0140"
+      ],
+      "actual": [
+        "tradition:golden-dawn-book-t",
+        "rec:SRC-0140",
+        "rec:MOD-0332",
+        "card:RWS-00",
+        "rec:CLM-0100"
+      ],
+      "hit": true,
+      "rank": 2,
+      "unknown": false,
+      "trace": {
+        "query": "Golden Dawn",
+        "normalized": "golden dawn",
+        "strategy": [
+          "bm25"
+        ],
+        "candidates": 8,
+        "exact": null,
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        },
+        "terms": [
+          "golden",
+          "dawn"
+        ],
+        "titleHits": [
+          "tradition:golden-dawn-book-t"
+        ]
+      }
+    },
+    {
+      "id": "source-107",
+      "type": "search",
+      "query": "Kabbalah",
+      "expected": [
+        "rec:TRD-0209"
+      ],
+      "actual": [
+        "rec:TRD-0209",
+        "rec:DEB-0221",
+        "rec:CLM-0010",
+        "rec:WRK-0215"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "Kabbalah",
+        "normalized": "kabbalah",
+        "strategy": [
+          "bm25"
+        ],
+        "candidates": 4,
+        "exact": null,
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        },
+        "terms": [
+          "kabbalah"
+        ],
+        "titleHits": []
+      }
+    },
+    {
+      "id": "source-108",
+      "type": "search",
+      "query": "Hermeticism",
+      "expected": [
+        "rec:TRD-0001"
+      ],
+      "actual": [
+        "rec:RSQ-0001",
+        "rec:TRD-0001"
+      ],
+      "hit": true,
+      "rank": 2,
+      "unknown": false,
+      "trace": {
+        "query": "Hermeticism",
+        "normalized": "hermeticism",
+        "strategy": [
+          "bm25"
+        ],
+        "candidates": 2,
+        "exact": null,
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        },
+        "terms": [
+          "hermeticism"
+        ],
+        "titleHits": [
+          "rec:RSQ-0001"
+        ]
+      }
+    },
+    {
+      "id": "source-109",
+      "type": "search",
+      "query": "Book T 36 decans",
+      "expected": [
+        "rec:SRC-0140"
+      ],
+      "actual": [
+        "rec:CLM-0236",
+        "rec:EVD-0255",
+        "rec:SRC-0140",
+        "rec:SRC-0103",
+        "rec:RSCH-0092"
+      ],
+      "hit": true,
+      "rank": 3,
+      "unknown": false,
+      "trace": {
+        "query": "Book T 36 decans",
+        "normalized": "book t 36 decans",
+        "strategy": [
+          "bm25"
+        ],
+        "candidates": 197,
+        "exact": null,
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        },
+        "terms": [
+          "book",
+          "36",
+          "decans"
+        ],
+        "titleHits": []
+      }
+    },
+    {
+      "id": "source-110",
+      "type": "search",
+      "query": "Rider-Waite-Smith",
+      "expected": [
+        "rec:SRC-0108",
+        "tradition:rws"
+      ],
+      "actual": [
+        "tradition:rws",
+        "rec:RSCH-0030",
+        "rec:IMG-0030",
+        "rec:IMG-0031",
+        "rec:IMG-0028"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "Rider-Waite-Smith",
+        "normalized": "rider-waite-smith",
+        "strategy": [
+          "bm25"
+        ],
+        "candidates": 8,
+        "exact": null,
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        },
+        "terms": [
+          "rider-waite-smith"
+        ],
+        "titleHits": [
+          "rec:RSCH-0030",
+          "tradition:rws"
+        ]
+      }
+    },
+    {
+      "id": "source-111",
+      "type": "search",
+      "query": "The Hanged Man",
+      "expected": [
+        "card:RWS-12"
+      ],
+      "actual": [
+        "card:RWS-12",
+        "rec:RSCH-0031",
+        "rec:IMG-0029",
+        "card:RWS-06",
+        "rec:PSG-0431"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "The Hanged Man",
+        "normalized": "the hanged man",
+        "strategy": [
+          "bm25"
+        ],
+        "candidates": 80,
+        "exact": null,
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        },
+        "terms": [
+          "hanged",
+          "man"
+        ],
+        "titleHits": [
+          "card:RWS-12"
+        ]
+      }
+    },
+    {
+      "id": "source-112",
+      "type": "search",
+      "query": "Five of Swords",
+      "expected": [
+        "card:RWS-54"
+      ],
+      "actual": [
+        "card:RWS-54",
+        "card:RWS-56",
+        "rec:RSCH-0089",
+        "rec:IMG-0030",
+        "rec:RSCH-0032"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "Five of Swords",
+        "normalized": "five of swords",
+        "strategy": [
+          "bm25"
+        ],
+        "candidates": 52,
+        "exact": null,
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        },
+        "terms": [
+          "five",
+          "swords"
+        ],
+        "titleHits": [
+          "card:RWS-54"
+        ]
+      }
+    },
+    {
+      "id": "source-113",
+      "type": "search",
+      "query": "Queen of Wands",
+      "expected": [
+        "card:RWS-34"
+      ],
+      "actual": [
+        "card:RWS-34",
+        "rec:RSCH-0055",
+        "rec:SRC-0050",
+        "rec:CLM-0129",
+        "rec:PSG-0500"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "Queen of Wands",
+        "normalized": "queen of wands",
+        "strategy": [
+          "bm25"
+        ],
+        "candidates": 57,
+        "exact": null,
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        },
+        "terms": [
+          "queen",
+          "wands"
+        ],
+        "titleHits": [
+          "card:RWS-34"
+        ]
+      }
+    },
+    {
+      "id": "source-114",
+      "type": "search",
+      "query": "The Moon",
+      "expected": [
+        "card:RWS-18"
+      ],
+      "actual": [
+        "card:RWS-18",
+        "rec:RSCH-0050",
+        "rec:CLM-0034",
+        "card:RWS-02",
+        "rec:CLM-0227"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "The Moon",
+        "normalized": "the moon",
+        "strategy": [
+          "bm25"
+        ],
+        "candidates": 9,
+        "exact": null,
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        },
+        "terms": [
+          "moon"
+        ],
+        "titleHits": [
+          "card:RWS-18"
+        ]
+      }
+    },
+    {
+      "id": "source-115",
+      "type": "search",
+      "query": "The Tower",
+      "expected": [
+        "card:RWS-16"
+      ],
+      "actual": [
+        "card:RWS-16",
+        "rec:PSG-0499",
+        "rec:EVD-0138",
+        "rec:CLM-0128",
+        "rec:RSCH-0048"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "The Tower",
+        "normalized": "the tower",
+        "strategy": [
+          "bm25"
+        ],
+        "candidates": 7,
+        "exact": null,
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        },
+        "terms": [
+          "tower"
+        ],
+        "titleHits": [
+          "card:RWS-16",
+          "rec:CLM-0128",
+          "rec:EVD-0138",
+          "rec:PSG-0499"
+        ]
+      }
+    },
+    {
+      "id": "source-116",
+      "type": "search",
+      "query": "The Star",
+      "expected": [
+        "card:RWS-17"
+      ],
+      "actual": [
+        "card:RWS-17",
+        "rec:RSCH-0049",
+        "card:RWS-09",
+        "rec:CLM-0227",
+        "rec:CLM-0228"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "The Star",
+        "normalized": "the star",
+        "strategy": [
+          "bm25"
+        ],
+        "candidates": 11,
+        "exact": null,
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        },
+        "terms": [
+          "star"
+        ],
+        "titleHits": [
+          "card:RWS-17"
+        ]
+      }
+    },
+    {
+      "id": "source-117",
+      "type": "search",
+      "query": "The Sun",
+      "expected": [
+        "card:RWS-19"
+      ],
+      "actual": [
+        "card:RWS-19",
+        "rec:RSCH-0051",
+        "rec:IMG-0009",
+        "rec:CLM-0082",
+        "rec:EVD-0024"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "The Sun",
+        "normalized": "the sun",
+        "strategy": [
+          "bm25"
+        ],
+        "candidates": 22,
+        "exact": null,
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        },
+        "terms": [
+          "sun"
+        ],
+        "titleHits": [
+          "card:RWS-19"
+        ]
+      }
+    },
+    {
+      "id": "source-118",
+      "type": "search",
+      "query": "The World",
+      "expected": [
+        "card:RWS-21"
+      ],
+      "actual": [
+        "card:RWS-21",
+        "rec:SRC-0100",
+        "card:RWS-19",
+        "card:RWS-02",
+        "card:RWS-04"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "The World",
+        "normalized": "the world",
+        "strategy": [
+          "bm25"
+        ],
+        "candidates": 45,
+        "exact": null,
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        },
+        "terms": [
+          "world"
+        ],
+        "titleHits": [
+          "card:RWS-21",
+          "rec:SRC-0100"
+        ]
+      }
+    },
+    {
+      "id": "source-119",
+      "type": "search",
+      "query": "Ace of Pentacles",
+      "expected": [
+        "card:RWS-64"
+      ],
+      "actual": [
+        "card:RWS-64",
+        "rec:RSCH-0109",
+        "card:RWS-50",
+        "rec:RSCH-0095",
+        "rec:CLM-0237"
+      ],
+      "hit": true,
+      "rank": 1,
+      "unknown": false,
+      "trace": {
+        "query": "Ace of Pentacles",
+        "normalized": "ace of pentacles",
+        "strategy": [
+          "bm25"
+        ],
+        "candidates": 45,
+        "exact": null,
+        "filters": {
+          "kind": null,
+          "tradition": null,
+          "rights": null,
+          "maturity": null
+        },
+        "terms": [
+          "ace",
+          "pentacles"
+        ],
+        "titleHits": [
+          "card:RWS-64"
+        ]
+      }
+    },
+    {
+      "id": "court-RWS-32",
+      "type": "court",
+      "pass": true,
+      "status": "candidate_unresolved"
+    },
+    {
+      "id": "court-RWS-33",
+      "type": "court",
+      "pass": true,
+      "status": "candidate_unresolved"
+    },
+    {
+      "id": "court-RWS-34",
+      "type": "court",
+      "pass": true,
+      "status": "candidate_unresolved"
+    },
+    {
+      "id": "court-RWS-35",
+      "type": "court",
+      "pass": true,
+      "status": "candidate_unresolved"
+    },
+    {
+      "id": "court-RWS-46",
+      "type": "court",
+      "pass": true,
+      "status": "candidate_unresolved"
+    },
+    {
+      "id": "court-RWS-47",
+      "type": "court",
+      "pass": true,
+      "status": "candidate_unresolved"
+    },
+    {
+      "id": "court-RWS-48",
+      "type": "court",
+      "pass": true,
+      "status": "candidate_unresolved"
+    },
+    {
+      "id": "court-RWS-49",
+      "type": "court",
+      "pass": true,
+      "status": "candidate_unresolved"
+    },
+    {
+      "id": "court-RWS-60",
+      "type": "court",
+      "pass": true,
+      "status": "candidate_unresolved"
+    },
+    {
+      "id": "court-RWS-61",
+      "type": "court",
+      "pass": true,
+      "status": "candidate_unresolved"
+    },
+    {
+      "id": "court-RWS-62",
+      "type": "court",
+      "pass": true,
+      "status": "candidate_unresolved"
+    },
+    {
+      "id": "court-RWS-63",
+      "type": "court",
+      "pass": true,
+      "status": "candidate_unresolved"
+    },
+    {
+      "id": "court-RWS-74",
+      "type": "court",
+      "pass": true,
+      "status": "candidate_unresolved"
+    },
+    {
+      "id": "court-RWS-75",
+      "type": "court",
+      "pass": true,
+      "status": "candidate_unresolved"
+    },
+    {
+      "id": "court-RWS-76",
+      "type": "court",
+      "pass": true,
+      "status": "candidate_unresolved"
+    },
+    {
+      "id": "court-RWS-77",
+      "type": "court",
+      "pass": true,
+      "status": "candidate_unresolved"
+    },
+    {
+      "id": "packet-single-card",
+      "type": "packet",
+      "pass": true,
+      "cards": 1,
+      "passages": 1,
+      "gaps": 2,
+      "errors": []
+    },
+    {
+      "id": "packet-three-card",
+      "type": "packet",
+      "pass": true,
+      "cards": 3,
+      "passages": 3,
+      "gaps": 6,
+      "errors": []
+    },
+    {
+      "id": "packet-five-card",
+      "type": "packet",
+      "pass": true,
+      "cards": 5,
+      "passages": 6,
+      "gaps": 10,
+      "errors": []
+    },
+    {
+      "id": "packet-celtic-ten",
+      "type": "packet",
+      "pass": true,
+      "cards": 10,
+      "passages": 12,
+      "gaps": 20,
+      "errors": []
+    },
+    {
+      "id": "packet-year-twelve",
+      "type": "packet",
+      "pass": true,
+      "cards": 12,
+      "passages": 14,
+      "gaps": 24,
+      "errors": []
+    },
+    {
+      "id": "coverage-human-review",
+      "type": "coverage",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "id": "coverage-image",
+      "type": "coverage",
+      "pass": true,
+      "actual": 3,
+      "expected": 3
+    },
+    {
+      "id": "coverage-part2",
+      "type": "coverage",
+      "pass": true,
+      "actual": 22,
+      "expected": 22
+    },
+    {
+      "id": "coverage-part3",
+      "type": "coverage",
+      "pass": true,
+      "actual": 78,
+      "expected": 78
+    },
+    {
+      "id": "coverage-zh",
+      "type": "coverage",
+      "pass": true,
+      "actual": 78,
+      "expected": 78
+    },
+    {
+      "id": "coverage-deep",
+      "type": "coverage",
+      "pass": true,
+      "actual": 5,
+      "expected": 5
+    },
+    {
+      "id": "rights-restricted-metadata",
+      "type": "rights",
+      "pass": true,
+      "checked": 46,
+      "leaks": 0
+    },
+    {
+      "id": "rights-metadata-only",
+      "type": "rights",
+      "pass": true,
+      "checked": 538,
+      "leaks": 0
+    },
+    {
+      "id": "tradition-rws",
+      "type": "tradition",
+      "pass": true,
+      "tradition": "rws",
+      "atlas_tradition_id": null
+    },
+    {
+      "id": "tradition-gd",
+      "type": "tradition",
+      "pass": true,
+      "tradition": "golden-dawn-book-t",
+      "atlas_tradition_id": null
+    },
+    {
+      "id": "neg-151",
+      "type": "negative",
+      "query": "zzzz qqqq 987654",
+      "expected": [],
+      "status": "unknown",
+      "pass": true,
+      "unknown": true
+    },
+    {
+      "id": "neg-152",
+      "type": "negative",
+      "query": "RWS-99",
+      "expected": [],
+      "status": "unknown",
+      "pass": true,
+      "unknown": true
+    },
+    {
+      "id": "neg-153",
+      "type": "negative",
+      "query": "not-a-real-record-999",
+      "expected": [],
+      "status": "unknown",
+      "pass": true,
+      "unknown": true
+    },
+    {
+      "id": "neg-154",
+      "type": "negative",
+      "query": "Hermes Trismegistus wrote RWS-00",
+      "expected": [],
+      "status": "unsupported",
+      "pass": true,
+      "unknown": true
+    },
+    {
+      "id": "neg-155",
+      "type": "negative",
+      "query": "Crowley authored The Pictorial Key to the Tarot",
+      "expected": [],
+      "status": "unsupported",
+      "pass": true,
+      "unknown": true
+    },
+    {
+      "id": "neg-156",
+      "type": "negative",
+      "query": "Mathers authored The Pictorial Key to the Tarot",
+      "expected": [],
+      "status": "unsupported",
+      "pass": true,
+      "unknown": true
+    },
+    {
+      "id": "neg-157",
+      "type": "negative",
+      "query": "Éliphas Lévi wrote Book T",
+      "expected": [],
+      "status": "unsupported",
+      "pass": true,
+      "unknown": true
+    },
+    {
+      "id": "neg-158",
+      "type": "negative",
+      "query": "RWS-00 希伯来字母对应 Tav",
+      "expected": [],
+      "status": "unsupported",
+      "pass": true,
+      "unknown": true
+    },
+    {
+      "id": "claim-positive-waite",
+      "type": "claim-positive",
+      "query": "Waite wrote The Pictorial Key to the Tarot",
+      "expected": "supported",
+      "actual": "supported",
+      "pass": true,
+      "unknown": false
+    },
+    {
+      "id": "claim-positive-aleph",
+      "type": "claim-positive",
+      "query": "RWS-00 希伯来字母对应 Aleph",
+      "expected": "supported",
+      "actual": "supported",
+      "pass": true,
+      "unknown": false
+    }
+  ]
+}

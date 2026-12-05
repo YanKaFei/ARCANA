@@ -1,0 +1,551 @@
+{
+  "generated_at": "2026-11-28T17:36:59+08:00",
+  "assets": [
+    {
+      "id": "RWS-00",
+      "source_file": "maj_01_the-fool.webp",
+      "source_sha256": "9e2b6c3e74f78883138b7c886a208f4c3cce5b381e4e02c3a7725bcb82bf160e",
+      "full_bytes": 78376,
+      "thumb_bytes": 11074
+    },
+    {
+      "id": "RWS-01",
+      "source_file": "maj_02_the-magician.webp",
+      "source_sha256": "2cbcec3ccbf5b0aa49bee2c11b56abf38496da0788428f4ff02f71c1d87f9a66",
+      "full_bytes": 75212,
+      "thumb_bytes": 11258
+    },
+    {
+      "id": "RWS-02",
+      "source_file": "maj_03_the-high-priestess.webp",
+      "source_sha256": "5b8db1d6d5e746b0130061827e9b8253fd5c9417cca171ddebfb78cb2e348917",
+      "full_bytes": 83748,
+      "thumb_bytes": 12150
+    },
+    {
+      "id": "RWS-03",
+      "source_file": "maj_04_the-empress.webp",
+      "source_sha256": "da9c3016e0d8b480d2f8c30d75d929de5ae93a0f2ea9629d48badfe734674fb7",
+      "full_bytes": 95834,
+      "thumb_bytes": 13956
+    },
+    {
+      "id": "RWS-04",
+      "source_file": "maj_05_the-emperor.webp",
+      "source_sha256": "37191ec203e05e6ba61efdf910deee493bd952b7315550b01bffa281637d1063",
+      "full_bytes": 90376,
+      "thumb_bytes": 12628
+    },
+    {
+      "id": "RWS-05",
+      "source_file": "maj_06_the-hierophant.webp",
+      "source_sha256": "8c10ad8d07613187175f4cdd96bffc05ee86361942d8cb09bc81dd221a8fab5e",
+      "full_bytes": 88770,
+      "thumb_bytes": 13288
+    },
+    {
+      "id": "RWS-06",
+      "source_file": "maj_07_the-lovers.webp",
+      "source_sha256": "ff6e114e426870141bb096f14a4aa66d9cddcaf0b4d27fba03feed57ddb83d2a",
+      "full_bytes": 95826,
+      "thumb_bytes": 13970
+    },
+    {
+      "id": "RWS-07",
+      "source_file": "maj_08_the-chariot.webp",
+      "source_sha256": "cce1049313b476d13381bbd9900d6b8e8e085165b4684d31e1b4d0e61515c340",
+      "full_bytes": 84054,
+      "thumb_bytes": 13020
+    },
+    {
+      "id": "RWS-08",
+      "source_file": "maj_09_strength.webp",
+      "source_sha256": "0d5b265e060d42573260dcc2da8ca826a455bb6bb5e8e266e2072150072571b0",
+      "full_bytes": 72782,
+      "thumb_bytes": 9684
+    },
+    {
+      "id": "RWS-09",
+      "source_file": "maj_10_the-hermit.webp",
+      "source_sha256": "6ee7b5c1a8931f9c2971b6957115db14fbf998ea606e245c9d6d9667a0c23681",
+      "full_bytes": 56340,
+      "thumb_bytes": 7554
+    },
+    {
+      "id": "RWS-10",
+      "source_file": "maj_11_wheel-of-fortune.webp",
+      "source_sha256": "6dafec44983d2d50955b7b3c5fb050611cf86204d5b768f790c5776bb5ac5534",
+      "full_bytes": 87606,
+      "thumb_bytes": 12858
+    },
+    {
+      "id": "RWS-11",
+      "source_file": "maj_12_justice.webp",
+      "source_sha256": "8728ee9dd3f4b2b140bcdbba87f368540acc5bf9021f87b77cd319da8654535a",
+      "full_bytes": 87666,
+      "thumb_bytes": 12172
+    },
+    {
+      "id": "RWS-12",
+      "source_file": "maj_13_the-hanged-man.webp",
+      "source_sha256": "d2f6f357048f5c0e680cbf6bd2391bac1e6cdfb3c46ac7842776e544db214481",
+      "full_bytes": 81574,
+      "thumb_bytes": 8802
+    },
+    {
+      "id": "RWS-13",
+      "source_file": "maj_14_death.webp",
+      "source_sha256": "f90543b3ebcdcde26fbe2be30b2f3435759242535daf29fc513733f6f3c41234",
+      "full_bytes": 90968,
+      "thumb_bytes": 12674
+    },
+    {
+      "id": "RWS-14",
+      "source_file": "maj_15_temperance.webp",
+      "source_sha256": "1a2040fb572e438224600bdb41512b844c8a9e51b92c72b53ed068e40cdc5200",
+      "full_bytes": 95150,
+      "thumb_bytes": 12950
+    },
+    {
+      "id": "RWS-15",
+      "source_file": "maj_16_the-devil.webp",
+      "source_sha256": "16afac5210d31a4263ff3ca1df494c1ff51525f3619e4d6aaf9e926f53c65487",
+      "full_bytes": 68534,
+      "thumb_bytes": 10706
+    },
+    {
+      "id": "RWS-16",
+      "source_file": "maj_17_the-tower.webp",
+      "source_sha256": "876baa8acc201acffebd5440d392b1b1fab3c374f95e94d43b832f9fe9b25729",
+      "full_bytes": 70520,
+      "thumb_bytes": 11198
+    },
+    {
+      "id": "RWS-17",
+      "source_file": "maj_18_the-star.webp",
+      "source_sha256": "f357ae5fe306d140c8248935345d5d58d4a7e47c4facb9875db6a55e66b57d78",
+      "full_bytes": 78498,
+      "thumb_bytes": 11830
+    },
+    {
+      "id": "RWS-18",
+      "source_file": "maj_19_the-moon.webp",
+      "source_sha256": "e8f98ba737cc6e0aa22545c20af6643873a7adc882c3fd7345c98598dddbd671",
+      "full_bytes": 80312,
+      "thumb_bytes": 11894
+    },
+    {
+      "id": "RWS-19",
+      "source_file": "maj_20_the-sun.webp",
+      "source_sha256": "339ea1f0a558ca6456a4ddcb436aab9a6443746513b74ae77c9c7acc9f8a762c",
+      "full_bytes": 92576,
+      "thumb_bytes": 14248
+    },
+    {
+      "id": "RWS-20",
+      "source_file": "maj_21_judgment.webp",
+      "source_sha256": "28e82fe27e0101846f6b295bd76439516ac72976ce3358fa6e489c61303753e4",
+      "full_bytes": 90536,
+      "thumb_bytes": 13496
+    },
+    {
+      "id": "RWS-21",
+      "source_file": "maj_22_the-world.webp",
+      "source_sha256": "a4a623176a8e052a5f2717af178b408bee13d72a012105418e13bf1e27d3f71b",
+      "full_bytes": 90752,
+      "thumb_bytes": 13188
+    },
+    {
+      "id": "RWS-22",
+      "source_file": "wa_ace_ace-of-wands.webp",
+      "source_sha256": "d60e5db5ba06e4d57c4152420460be7112fdfc8faa01dac808d305ca53a0ae3b",
+      "full_bytes": 74612,
+      "thumb_bytes": 8524
+    },
+    {
+      "id": "RWS-23",
+      "source_file": "wa_two_two-of-wands.webp",
+      "source_sha256": "eb08864403e1a3c62f8b62c9c5107e1b6c93a7282f0e4cbdc9b547f25904c826",
+      "full_bytes": 76320,
+      "thumb_bytes": 9048
+    },
+    {
+      "id": "RWS-24",
+      "source_file": "wa_three_three-of-wands.webp",
+      "source_sha256": "a37a892e9c27850a908def8300eacb5d13c0e40a200c60a451b86ba5962342b8",
+      "full_bytes": 83030,
+      "thumb_bytes": 9294
+    },
+    {
+      "id": "RWS-25",
+      "source_file": "wa_four_four-of-wands.webp",
+      "source_sha256": "f3a1927f4d1e93bcdf5916058452cc0ecfaefd0ecbe3604b1258ed2d77fe3a7e",
+      "full_bytes": 72564,
+      "thumb_bytes": 9650
+    },
+    {
+      "id": "RWS-26",
+      "source_file": "wa_five_five-of-wands.webp",
+      "source_sha256": "3e87b1b6a00c3a2d036823b0ed233e4cc7aa4030417cbad1d894add36b7af5d0",
+      "full_bytes": 75012,
+      "thumb_bytes": 10516
+    },
+    {
+      "id": "RWS-27",
+      "source_file": "wa_six_six-of-wands.webp",
+      "source_sha256": "f0c45006fb2b4868bf27612ea591044994a1b4b1996cc57abde9d0d0329e0239",
+      "full_bytes": 82254,
+      "thumb_bytes": 11136
+    },
+    {
+      "id": "RWS-28",
+      "source_file": "wa_seven_seven-of-wands.webp",
+      "source_sha256": "92adb5fc0a455e7151053c92e561c710914bba69061ba86ef0987e532a600b07",
+      "full_bytes": 63812,
+      "thumb_bytes": 8982
+    },
+    {
+      "id": "RWS-29",
+      "source_file": "wa_eight_eight-of-wands.webp",
+      "source_sha256": "226cf263a4ec321ac033de8497604a80092bce3d7d1662e69299b4f3986d0a7d",
+      "full_bytes": 65184,
+      "thumb_bytes": 8914
+    },
+    {
+      "id": "RWS-30",
+      "source_file": "wa_nine_nine-of-wands.webp",
+      "source_sha256": "460eec4415091671b46310ddb89d54773733283dc0c84bdbf480597550a4c1e5",
+      "full_bytes": 80990,
+      "thumb_bytes": 10418
+    },
+    {
+      "id": "RWS-31",
+      "source_file": "wa_ten_ten-of-wands.webp",
+      "source_sha256": "cc35eb49436275c4d9ccd599ade62aaa4d9ca8f11eda5d15f1347a20daa775b9",
+      "full_bytes": 70412,
+      "thumb_bytes": 9204
+    },
+    {
+      "id": "RWS-32",
+      "source_file": "wa_page_page-of-wands.webp",
+      "source_sha256": "56c0a8f5c941c1c6686062309a0787ab28eb91ef7db2da3b702185203506ab37",
+      "full_bytes": 82192,
+      "thumb_bytes": 9802
+    },
+    {
+      "id": "RWS-33",
+      "source_file": "wa_knight_knight-of-wands.webp",
+      "source_sha256": "939ba1fe0da4f8faa7d3c1ee2fe16b8f63cbf3547204db9b88b58e4298acfd0e",
+      "full_bytes": 92120,
+      "thumb_bytes": 11294
+    },
+    {
+      "id": "RWS-34",
+      "source_file": "wa_queen_queen-of-wands.webp",
+      "source_sha256": "155150e56d5ec82895a5869da32d64d8c311638f6be54471d98d4ff782ad0223",
+      "full_bytes": 96068,
+      "thumb_bytes": 12022
+    },
+    {
+      "id": "RWS-35",
+      "source_file": "wa_king_king-of-wands.webp",
+      "source_sha256": "19f20e5f37c199ca67918a8ac4bf8094aea8ed107f7907a5d62a0e7ff3c7aede",
+      "full_bytes": 95100,
+      "thumb_bytes": 11844
+    },
+    {
+      "id": "RWS-36",
+      "source_file": "cu_ace_ace-of-cups.webp",
+      "source_sha256": "ebc912552b4843f04301e9568fc485d54c34250dcb4410b7794db76a687a06b0",
+      "full_bytes": 84916,
+      "thumb_bytes": 9808
+    },
+    {
+      "id": "RWS-37",
+      "source_file": "cu_two_two-of-cups.webp",
+      "source_sha256": "13773fe9092bf38051f5d2b421ba1557acd7648d2f89569eb6652467259fda72",
+      "full_bytes": 81592,
+      "thumb_bytes": 10114
+    },
+    {
+      "id": "RWS-38",
+      "source_file": "cu_three_three-of-cups.webp",
+      "source_sha256": "4c3e5f24031c42d1e8812d8a362f7a175cb4c30dec5012ebd2456458c5dbc5ae",
+      "full_bytes": 85468,
+      "thumb_bytes": 11096
+    },
+    {
+      "id": "RWS-39",
+      "source_file": "cu_four_four-of-cups.webp",
+      "source_sha256": "a3a20aba5a4bae6ec06ae30551ecf0855fe9e177ce61a96aef35dff7842956d6",
+      "full_bytes": 71804,
+      "thumb_bytes": 10324
+    },
+    {
+      "id": "RWS-40",
+      "source_file": "cu_five_five-of-cups.webp",
+      "source_sha256": "c137e5f2e4ead6c12aaf984260f07d342d3a84b54006aa19d3b75af86f7d8190",
+      "full_bytes": 52592,
+      "thumb_bytes": 6340
+    },
+    {
+      "id": "RWS-41",
+      "source_file": "cu_six_six-of-cups.webp",
+      "source_sha256": "07a16d1c0f5d73e499e7abdfa5fb2fbd8af8b64444ffa31bae76a4f12244f4fe",
+      "full_bytes": 97042,
+      "thumb_bytes": 12376
+    },
+    {
+      "id": "RWS-42",
+      "source_file": "cu_seven_seven-of-cups.webp",
+      "source_sha256": "1719ba4a7152e173190558c8020c9edd2045a661f6dc46d4479cdcfc1741266d",
+      "full_bytes": 75186,
+      "thumb_bytes": 11310
+    },
+    {
+      "id": "RWS-43",
+      "source_file": "cu_eight_eight-of-cups.webp",
+      "source_sha256": "d738523af28771b26037a230a28a2f0025f775aa32908eb47ad2a7e124203bee",
+      "full_bytes": 71752,
+      "thumb_bytes": 8676
+    },
+    {
+      "id": "RWS-44",
+      "source_file": "cu_nine_nine-of-cups.webp",
+      "source_sha256": "1a9354aec5718917b949db351b09e662ad11abdb82433d9ee51cf9fa72c62dcf",
+      "full_bytes": 79880,
+      "thumb_bytes": 11816
+    },
+    {
+      "id": "RWS-45",
+      "source_file": "cu_ten_ten-of-cups.webp",
+      "source_sha256": "b9b328990cdb2d7273c40d9c4d51b89e4d8bd5122fee58e706be615b00b439a1",
+      "full_bytes": 86188,
+      "thumb_bytes": 9874
+    },
+    {
+      "id": "RWS-46",
+      "source_file": "cu_page_page-of-cups.webp",
+      "source_sha256": "8c028a9309ada5db0567ad56eab723dd2d64014e2ee0227abf6f388757352777",
+      "full_bytes": 86612,
+      "thumb_bytes": 8934
+    },
+    {
+      "id": "RWS-47",
+      "source_file": "cu_knight_knight-of-cups.webp",
+      "source_sha256": "67a5854999f51780fc914e03aa25971c3408ef0d6ecbaa278f52eafb47155f49",
+      "full_bytes": 83012,
+      "thumb_bytes": 10140
+    },
+    {
+      "id": "RWS-48",
+      "source_file": "cu_queen_queen-of-cups.webp",
+      "source_sha256": "0f4515c2c16a239404f93ff77ece64ee77b123ed14c987563706b126811d8e47",
+      "full_bytes": 83040,
+      "thumb_bytes": 11644
+    },
+    {
+      "id": "RWS-49",
+      "source_file": "cu_king_king-of-cups.webp",
+      "source_sha256": "4bf4a9a3b734fe5f3de116f79293641bb87fd16ea85391182e0f1d074a76bff5",
+      "full_bytes": 86884,
+      "thumb_bytes": 10632
+    },
+    {
+      "id": "RWS-50",
+      "source_file": "sw_ace_ace-of-swords.webp",
+      "source_sha256": "a151d141496c54c58ef330cfc64f2e4ac550e0bfd9bca320fa4e2f1dc9b8a61b",
+      "full_bytes": 76380,
+      "thumb_bytes": 8602
+    },
+    {
+      "id": "RWS-51",
+      "source_file": "sw_two_two-of-swords.webp",
+      "source_sha256": "17ef19ec8f4710cec8cb9ecdaf8d8406a390fc89549bb6bd1e3b478ca46e8a16",
+      "full_bytes": 70270,
+      "thumb_bytes": 7932
+    },
+    {
+      "id": "RWS-52",
+      "source_file": "sw_three_three-of-swords.webp",
+      "source_sha256": "b209e49eb2f5bc57b63e39614557c2a14ea9d2536f61d8b63d8df2af840fffcc",
+      "full_bytes": 59882,
+      "thumb_bytes": 7674
+    },
+    {
+      "id": "RWS-53",
+      "source_file": "sw_four_four-of-swords.webp",
+      "source_sha256": "34c4916d62af507d0adc25c62d2c0b7d2c93a230b19aa9c3c7b546cb88fc99ab",
+      "full_bytes": 75592,
+      "thumb_bytes": 9142
+    },
+    {
+      "id": "RWS-54",
+      "source_file": "sw_five_five-of-swords.webp",
+      "source_sha256": "436b7ef8f0cf065e3d05bd57754ed1c05ccc7cb9a09d3acaea42b95b13a348f6",
+      "full_bytes": 81202,
+      "thumb_bytes": 11426
+    },
+    {
+      "id": "RWS-55",
+      "source_file": "sw_six_six-of-swords.webp",
+      "source_sha256": "4e4d9ce093726447817172ca1aab58542d9c35067881cb939281be5b25528eab",
+      "full_bytes": 81622,
+      "thumb_bytes": 9306
+    },
+    {
+      "id": "RWS-56",
+      "source_file": "sw_seven_seven-of-swords.webp",
+      "source_sha256": "65f722e9fd6d9960ff0e1986dee06119f6f9f78e0a6a190b54980d35f20f74ea",
+      "full_bytes": 68788,
+      "thumb_bytes": 9298
+    },
+    {
+      "id": "RWS-57",
+      "source_file": "sw_eight_eight-of-swords.webp",
+      "source_sha256": "62f9fb780bee296267060e4da650b534fbc35443d3e7f661f2ec7cdf4481c464",
+      "full_bytes": 83808,
+      "thumb_bytes": 9898
+    },
+    {
+      "id": "RWS-58",
+      "source_file": "sw_nine_nine-of-swords.webp",
+      "source_sha256": "f72ce62768313bd44c26347f20173b196074abfa59ef1855a6741b3d310badcb",
+      "full_bytes": 68734,
+      "thumb_bytes": 9598
+    },
+    {
+      "id": "RWS-59",
+      "source_file": "sw_ten_ten-of-swords.webp",
+      "source_sha256": "e866c3df553198ae38aa2054cbc2ae2ef50c77a640ae93e424c55a9b9b1cfae3",
+      "full_bytes": 64440,
+      "thumb_bytes": 9404
+    },
+    {
+      "id": "RWS-60",
+      "source_file": "sw_page_page-of-swords.webp",
+      "source_sha256": "a5c0e6be962c6c173cb535a8a7bd66dd4eef85450300e2293caefb26432025d9",
+      "full_bytes": 78450,
+      "thumb_bytes": 10860
+    },
+    {
+      "id": "RWS-61",
+      "source_file": "sw_knight_knight-of-swords.webp",
+      "source_sha256": "72df2c43afcb00aa8015e0c9af45bb78314f9f1abe457472be51171a68794d7f",
+      "full_bytes": 80642,
+      "thumb_bytes": 12252
+    },
+    {
+      "id": "RWS-62",
+      "source_file": "sw_queen_queen-of-swords.webp",
+      "source_sha256": "41c665e39006c5da8b36742afaebace3fc484253c086b2db2418cdd0e23a43bd",
+      "full_bytes": 73804,
+      "thumb_bytes": 10258
+    },
+    {
+      "id": "RWS-63",
+      "source_file": "sw_king_king-of-swords.webp",
+      "source_sha256": "fa601921ca4540fa14f3edc631d193149c7255ca02cfb6424dbe1b817faece6c",
+      "full_bytes": 86522,
+      "thumb_bytes": 11546
+    },
+    {
+      "id": "RWS-64",
+      "source_file": "pe_ace_ace-of-pentacles.webp",
+      "source_sha256": "6faceb2a98bf9a3ab90672c78fc0b04607d4bbd5286d2ad7bbbe8bf56691ca0c",
+      "full_bytes": 78450,
+      "thumb_bytes": 9474
+    },
+    {
+      "id": "RWS-65",
+      "source_file": "pe_two_two-of-pentacles.webp",
+      "source_sha256": "907623245c7c451bc7af9e1f300ce0a83d06399a38112ca94c09682dae6d5a55",
+      "full_bytes": 78376,
+      "thumb_bytes": 8344
+    },
+    {
+      "id": "RWS-66",
+      "source_file": "pe_three_three-of-pentacles.webp",
+      "source_sha256": "ff1a90a95dabf18b0979439b9c891982b17013ee2bb03cfe1941dbb9544147bf",
+      "full_bytes": 84652,
+      "thumb_bytes": 13006
+    },
+    {
+      "id": "RWS-67",
+      "source_file": "pe_four_four-of-pentacles.webp",
+      "source_sha256": "9772814d337654056a8ce87ca4f613d237784b292b7c016b410ae17d47c32464",
+      "full_bytes": 70270,
+      "thumb_bytes": 6938
+    },
+    {
+      "id": "RWS-68",
+      "source_file": "pe_five_five-of-pentacles.webp",
+      "source_sha256": "843f7c248e1d43e6786e9dcb852b00768d3b6bcec96483a81ad1c434fc3d6677",
+      "full_bytes": 93378,
+      "thumb_bytes": 13894
+    },
+    {
+      "id": "RWS-69",
+      "source_file": "pe_six_six-of-pentacles.webp",
+      "source_sha256": "47ca41a888118abee925b9016f074e147cac212ffb1c153da8477e4337ad666a",
+      "full_bytes": 78086,
+      "thumb_bytes": 9816
+    },
+    {
+      "id": "RWS-70",
+      "source_file": "pe_seven_seven-of-pentacles.webp",
+      "source_sha256": "0d3171a107564b531b8f23a5d04471c8cf908a33aaf7f0fc30c56c04ae579dd8",
+      "full_bytes": 85750,
+      "thumb_bytes": 10762
+    },
+    {
+      "id": "RWS-71",
+      "source_file": "pe_eight_eight-of-pentacles.webp",
+      "source_sha256": "13ece8e4f29fadd3002f502ac697617049e61bdc19067c64f685bf1b54d1e32c",
+      "full_bytes": 80282,
+      "thumb_bytes": 8796
+    },
+    {
+      "id": "RWS-72",
+      "source_file": "pe_nine_nine-of-pentacles.webp",
+      "source_sha256": "506e6ed89056222ea6d6684cbe0e499014d495c6c9118dd03a061395668b6dd8",
+      "full_bytes": 79302,
+      "thumb_bytes": 12600
+    },
+    {
+      "id": "RWS-73",
+      "source_file": "pe_ten_ten-of-pentacles.webp",
+      "source_sha256": "08bc1bfc884eab366f81d7ec554ab51ce5b559b665a7f9c772f3c6facb27efe2",
+      "full_bytes": 96580,
+      "thumb_bytes": 14008
+    },
+    {
+      "id": "RWS-74",
+      "source_file": "pe_page_page-of-pentacles.webp",
+      "source_sha256": "31cb63d57f280f4aa4028d8765493e5ddbbbbbe22b6e397845f7aabf9aa1faca",
+      "full_bytes": 67066,
+      "thumb_bytes": 9404
+    },
+    {
+      "id": "RWS-75",
+      "source_file": "pe_knight_knight-of-pentacles.webp",
+      "source_sha256": "3b267c15449af66453c116cc0c9d40a0d6b91b99088fe1a9c432688af099ff6f",
+      "full_bytes": 60812,
+      "thumb_bytes": 9082
+    },
+    {
+      "id": "RWS-76",
+      "source_file": "pe_queen_queen-of-pentacles.webp",
+      "source_sha256": "79ce6a4777192229b4701c07784c299032bf15639ed9fad7ecaab44f81d4e793",
+      "full_bytes": 99074,
+      "thumb_bytes": 14882
+    },
+    {
+      "id": "RWS-77",
+      "source_file": "pe_king_king-of-pentacles.webp",
+      "source_sha256": "355a07835c7360aec029333d322da574605d54d1334811729644cdf9b0b340e4",
+      "full_bytes": 83456,
+      "thumb_bytes": 12340
+    }
+  ]
+}

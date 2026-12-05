@@ -1,0 +1,631 @@
+{
+  "count": 78,
+  "pass": 78,
+  "fail": [],
+  "cards": [
+    {
+      "card_id": "RWS-00",
+      "name": "愚者",
+      "translation": true,
+      "reversed_rule": true,
+      "report_chars": 242,
+      "pass": true
+    },
+    {
+      "card_id": "RWS-01",
+      "name": "魔术师",
+      "translation": true,
+      "reversed_rule": true,
+      "report_chars": 245,
+      "pass": true
+    },
+    {
+      "card_id": "RWS-02",
+      "name": "女祭司",
+      "translation": true,
+      "reversed_rule": true,
+      "report_chars": 247,
+      "pass": true
+    },
+    {
+      "card_id": "RWS-03",
+      "name": "皇后",
+      "translation": true,
+      "reversed_rule": true,
+      "report_chars": 247,
+      "pass": true
+    },
+    {
+      "card_id": "RWS-04",
+      "name": "皇帝",
+      "translation": true,
+      "reversed_rule": true,
+      "report_chars": 245,
+      "pass": true
+    },
+    {
+      "card_id": "RWS-05",
+      "name": "教皇",
+      "translation": true,
+      "reversed_rule": true,
+      "report_chars": 241,
+      "pass": true
+    },
+    {
+      "card_id": "RWS-06",
+      "name": "恋人",
+      "translation": true,
+      "reversed_rule": true,
+      "report_chars": 248,
+      "pass": true
+    },
+    {
+      "card_id": "RWS-07",
+      "name": "战车",
+      "translation": true,
+      "reversed_rule": true,
+      "report_chars": 232,
+      "pass": true
+    },
+    {
+      "card_id": "RWS-08",
+      "name": "力量",
+      "translation": true,
+      "reversed_rule": true,
+      "report_chars": 245,
+      "pass": true
+    },
+    {
+      "card_id": "RWS-09",
+      "name": "隐者",
+      "translation": true,
+      "reversed_rule": true,
+      "report_chars": 236,
+      "pass": true
+    },
+    {
+      "card_id": "RWS-10",
+      "name": "命运之轮",
+      "translation": true,
+      "reversed_rule": true,
+      "report_chars": 230,
+      "pass": true
+    },
+    {
+      "card_id": "RWS-11",
+      "name": "正义",
+      "translation": true,
+      "reversed_rule": true,
+      "report_chars": 244,
+      "pass": true
+    },
+    {
+      "card_id": "RWS-12",
+      "name": "倒吊人",
+      "translation": true,
+      "reversed_rule": true,
+      "report_chars": 229,
+      "pass": true
+    },
+    {
+      "card_id": "RWS-13",
+      "name": "死神",
+      "translation": true,
+      "reversed_rule": true,
+      "report_chars": 239,
+      "pass": true
+    },
+    {
+      "card_id": "RWS-14",
+      "name": "节制",
+      "translation": true,
+      "reversed_rule": true,
+      "report_chars": 275,
+      "pass": true
+    },
+    {
+      "card_id": "RWS-15",
+      "name": "恶魔",
+      "translation": true,
+      "reversed_rule": true,
+      "report_chars": 235,
+      "pass": true
+    },
+    {
+      "card_id": "RWS-16",
+      "name": "塔",
+      "translation": true,
+      "reversed_rule": true,
+      "report_chars": 245,
+      "pass": true
+    },
+    {
+      "card_id": "RWS-17",
+      "name": "星星",
+      "translation": true,
+      "reversed_rule": true,
+      "report_chars": 224,
+      "pass": true
+    },
+    {
+      "card_id": "RWS-18",
+      "name": "月亮",
+      "translation": true,
+      "reversed_rule": true,
+      "report_chars": 249,
+      "pass": true
+    },
+    {
+      "card_id": "RWS-19",
+      "name": "太阳",
+      "translation": true,
+      "reversed_rule": true,
+      "report_chars": 232,
+      "pass": true
+    },
+    {
+      "card_id": "RWS-20",
+      "name": "审判",
+      "translation": true,
+      "reversed_rule": true,
+      "report_chars": 240,
+      "pass": true
+    },
+    {
+      "card_id": "RWS-21",
+      "name": "世界",
+      "translation": true,
+      "reversed_rule": true,
+      "report_chars": 232,
+      "pass": true
+    },
+    {
+      "card_id": "RWS-22",
+      "name": "权杖王牌",
+      "translation": true,
+      "reversed_rule": true,
+      "report_chars": 248,
+      "pass": true
+    },
+    {
+      "card_id": "RWS-23",
+      "name": "权杖二",
+      "translation": true,
+      "reversed_rule": true,
+      "report_chars": 319,
+      "pass": true
+    },
+    {
+      "card_id": "RWS-24",
+      "name": "权杖三",
+      "translation": true,
+      "reversed_rule": true,
+      "report_chars": 292,
+      "pass": true
+    },
+    {
+      "card_id": "RWS-25",
+      "name": "权杖四",
+      "translation": true,
+      "reversed_rule": true,
+      "report_chars": 262,
+      "pass": true
+    },
+    {
+      "card_id": "RWS-26",
+      "name": "权杖五",
+      "translation": true,
+      "reversed_rule": true,
+      "report_chars": 253,
+      "pass": true
+    },
+    {
+      "card_id": "RWS-27",
+      "name": "权杖六",
+      "translation": true,
+      "reversed_rule": true,
+      "report_chars": 257,
+      "pass": true
+    },
+    {
+      "card_id": "RWS-28",
+      "name": "权杖七",
+      "translation": true,
+      "reversed_rule": true,
+      "report_chars": 278,
+      "pass": true
+    },
+    {
+      "card_id": "RWS-29",
+      "name": "权杖八",
+      "translation": true,
+      "reversed_rule": true,
+      "report_chars": 291,
+      "pass": true
+    },
+    {
+      "card_id": "RWS-30",
+      "name": "权杖九",
+      "translation": true,
+      "reversed_rule": true,
+      "report_chars": 276,
+      "pass": true
+    },
+    {
+      "card_id": "RWS-31",
+      "name": "权杖十",
+      "translation": true,
+      "reversed_rule": true,
+      "report_chars": 319,
+      "pass": true
+    },
+    {
+      "card_id": "RWS-32",
+      "name": "权杖侍从",
+      "translation": true,
+      "reversed_rule": true,
+      "report_chars": 285,
+      "pass": true
+    },
+    {
+      "card_id": "RWS-33",
+      "name": "权杖骑士",
+      "translation": true,
+      "reversed_rule": true,
+      "report_chars": 273,
+      "pass": true
+    },
+    {
+      "card_id": "RWS-34",
+      "name": "权杖王后",
+      "translation": true,
+      "reversed_rule": true,
+      "report_chars": 292,
+      "pass": true
+    },
+    {
+      "card_id": "RWS-35",
+      "name": "权杖国王",
+      "translation": true,
+      "reversed_rule": true,
+      "report_chars": 325,
+      "pass": true
+    },
+    {
+      "card_id": "RWS-36",
+      "name": "圣杯王牌",
+      "translation": true,
+      "reversed_rule": true,
+      "report_chars": 278,
+      "pass": true
+    },
+    {
+      "card_id": "RWS-37",
+      "name": "圣杯二",
+      "translation": true,
+      "reversed_rule": true,
+      "report_chars": 316,
+      "pass": true
+    },
+    {
+      "card_id": "RWS-38",
+      "name": "圣杯三",
+      "translation": true,
+      "reversed_rule": true,
+      "report_chars": 211,
+      "pass": true
+    },
+    {
+      "card_id": "RWS-39",
+      "name": "圣杯四",
+      "translation": true,
+      "reversed_rule": true,
+      "report_chars": 280,
+      "pass": true
+    },
+    {
+      "card_id": "RWS-40",
+      "name": "圣杯五",
+      "translation": true,
+      "reversed_rule": true,
+      "report_chars": 259,
+      "pass": true
+    },
+    {
+      "card_id": "RWS-41",
+      "name": "圣杯六",
+      "translation": true,
+      "reversed_rule": true,
+      "report_chars": 251,
+      "pass": true
+    },
+    {
+      "card_id": "RWS-42",
+      "name": "圣杯七",
+      "translation": true,
+      "reversed_rule": true,
+      "report_chars": 216,
+      "pass": true
+    },
+    {
+      "card_id": "RWS-43",
+      "name": "圣杯八",
+      "translation": true,
+      "reversed_rule": true,
+      "report_chars": 270,
+      "pass": true
+    },
+    {
+      "card_id": "RWS-44",
+      "name": "圣杯九",
+      "translation": true,
+      "reversed_rule": true,
+      "report_chars": 242,
+      "pass": true
+    },
+    {
+      "card_id": "RWS-45",
+      "name": "圣杯十",
+      "translation": true,
+      "reversed_rule": true,
+      "report_chars": 308,
+      "pass": true
+    },
+    {
+      "card_id": "RWS-46",
+      "name": "圣杯侍从",
+      "translation": true,
+      "reversed_rule": true,
+      "report_chars": 272,
+      "pass": true
+    },
+    {
+      "card_id": "RWS-47",
+      "name": "圣杯骑士",
+      "translation": true,
+      "reversed_rule": true,
+      "report_chars": 259,
+      "pass": true
+    },
+    {
+      "card_id": "RWS-48",
+      "name": "圣杯王后",
+      "translation": true,
+      "reversed_rule": true,
+      "report_chars": 290,
+      "pass": true
+    },
+    {
+      "card_id": "RWS-49",
+      "name": "圣杯国王",
+      "translation": true,
+      "reversed_rule": true,
+      "report_chars": 294,
+      "pass": true
+    },
+    {
+      "card_id": "RWS-50",
+      "name": "宝剑王牌",
+      "translation": true,
+      "reversed_rule": true,
+      "report_chars": 236,
+      "pass": true
+    },
+    {
+      "card_id": "RWS-51",
+      "name": "宝剑二",
+      "translation": true,
+      "reversed_rule": true,
+      "report_chars": 264,
+      "pass": true
+    },
+    {
+      "card_id": "RWS-52",
+      "name": "宝剑三",
+      "translation": true,
+      "reversed_rule": true,
+      "report_chars": 224,
+      "pass": true
+    },
+    {
+      "card_id": "RWS-53",
+      "name": "宝剑四",
+      "translation": true,
+      "reversed_rule": true,
+      "report_chars": 219,
+      "pass": true
+    },
+    {
+      "card_id": "RWS-54",
+      "name": "宝剑五",
+      "translation": true,
+      "reversed_rule": true,
+      "report_chars": 244,
+      "pass": true
+    },
+    {
+      "card_id": "RWS-55",
+      "name": "宝剑六",
+      "translation": true,
+      "reversed_rule": true,
+      "report_chars": 224,
+      "pass": true
+    },
+    {
+      "card_id": "RWS-56",
+      "name": "宝剑七",
+      "translation": true,
+      "reversed_rule": true,
+      "report_chars": 239,
+      "pass": true
+    },
+    {
+      "card_id": "RWS-57",
+      "name": "宝剑八",
+      "translation": true,
+      "reversed_rule": true,
+      "report_chars": 237,
+      "pass": true
+    },
+    {
+      "card_id": "RWS-58",
+      "name": "宝剑九",
+      "translation": true,
+      "reversed_rule": true,
+      "report_chars": 229,
+      "pass": true
+    },
+    {
+      "card_id": "RWS-59",
+      "name": "宝剑十",
+      "translation": true,
+      "reversed_rule": true,
+      "report_chars": 214,
+      "pass": true
+    },
+    {
+      "card_id": "RWS-60",
+      "name": "宝剑侍从",
+      "translation": true,
+      "reversed_rule": true,
+      "report_chars": 267,
+      "pass": true
+    },
+    {
+      "card_id": "RWS-61",
+      "name": "宝剑骑士",
+      "translation": true,
+      "reversed_rule": true,
+      "report_chars": 310,
+      "pass": true
+    },
+    {
+      "card_id": "RWS-62",
+      "name": "宝剑王后",
+      "translation": true,
+      "reversed_rule": true,
+      "report_chars": 270,
+      "pass": true
+    },
+    {
+      "card_id": "RWS-63",
+      "name": "宝剑国王",
+      "translation": true,
+      "reversed_rule": true,
+      "report_chars": 280,
+      "pass": true
+    },
+    {
+      "card_id": "RWS-64",
+      "name": "星币王牌",
+      "translation": true,
+      "reversed_rule": true,
+      "report_chars": 197,
+      "pass": true
+    },
+    {
+      "card_id": "RWS-65",
+      "name": "星币二",
+      "translation": true,
+      "reversed_rule": true,
+      "report_chars": 249,
+      "pass": true
+    },
+    {
+      "card_id": "RWS-66",
+      "name": "星币三",
+      "translation": true,
+      "reversed_rule": true,
+      "report_chars": 235,
+      "pass": true
+    },
+    {
+      "card_id": "RWS-67",
+      "name": "星币四",
+      "translation": true,
+      "reversed_rule": true,
+      "report_chars": 218,
+      "pass": true
+    },
+    {
+      "card_id": "RWS-68",
+      "name": "星币五",
+      "translation": true,
+      "reversed_rule": true,
+      "report_chars": 250,
+      "pass": true
+    },
+    {
+      "card_id": "RWS-69",
+      "name": "星币六",
+      "translation": true,
+      "reversed_rule": true,
+      "report_chars": 234,
+      "pass": true
+    },
+    {
+      "card_id": "RWS-70",
+      "name": "星币七",
+      "translation": true,
+      "reversed_rule": true,
+      "report_chars": 254,
+      "pass": true
+    },
+    {
+      "card_id": "RWS-71",
+      "name": "星币八",
+      "translation": true,
+      "reversed_rule": true,
+      "report_chars": 217,
+      "pass": true
+    },
+    {
+      "card_id": "RWS-72",
+      "name": "星币九",
+      "translation": true,
+      "reversed_rule": true,
+      "report_chars": 230,
+      "pass": true
+    },
+    {
+      "card_id": "RWS-73",
+      "name": "星币十",
+      "translation": true,
+      "reversed_rule": true,
+      "report_chars": 238,
+      "pass": true
+    },
+    {
+      "card_id": "RWS-74",
+      "name": "星币侍从",
+      "translation": true,
+      "reversed_rule": true,
+      "report_chars": 238,
+      "pass": true
+    },
+    {
+      "card_id": "RWS-75",
+      "name": "星币骑士",
+      "translation": true,
+      "reversed_rule": true,
+      "report_chars": 235,
+      "pass": true
+    },
+    {
+      "card_id": "RWS-76",
+      "name": "星币王后",
+      "translation": true,
+      "reversed_rule": true,
+      "report_chars": 239,
+      "pass": true
+    },
+    {
+      "card_id": "RWS-77",
+      "name": "星币国王",
+      "translation": true,
+      "reversed_rule": true,
+      "report_chars": 379,
+      "pass": true
+    }
+  ]
+}

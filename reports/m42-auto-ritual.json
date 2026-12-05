@@ -1,0 +1,27 @@
+{
+  "samples": [
+    {
+      "spread": "three",
+      "count": 3,
+      "sawTable": true,
+      "ms": 5306,
+      "got": 3,
+      "ok": true,
+      "url": "http://127.0.0.1:5180/oracle.html?reading=1",
+      "mode": "自动仪式 · 牌匣自行开启 / 洗牌 / 切牌 / 揭示 · 规则引擎 + 证据包 / 未接入 AI · 快照 7C4FC15",
+      "errors": []
+    },
+    {
+      "spread": "celtic",
+      "count": 10,
+      "sawTable": true,
+      "ms": 6589,
+      "got": 10,
+      "ok": true,
+      "url": "http://127.0.0.1:5180/oracle.html?reading=1",
+      "mode": "自动仪式 · 牌匣自行开启 / 洗牌 / 切牌 / 揭示 · 规则引擎 + 证据包 / 未接入 AI · 快照 7C4FC15",
+      "errors": []
+    }
+  ],
+  "pass": true
+}

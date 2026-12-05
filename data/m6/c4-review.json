@@ -1,0 +1,594 @@
+{
+  "summary": {
+    "total": 197,
+    "by_semantic": {
+      "PARTIAL_SUPPORT": 11,
+      "DIRECT_SUPPORT": 170,
+      "INDIRECT_INFERENCE": 16,
+      "CONTRADICTED": 0
+    },
+    "by_type": {
+      "C_TRADITIONAL_DIVINATION": 78,
+      "B_AUTHOR_DESCRIPTION": 22,
+      "D_ESOTERIC_CORRESPONDENCE": 94,
+      "A_IMAGE_OBSERVATION": 3
+    },
+    "human": 0,
+    "agent": 181,
+    "not_reviewed": 16
+  },
+  "method": "Deterministic + Agent; Human=0",
+  "human_reviewed": 0,
+  "by_card": [
+    {
+      "card_id": "RWS-00",
+      "claims": 3,
+      "semantic": {
+        "PARTIAL_SUPPORT": 1,
+        "DIRECT_SUPPORT": 2
+      }
+    },
+    {
+      "card_id": "RWS-01",
+      "claims": 3,
+      "semantic": {
+        "DIRECT_SUPPORT": 2,
+        "PARTIAL_SUPPORT": 1
+      }
+    },
+    {
+      "card_id": "RWS-02",
+      "claims": 3,
+      "semantic": {
+        "DIRECT_SUPPORT": 3
+      }
+    },
+    {
+      "card_id": "RWS-03",
+      "claims": 3,
+      "semantic": {
+        "DIRECT_SUPPORT": 3
+      }
+    },
+    {
+      "card_id": "RWS-04",
+      "claims": 3,
+      "semantic": {
+        "DIRECT_SUPPORT": 3
+      }
+    },
+    {
+      "card_id": "RWS-05",
+      "claims": 3,
+      "semantic": {
+        "DIRECT_SUPPORT": 3
+      }
+    },
+    {
+      "card_id": "RWS-06",
+      "claims": 3,
+      "semantic": {
+        "DIRECT_SUPPORT": 3
+      }
+    },
+    {
+      "card_id": "RWS-07",
+      "claims": 3,
+      "semantic": {
+        "DIRECT_SUPPORT": 3
+      }
+    },
+    {
+      "card_id": "RWS-08",
+      "claims": 3,
+      "semantic": {
+        "DIRECT_SUPPORT": 3
+      }
+    },
+    {
+      "card_id": "RWS-09",
+      "claims": 3,
+      "semantic": {
+        "DIRECT_SUPPORT": 3
+      }
+    },
+    {
+      "card_id": "RWS-10",
+      "claims": 3,
+      "semantic": {
+        "PARTIAL_SUPPORT": 1,
+        "DIRECT_SUPPORT": 2
+      }
+    },
+    {
+      "card_id": "RWS-11",
+      "claims": 3,
+      "semantic": {
+        "DIRECT_SUPPORT": 3
+      }
+    },
+    {
+      "card_id": "RWS-12",
+      "claims": 4,
+      "semantic": {
+        "DIRECT_SUPPORT": 2,
+        "PARTIAL_SUPPORT": 2
+      }
+    },
+    {
+      "card_id": "RWS-13",
+      "claims": 3,
+      "semantic": {
+        "DIRECT_SUPPORT": 3
+      }
+    },
+    {
+      "card_id": "RWS-14",
+      "claims": 3,
+      "semantic": {
+        "DIRECT_SUPPORT": 3
+      }
+    },
+    {
+      "card_id": "RWS-15",
+      "claims": 3,
+      "semantic": {
+        "PARTIAL_SUPPORT": 1,
+        "DIRECT_SUPPORT": 2
+      }
+    },
+    {
+      "card_id": "RWS-16",
+      "claims": 3,
+      "semantic": {
+        "DIRECT_SUPPORT": 3
+      }
+    },
+    {
+      "card_id": "RWS-17",
+      "claims": 3,
+      "semantic": {
+        "PARTIAL_SUPPORT": 1,
+        "DIRECT_SUPPORT": 2
+      }
+    },
+    {
+      "card_id": "RWS-18",
+      "claims": 3,
+      "semantic": {
+        "DIRECT_SUPPORT": 3
+      }
+    },
+    {
+      "card_id": "RWS-19",
+      "claims": 3,
+      "semantic": {
+        "DIRECT_SUPPORT": 3
+      }
+    },
+    {
+      "card_id": "RWS-20",
+      "claims": 3,
+      "semantic": {
+        "DIRECT_SUPPORT": 3
+      }
+    },
+    {
+      "card_id": "RWS-21",
+      "claims": 3,
+      "semantic": {
+        "DIRECT_SUPPORT": 3
+      }
+    },
+    {
+      "card_id": "RWS-22",
+      "claims": 2,
+      "semantic": {
+        "DIRECT_SUPPORT": 2
+      }
+    },
+    {
+      "card_id": "RWS-23",
+      "claims": 2,
+      "semantic": {
+        "DIRECT_SUPPORT": 2
+      }
+    },
+    {
+      "card_id": "RWS-24",
+      "claims": 2,
+      "semantic": {
+        "DIRECT_SUPPORT": 2
+      }
+    },
+    {
+      "card_id": "RWS-25",
+      "claims": 2,
+      "semantic": {
+        "DIRECT_SUPPORT": 2
+      }
+    },
+    {
+      "card_id": "RWS-26",
+      "claims": 2,
+      "semantic": {
+        "DIRECT_SUPPORT": 2
+      }
+    },
+    {
+      "card_id": "RWS-27",
+      "claims": 2,
+      "semantic": {
+        "DIRECT_SUPPORT": 2
+      }
+    },
+    {
+      "card_id": "RWS-28",
+      "claims": 2,
+      "semantic": {
+        "DIRECT_SUPPORT": 2
+      }
+    },
+    {
+      "card_id": "RWS-29",
+      "claims": 2,
+      "semantic": {
+        "DIRECT_SUPPORT": 2
+      }
+    },
+    {
+      "card_id": "RWS-30",
+      "claims": 2,
+      "semantic": {
+        "DIRECT_SUPPORT": 2
+      }
+    },
+    {
+      "card_id": "RWS-31",
+      "claims": 2,
+      "semantic": {
+        "DIRECT_SUPPORT": 2
+      }
+    },
+    {
+      "card_id": "RWS-32",
+      "claims": 3,
+      "semantic": {
+        "DIRECT_SUPPORT": 2,
+        "INDIRECT_INFERENCE": 1
+      }
+    },
+    {
+      "card_id": "RWS-33",
+      "claims": 3,
+      "semantic": {
+        "DIRECT_SUPPORT": 2,
+        "INDIRECT_INFERENCE": 1
+      }
+    },
+    {
+      "card_id": "RWS-34",
+      "claims": 3,
+      "semantic": {
+        "DIRECT_SUPPORT": 2,
+        "INDIRECT_INFERENCE": 1
+      }
+    },
+    {
+      "card_id": "RWS-35",
+      "claims": 3,
+      "semantic": {
+        "DIRECT_SUPPORT": 2,
+        "INDIRECT_INFERENCE": 1
+      }
+    },
+    {
+      "card_id": "RWS-36",
+      "claims": 2,
+      "semantic": {
+        "DIRECT_SUPPORT": 2
+      }
+    },
+    {
+      "card_id": "RWS-37",
+      "claims": 2,
+      "semantic": {
+        "DIRECT_SUPPORT": 2
+      }
+    },
+    {
+      "card_id": "RWS-38",
+      "claims": 2,
+      "semantic": {
+        "DIRECT_SUPPORT": 2
+      }
+    },
+    {
+      "card_id": "RWS-39",
+      "claims": 2,
+      "semantic": {
+        "DIRECT_SUPPORT": 2
+      }
+    },
+    {
+      "card_id": "RWS-40",
+      "claims": 3,
+      "semantic": {
+        "PARTIAL_SUPPORT": 2,
+        "DIRECT_SUPPORT": 1
+      }
+    },
+    {
+      "card_id": "RWS-41",
+      "claims": 2,
+      "semantic": {
+        "DIRECT_SUPPORT": 2
+      }
+    },
+    {
+      "card_id": "RWS-42",
+      "claims": 2,
+      "semantic": {
+        "DIRECT_SUPPORT": 2
+      }
+    },
+    {
+      "card_id": "RWS-43",
+      "claims": 2,
+      "semantic": {
+        "DIRECT_SUPPORT": 2
+      }
+    },
+    {
+      "card_id": "RWS-44",
+      "claims": 2,
+      "semantic": {
+        "DIRECT_SUPPORT": 2
+      }
+    },
+    {
+      "card_id": "RWS-45",
+      "claims": 2,
+      "semantic": {
+        "DIRECT_SUPPORT": 2
+      }
+    },
+    {
+      "card_id": "RWS-46",
+      "claims": 3,
+      "semantic": {
+        "DIRECT_SUPPORT": 2,
+        "INDIRECT_INFERENCE": 1
+      }
+    },
+    {
+      "card_id": "RWS-47",
+      "claims": 3,
+      "semantic": {
+        "DIRECT_SUPPORT": 2,
+        "INDIRECT_INFERENCE": 1
+      }
+    },
+    {
+      "card_id": "RWS-48",
+      "claims": 3,
+      "semantic": {
+        "DIRECT_SUPPORT": 2,
+        "INDIRECT_INFERENCE": 1
+      }
+    },
+    {
+      "card_id": "RWS-49",
+      "claims": 3,
+      "semantic": {
+        "DIRECT_SUPPORT": 2,
+        "INDIRECT_INFERENCE": 1
+      }
+    },
+    {
+      "card_id": "RWS-50",
+      "claims": 2,
+      "semantic": {
+        "DIRECT_SUPPORT": 2
+      }
+    },
+    {
+      "card_id": "RWS-51",
+      "claims": 2,
+      "semantic": {
+        "DIRECT_SUPPORT": 2
+      }
+    },
+    {
+      "card_id": "RWS-52",
+      "claims": 2,
+      "semantic": {
+        "DIRECT_SUPPORT": 2
+      }
+    },
+    {
+      "card_id": "RWS-53",
+      "claims": 2,
+      "semantic": {
+        "DIRECT_SUPPORT": 2
+      }
+    },
+    {
+      "card_id": "RWS-54",
+      "claims": 3,
+      "semantic": {
+        "PARTIAL_SUPPORT": 2,
+        "DIRECT_SUPPORT": 1
+      }
+    },
+    {
+      "card_id": "RWS-55",
+      "claims": 2,
+      "semantic": {
+        "DIRECT_SUPPORT": 2
+      }
+    },
+    {
+      "card_id": "RWS-56",
+      "claims": 2,
+      "semantic": {
+        "DIRECT_SUPPORT": 2
+      }
+    },
+    {
+      "card_id": "RWS-57",
+      "claims": 2,
+      "semantic": {
+        "DIRECT_SUPPORT": 2
+      }
+    },
+    {
+      "card_id": "RWS-58",
+      "claims": 2,
+      "semantic": {
+        "DIRECT_SUPPORT": 2
+      }
+    },
+    {
+      "card_id": "RWS-59",
+      "claims": 2,
+      "semantic": {
+        "DIRECT_SUPPORT": 2
+      }
+    },
+    {
+      "card_id": "RWS-60",
+      "claims": 3,
+      "semantic": {
+        "DIRECT_SUPPORT": 2,
+        "INDIRECT_INFERENCE": 1
+      }
+    },
+    {
+      "card_id": "RWS-61",
+      "claims": 3,
+      "semantic": {
+        "DIRECT_SUPPORT": 2,
+        "INDIRECT_INFERENCE": 1
+      }
+    },
+    {
+      "card_id": "RWS-62",
+      "claims": 3,
+      "semantic": {
+        "DIRECT_SUPPORT": 2,
+        "INDIRECT_INFERENCE": 1
+      }
+    },
+    {
+      "card_id": "RWS-63",
+      "claims": 3,
+      "semantic": {
+        "DIRECT_SUPPORT": 2,
+        "INDIRECT_INFERENCE": 1
+      }
+    },
+    {
+      "card_id": "RWS-64",
+      "claims": 2,
+      "semantic": {
+        "DIRECT_SUPPORT": 2
+      }
+    },
+    {
+      "card_id": "RWS-65",
+      "claims": 2,
+      "semantic": {
+        "DIRECT_SUPPORT": 2
+      }
+    },
+    {
+      "card_id": "RWS-66",
+      "claims": 2,
+      "semantic": {
+        "DIRECT_SUPPORT": 2
+      }
+    },
+    {
+      "card_id": "RWS-67",
+      "claims": 2,
+      "semantic": {
+        "DIRECT_SUPPORT": 2
+      }
+    },
+    {
+      "card_id": "RWS-68",
+      "claims": 2,
+      "semantic": {
+        "DIRECT_SUPPORT": 2
+      }
+    },
+    {
+      "card_id": "RWS-69",
+      "claims": 2,
+      "semantic": {
+        "DIRECT_SUPPORT": 2
+      }
+    },
+    {
+      "card_id": "RWS-70",
+      "claims": 2,
+      "semantic": {
+        "DIRECT_SUPPORT": 2
+      }
+    },
+    {
+      "card_id": "RWS-71",
+      "claims": 2,
+      "semantic": {
+        "DIRECT_SUPPORT": 2
+      }
+    },
+    {
+      "card_id": "RWS-72",
+      "claims": 2,
+      "semantic": {
+        "DIRECT_SUPPORT": 2
+      }
+    },
+    {
+      "card_id": "RWS-73",
+      "claims": 2,
+      "semantic": {
+        "DIRECT_SUPPORT": 2
+      }
+    },
+    {
+      "card_id": "RWS-74",
+      "claims": 3,
+      "semantic": {
+        "DIRECT_SUPPORT": 2,
+        "INDIRECT_INFERENCE": 1
+      }
+    },
+    {
+      "card_id": "RWS-75",
+      "claims": 3,
+      "semantic": {
+        "DIRECT_SUPPORT": 2,
+        "INDIRECT_INFERENCE": 1
+      }
+    },
+    {
+      "card_id": "RWS-76",
+      "claims": 3,
+      "semantic": {
+        "DIRECT_SUPPORT": 2,
+        "INDIRECT_INFERENCE": 1
+      }
+    },
+    {
+      "card_id": "RWS-77",
+      "claims": 3,
+      "semantic": {
+        "DIRECT_SUPPORT": 2,
+        "INDIRECT_INFERENCE": 1
+      }
+    }
+  ]
+}

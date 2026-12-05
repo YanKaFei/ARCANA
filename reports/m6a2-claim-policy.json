@@ -1,0 +1,24 @@
+{
+  "traditional": {
+    "status": 503,
+    "body": {
+      "status": "MODEL_BLOCKED",
+      "message": "cloud calls are disabled; set M4_ALLOW_CLOUD=1 explicitly"
+    }
+  },
+  "sourceStudy": {
+    "status": 503,
+    "body": {
+      "status": "MODEL_BLOCKED",
+      "message": "cloud calls are disabled; set M4_ALLOW_CLOUD=1 explicitly"
+    }
+  },
+  "forged": {
+    "status": 403,
+    "body": {
+      "status": "UNKNOWN_CLAIM",
+      "message": "claim evidence policy blocked"
+    }
+  },
+  "real_calls": 0
+}

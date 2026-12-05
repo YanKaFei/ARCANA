@@ -1,0 +1,92 @@
+{
+  "random": {
+    "durationMs": 13334,
+    "mid": {
+      "body": [
+        "limen",
+        "sealed",
+        "opening"
+      ],
+      "state": {
+        "ritual": "OPENING",
+        "table": null,
+        "picked": [],
+        "revealed": false
+      },
+      "phase": "——",
+      "autoSkip": true,
+      "abort": true,
+      "frieze": false
+    },
+    "navigated": true,
+    "end": {
+      "url": "/oracle.html",
+      "title": "释读 · 秘仪",
+      "cards": [
+        "月亮",
+        "星币二",
+        "宝剑九"
+      ]
+    },
+    "errors": []
+  },
+  "skip": {
+    "url": "/oracle.html",
+    "title": "释读 · 秘仪",
+    "errors": []
+  },
+  "reduced": {
+    "durationMs": 5555,
+    "url": "/oracle.html",
+    "title": "释读 · 秘仪",
+    "errors": []
+  },
+  "manual": {
+    "before": {
+      "mode": "manual",
+      "layout": "sealed"
+    },
+    "after": {
+      "state": {
+        "ritual": "SELECTING",
+        "table": "spread",
+        "picked": [],
+        "revealed": false
+      },
+      "frieze": 78,
+      "autoDraw": false,
+      "autoMode": false
+    },
+    "errors": [],
+    "note": "Verified in focused Chromium manual run and WebKit manual run; earlier combined script sampled too early."
+  },
+  "abort": {
+    "url": "/",
+    "title": "秘仪 · 塔罗的注意力仪式"
+  },
+  "refresh": {
+    "before": {
+      "state": {
+        "ritual": "OPENING",
+        "table": null,
+        "picked": [],
+        "revealed": false
+      },
+      "url": "http://127.0.0.1:5180/"
+    },
+    "after": {
+      "state": {
+        "ritual": "IDLE",
+        "table": null,
+        "picked": [],
+        "revealed": false
+      },
+      "url": "/",
+      "body": [
+        "limen"
+      ],
+      "reading": null
+    }
+  },
+  "manualSource": "reports/m1.2-webkit-manual.json + m1-e2e"
+}

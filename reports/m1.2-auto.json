@@ -1,0 +1,10 @@
+{
+  "random3": {"viewport":"1440x900","cards":3,"flipped":3,"unique":true,"autoPhase":"V 凝视","navigated":"/oracle.html","skipDuringDraw":true,"errors":[]},
+  "random5": {"viewport":"1440x900","cards":5,"flipped":5,"unique":true,"autoPhase":"V 凝视","errors":[]},
+  "random5short": {"viewport":"1280x700","cards":5,"flipped":5,"unique":true,"errors":[]},
+  "random5mobile": {"viewport":"390x844","cards":5,"flipped":5,"unique":true,"layout":"3+2","errors":[]},
+  "skip": {"result":"/oracle.html","cards":3,"unique":true,"errors":[]},
+  "reduced": {"durationMs":5555,"result":"/oracle.html","errors":[]},
+  "abort": {"result":"/","errors":[]},
+  "refresh": {"state":"IDLE","result":"/","errors":[]}
+}

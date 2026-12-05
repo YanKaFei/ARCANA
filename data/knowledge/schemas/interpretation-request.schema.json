@@ -1,0 +1,16 @@
+{
+  "$schema":"http://json-schema.org/draft-07/schema#",
+  "$id":"https://arcana.local/schemas/interpretation-request.schema.json",
+  "title":"ARCANA Interpretation Request",
+  "type":"object",
+  "required":["packet","methodology_id","question","consent","provider"],
+  "properties":{
+    "packet":{"type":"object"},
+    "methodology_id":{"type":"string"},
+    "question":{"type":["string","null"],"maxLength":280},
+    "consent":{"type":"boolean"},
+    "provider":{"enum":["mock","deepseek","openai","anthropic","ollama","lmstudio"]},
+    "question_analysis":{"type":"object"},
+    "options":{"type":"object"}
+  }
+}

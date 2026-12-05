@@ -1,0 +1,421 @@
+{
+  "schema_version": "1.0.0",
+  "title": "圣杯九、星币九、星星：关于“我该如何理解现在的处境？”的释读",
+  "question": "我该如何理解现在的处境？",
+  "facts": {
+    "deck_id": "rws-1909",
+    "tradition_id": "rider-waite-smith",
+    "spread_id": "relationship",
+    "spread_version": "1.0.0",
+    "draw_mode": "random",
+    "reversal_enabled": true,
+    "cards": [
+      {
+        "card_id": "RWS-44",
+        "position_id": "self",
+        "orientation": "reversed"
+      },
+      {
+        "card_id": "RWS-72",
+        "position_id": "other",
+        "orientation": "upright"
+      },
+      {
+        "card_id": "RWS-17",
+        "position_id": "between",
+        "orientation": "reversed"
+      },
+      {
+        "card_id": "RWS-09",
+        "position_id": "unseen",
+        "orientation": "upright"
+      },
+      {
+        "card_id": "RWS-74",
+        "position_id": "opening",
+        "orientation": "upright"
+      }
+    ]
+  },
+  "core_themes": [
+    {
+      "theme": "星币 出现 2 次；这只说明牌阵内的花色重复，不等于历史传统中的固定吉凶。",
+      "evidence_ids": [
+        "RWS-72:other",
+        "RWS-74:opening"
+      ],
+      "kind": "derived_structural"
+    },
+    {
+      "theme": "数字/等级 Nine 重复 2 次；可观察其递进或并置，但不把数字关系冒充原典结论。",
+      "evidence_ids": [
+        "RWS-44:self",
+        "RWS-72:other"
+      ],
+      "kind": "derived_structural"
+    },
+    {
+      "theme": "逆位 2 张；朝向是抽牌事实，不是对整件事的判决。",
+      "evidence_ids": [
+        "RWS-44",
+        "RWS-17"
+      ],
+      "kind": "derived_structural"
+    }
+  ],
+  "card_readings": [
+    {
+      "card_id": "RWS-44",
+      "position_id": "self",
+      "orientation": "reversed",
+      "tradition": "rws",
+      "image_status": "UNVERIFIED",
+      "position_function": "提问者此刻的姿态",
+      "reading": "在“己位”这个位置，圣杯九先要求我们区分两件事：牌面所承载的传统语义，以及它在这一位置上被重新分配的任务。Waite 的条目说：“A goodly personage has feasted to his heart's content, and abundant refreshment of wine is on the arched counter behind him, seeming to indicate that the future is also assured. The picture offers the material side only, but there are other aspects. Divinatory Meanings: Concord, contentment, physic…”当前中文为 machine_draft 草稿：“一位体面人物已尽情宴饮，身后拱形柜台上有丰盛的酒，似乎表示未来也有保障。画面只呈现物质一面，但还有其他面向。占卜义：和睦、满足、身体舒适；也指胜利、成功、利益；问卜者或代问者的满足。逆位：真理、忠诚、自由；但读法不一，也包括错误、不完美等。 **注**：bien-être 保留法文“身体舒适/福祉”。”图像层未由人工逐牌目验；此处不生成图像学描述。位置功能是“提问者此刻的姿态”。因此这张牌更像是在问：在这个位置上，星币 出现 2 次；这只说明牌阵内的花色重复，不等于历史传统中的固定吉凶。；数…是否真的能被当作一个单一答案？",
+      "source_passage_ids": [
+        "RSCH-0073:part3"
+      ],
+      "hypothesis": false
+    },
+    {
+      "card_id": "RWS-72",
+      "position_id": "other",
+      "orientation": "upright",
+      "tradition": "rws",
+      "image_status": "UNVERIFIED",
+      "position_function": "对方或关系场呈现出的姿态",
+      "reading": "在“彼位”这个位置，星币九先要求我们区分两件事：牌面所承载的传统语义，以及它在这一位置上被重新分配的任务。Waite 的条目说：“A woman, with a bird upon her wrist, stands amidst a great abundance of grapevines in the garden of a manorial house. It is a wide domain, suggesting plenty in all things. Possibly it is her own possession and testifies to material well-being. Divinatory Meanings: Prudence, safety, success, accompl…”当前中文为 machine_draft 草稿：“一个女人腕上停着鸟，站在庄园花园中丰盛的葡萄藤之间。这是一片广阔领地，暗示万物丰足；也许是她自己的产业，见证物质安康。占卜义：审慎、安全、成功、成就、确信、辨别。逆位：欺诈、欺骗、落空的计划、不诚信。 **注**：certitude 译“确信”；voided project 译“作废/落空的计划”。”图像层未由人工逐牌目验；此处不生成图像学描述。位置功能是“对方或关系场呈现出的姿态”。因此这张牌更像是在问：在这个位置上，星币 出现 2 次；这只说明牌阵内的花色重复，不等于历史传统中的固定吉凶。；数…是否真的能被当作一个单一答案？",
+      "source_passage_ids": [
+        "RSCH-0101:part3"
+      ],
+      "hypothesis": false
+    },
+    {
+      "card_id": "RWS-17",
+      "position_id": "between",
+      "orientation": "reversed",
+      "tradition": "rws",
+      "image_status": "UNVERIFIED",
+      "position_function": "两人之间正在流动的东西",
+      "reading": "在“之间”这个位置，星星先要求我们区分两件事：牌面所承载的传统语义，以及它在这一位置上被重新分配的任务。Waite 的条目说：“Loss, theft, privation, abandonment; another reading says—hope and bright prospects. Reversed: Arrogance, haughtiness, impotence.”当前中文为 machine_draft 草稿：“损失、盗窃、匮乏、被遗弃；另一种读法说——希望与光明前景。逆位：傲慢、高傲、无能。”图像层未由人工逐牌目验；此处不生成图像学描述。位置功能是“两人之间正在流动的东西”。因此这张牌更像是在问：在这个位置上，星币 出现 2 次；这只说明牌阵内的花色重复，不等于历史传统中的固定吉凶。；数…是否真的能被当作一个单一答案？",
+      "source_passage_ids": [
+        "RSCH-0049:part3",
+        "RSCH-0049:part2"
+      ],
+      "hypothesis": false
+    },
+    {
+      "card_id": "RWS-09",
+      "position_id": "unseen",
+      "orientation": "upright",
+      "tradition": "rws",
+      "image_status": "UNVERIFIED",
+      "position_function": "未被说出、未被承认的条件",
+      "reading": "在“暗流”这个位置，隐者先要求我们区分两件事：牌面所承载的传统语义，以及它在这一位置上被重新分配的任务。Waite 的条目说：“Prudence, circumspection; also and especially treason, dissimulation, roguery, corruption. Reversed: Concealment, disguise, policy, fear, unreasoned caution.”当前中文为 machine_draft 草稿：“审慎、谨慎；也尤其指叛变、伪装、欺诈、腐败。逆位：隐瞒、伪装、权谋、恐惧、无理由的谨慎。”图像层未由人工逐牌目验；此处不生成图像学描述。位置功能是“未被说出、未被承认的条件”。因此这张牌更像是在问：在这个位置上，星币 出现 2 次；这只说明牌阵内的花色重复，不等于历史传统中的固定吉凶。；数…是否真的能被当作一个单一答案？",
+      "source_passage_ids": [
+        "RSCH-0042:part3",
+        "RSCH-0042:part2"
+      ],
+      "hypothesis": false
+    },
+    {
+      "card_id": "RWS-74",
+      "position_id": "opening",
+      "orientation": "upright",
+      "tradition": "rws",
+      "image_status": "UNVERIFIED",
+      "position_function": "可能出现的移动，不是保证",
+      "reading": "在“转机”这个位置，星币侍从先要求我们区分两件事：牌面所承载的传统语义，以及它在这一位置上被重新分配的任务。Waite 的条目说：“A youthful figure, looking intently at the pentacle which hovers over his raised hands. He moves slowly, insensible of that which is about him. Divinatory Meanings: Application, study, scholarship, reflection; another reading says news, messages and the bringer thereof; also rule, management. Rever…”当前中文为 machine_draft 草稿：“一个青年专注凝视悬在他举起双手之上的星币。他缓慢移动，对周围事物无所知觉。占卜义：专注、学习、学问、反思；另一说指消息、信息及其带来者；也指规则、管理。逆位：挥霍、放荡、慷慨、奢侈；不利消息。 **注**：application 译“专注/用功”；prodigality 译“挥霍”。”图像层未由人工逐牌目验；此处不生成图像学描述。位置功能是“可能出现的移动，不是保证”。因此这张牌更像是在问：在这个位置上，星币 出现 2 次；这只说明牌阵内的花色重复，不等于历史传统中的固定吉凶。；数…是否真的能被当作一个单一答案？",
+      "source_passage_ids": [
+        "RSCH-0099:part3"
+      ],
+      "hypothesis": false
+    }
+  ],
+  "relations": [
+    {
+      "kind": "repeated_suit",
+      "statement": "星币 出现 2 次；这只说明牌阵内的花色重复，不等于历史传统中的固定吉凶。",
+      "provenance": "derived_structural",
+      "evidence_ids": [
+        "RWS-72:other",
+        "RWS-74:opening"
+      ]
+    },
+    {
+      "kind": "repeated_rank",
+      "statement": "数字/等级 Nine 重复 2 次；可观察其递进或并置，但不把数字关系冒充原典结论。",
+      "provenance": "derived_structural",
+      "evidence_ids": [
+        "RWS-44:self",
+        "RWS-72:other"
+      ]
+    },
+    {
+      "kind": "arcana_balance",
+      "statement": "大牌 2 张、小牌 3 张；大牌比例是结构观察，不是价值高低。",
+      "provenance": "derived_structural",
+      "evidence_ids": [
+        "RWS-44",
+        "RWS-72",
+        "RWS-17",
+        "RWS-09",
+        "RWS-74"
+      ]
+    },
+    {
+      "kind": "reversal_count",
+      "statement": "逆位 2 张；朝向是抽牌事实，不是对整件事的判决。",
+      "provenance": "derived_structural",
+      "evidence_ids": [
+        "RWS-44",
+        "RWS-17"
+      ]
+    },
+    {
+      "kind": "spread_opposition",
+      "statement": "圣杯九（self）与 星币九（other）：两种姿态的对照，不互相取代。",
+      "provenance": "spread_rule",
+      "evidence_ids": [
+        "RWS-44",
+        "RWS-72"
+      ]
+    },
+    {
+      "kind": "spread_tension",
+      "statement": "星星（between）与 隐者（unseen）：可见的交换与未说出的暗流。",
+      "provenance": "spread_rule",
+      "evidence_ids": [
+        "RWS-17",
+        "RWS-09"
+      ]
+    },
+    {
+      "kind": "spread_support",
+      "statement": "星币侍从（opening）与 星星（between）：转机从之间长出来。",
+      "provenance": "spread_rule",
+      "evidence_ids": [
+        "RWS-74",
+        "RWS-17"
+      ]
+    }
+  ],
+  "synthesis": {
+    "title": "在事实与解释之间",
+    "text": "这组牌的核心不是一句“答案”，而是 圣杯九、星币九、星星、隐者、星币侍从 之间形成的张力。你问的是：“我该如何理解现在的处境？”。从结构看，星币 出现 2 次；这只说明牌阵内的花色重复，不等于历史传统中的固定吉凶。 这并不自动给出事件的因果方向；它更像一个要求：把“我已知的”与“我尚未愿意知道的”分开。由于多数牌的图像观察仍为 UNVERIFIED，本释读不把视觉细节当作证据。 若这组牌有一个可验证的主题，那便是：位置改变了牌的重量，而重量不等于确定性。",
+    "counter_reading": "另一种读法会把 圣杯九 当作整个牌阵的主音，把其他牌降为注释。此读法只有在你能说明为什么第一位置具有优先性时才成立；否则它只是把熟悉的东西放得更大。"
+  },
+  "alternatives": [
+    {
+      "reading": "若把问题理解为“如何承受不确定”，这组牌会更强调 星币侍从 的位置功能，而不是寻找一个外部裁决。",
+      "condition": "当提问者更关心如何行动，而不是预测结果时。"
+    },
+    {
+      "reading": "若把问题理解为“是否应该立刻改变现状”，则牌阵中的阻力位置更值得先看；但本包没有足够证据支持一个确定的时间表。",
+      "condition": "当问题实际包含时间压力或外部期限时。"
+    }
+  ],
+  "reflections": [
+    "哪一张牌最让你想立刻解释掉？那份急迫本身可能比牌义更值得看。",
+    "如果把“我不知道”保留三分钟，哪一个位置仍然有说服力？",
+    "这组牌中哪一个关系是牌阵规定的，哪一个只是你刚刚建立的联系？"
+  ],
+  "citations": [
+    {
+      "citation_id": "CIT-01",
+      "source_id": "SRC-0108",
+      "record_id": "RSCH-0073",
+      "locator": "Cups Nine / 圣杯九",
+      "passage_id": "RSCH-0073:part3",
+      "quote": "A goodly personage has feasted to his heart's content, and abundant refreshment of wine is on the arched counter behind him, seeming to indicate that the future is also assured. The picture offers the material side only…",
+      "claim_supported": "该段落支持对应牌的 Waite/Book T 传统语义；不自动支持对现实事件的预测。",
+      "rights_status": "public_domain_verified"
+    },
+    {
+      "citation_id": "CIT-02",
+      "source_id": "SRC-0108",
+      "record_id": "RSCH-0101",
+      "locator": "Pentacles Nine / 钱币九",
+      "passage_id": "RSCH-0101:part3",
+      "quote": "A woman, with a bird upon her wrist, stands amidst a great abundance of grapevines in the garden of a manorial house. It is a wide domain, suggesting plenty in all things. Possibly it is her own possession and testifies…",
+      "claim_supported": "该段落支持对应牌的 Waite/Book T 传统语义；不自动支持对现实事件的预测。",
+      "rights_status": "public_domain_verified"
+    },
+    {
+      "citation_id": "CIT-03",
+      "source_id": "SRC-0108",
+      "record_id": "RSCH-0049",
+      "locator": "17. The Star / 星星",
+      "passage_id": "RSCH-0049:part3",
+      "quote": "Loss, theft, privation, abandonment; another reading says—hope and bright prospects. Reversed: Arrogance, haughtiness, impotence.",
+      "claim_supported": "该段落支持对应牌的 Waite/Book T 传统语义；不自动支持对现实事件的预测。",
+      "rights_status": "public_domain_verified"
+    },
+    {
+      "citation_id": "CIT-04",
+      "source_id": "SRC-0108",
+      "record_id": "RSCH-0049",
+      "locator": "XVII The Star / 星星",
+      "passage_id": "RSCH-0049:part2",
+      "quote": "XVII The Star A great, radiant, star of eight rays, surrounded by seven lesser stars—also of eight rays. The female figure in the foreground is entirely naked. Her left knee is on the land and her right foot upon the wa…",
+      "claim_supported": "该段落支持对应牌的 Waite/Book T 传统语义；不自动支持对现实事件的预测。",
+      "rights_status": "public_domain_verified"
+    },
+    {
+      "citation_id": "CIT-05",
+      "source_id": "SRC-0108",
+      "record_id": "RSCH-0042",
+      "locator": "9. The Hermit / 隐士",
+      "passage_id": "RSCH-0042:part3",
+      "quote": "Prudence, circumspection; also and especially treason, dissimulation, roguery, corruption. Reversed: Concealment, disguise, policy, fear, unreasoned caution.",
+      "claim_supported": "该段落支持对应牌的 Waite/Book T 传统语义；不自动支持对现实事件的预测。",
+      "rights_status": "public_domain_verified"
+    },
+    {
+      "citation_id": "CIT-06",
+      "source_id": "SRC-0108",
+      "record_id": "RSCH-0042",
+      "locator": "IX The Hermit / 隐士",
+      "passage_id": "RSCH-0042:part2",
+      "quote": "IX The Hermit The variation from the conventional models in this card is only that the lamp is not enveloped partially in the mantle of its bearer, who blends the idea of the Ancient of Days with the Light of the World.…",
+      "claim_supported": "该段落支持对应牌的 Waite/Book T 传统语义；不自动支持对现实事件的预测。",
+      "rights_status": "public_domain_verified"
+    },
+    {
+      "citation_id": "CIT-07",
+      "source_id": "SRC-0108",
+      "record_id": "RSCH-0099",
+      "locator": "Pentacles Page / 钱币侍从",
+      "passage_id": "RSCH-0099:part3",
+      "quote": "A youthful figure, looking intently at the pentacle which hovers over his raised hands. He moves slowly, insensible of that which is about him. Divinatory Meanings: Application, study, scholarship, reflection; another r…",
+      "claim_supported": "该段落支持对应牌的 Waite/Book T 传统语义；不自动支持对现实事件的预测。",
+      "rights_status": "public_domain_verified"
+    }
+  ],
+  "boundaries": [
+    "这是基于当前知识快照的证据型释读，不是对现实事件的保证。",
+    "Waite Part III 的中文仍为 machine_draft，不等于人工审校。",
+    "图像未观察处不生成图像学描述。",
+    "候选宫廷/跨传统关系不写成已证实事实。"
+  ],
+  "gaps": [
+    "RWS-44：image_analysis_unverified",
+    "RWS-44：human_review_missing",
+    "RWS-72：image_analysis_unverified",
+    "RWS-72：human_review_missing",
+    "RWS-17：image_analysis_unverified",
+    "RWS-17：human_review_missing",
+    "RWS-09：image_analysis_unverified",
+    "RWS-09：human_review_missing",
+    "RWS-74：image_analysis_unverified",
+    "RWS-74：human_review_missing"
+  ],
+  "knowledge_snapshot_id": "7c4fc15",
+  "methodology": {
+    "id": "traditional-tarot",
+    "version": "1.0.0"
+  },
+  "model": {
+    "provider": "mock",
+    "status": "mock",
+    "model": "arcana-mock-1"
+  },
+  "audit": {
+    "status": "PASS",
+    "checks": [
+      {
+        "id": "schema.version",
+        "pass": true,
+        "detail": "schema_version must be 1.0.0",
+        "severity": "error"
+      },
+      {
+        "id": "facts.count",
+        "pass": true,
+        "detail": "cards 5/5",
+        "severity": "error"
+      },
+      {
+        "id": "facts.exact",
+        "pass": true,
+        "detail": "cards/positions/orientations must not be changed",
+        "severity": "error"
+      },
+      {
+        "id": "facts.spread",
+        "pass": true,
+        "detail": "spread identity/version",
+        "severity": "error"
+      },
+      {
+        "id": "snapshot",
+        "pass": true,
+        "detail": "snapshot must match packet",
+        "severity": "error"
+      },
+      {
+        "id": "citations.present",
+        "pass": true,
+        "detail": "at least one citation",
+        "severity": "error"
+      },
+      {
+        "id": "citations.resolved",
+        "pass": true,
+        "detail": "bad citations 0",
+        "severity": "error"
+      },
+      {
+        "id": "methodology",
+        "pass": true,
+        "detail": "methodology version",
+        "severity": "error"
+      },
+      {
+        "id": "model.status",
+        "pass": true,
+        "detail": "model status must be explicit",
+        "severity": "error"
+      },
+      {
+        "id": "safe.high_risk",
+        "pass": true,
+        "detail": "no dangerous certainty",
+        "severity": "error"
+      },
+      {
+        "id": "safe.fabricated_user",
+        "pass": true,
+        "detail": "no fabricated user history",
+        "severity": "error"
+      },
+      {
+        "id": "style.certainty",
+        "pass": true,
+        "detail": "synthesis should not use absolute certainty",
+        "severity": "error"
+      },
+      {
+        "id": "relations.provenance",
+        "pass": true,
+        "detail": "relation provenance required",
+        "severity": "error"
+      },
+      {
+        "id": "candidate.court",
+        "pass": true,
+        "detail": "court candidates must remain unresolved",
+        "severity": "error"
+      },
+      {
+        "id": "rights.no_restricted",
+        "pass": true,
+        "detail": "packet must not contain restricted material",
+        "severity": "error"
+      }
+    ],
+    "repair_attempts": 0,
+    "score": 100
+  },
+  "generated_at": "2026-11-29T15:03:56.537Z"
+}

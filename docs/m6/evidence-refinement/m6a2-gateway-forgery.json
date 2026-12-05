@@ -1,0 +1,45 @@
+{
+  "legit": {
+    "status": 403,
+    "body": {
+      "status": "EVIDENCE_GATE",
+      "message": "evidence gate: one or more cards are below QUOTE_VERIFIED"
+    }
+  },
+  "forgedRights": {
+    "status": 403,
+    "body": {
+      "status": "EVIDENCE_VERIFICATION_FAILED",
+      "message": "server evidence verification failed"
+    }
+  },
+  "forgedRecord": {
+    "status": 403,
+    "body": {
+      "status": "EVIDENCE_VERIFICATION_FAILED",
+      "message": "server evidence verification failed"
+    }
+  },
+  "forgedLevel": {
+    "status": 403,
+    "body": {
+      "status": "EVIDENCE_VERIFICATION_FAILED",
+      "message": "server evidence verification failed"
+    }
+  },
+  "unknownSource": {
+    "status": 403,
+    "body": {
+      "status": "EVIDENCE_VERIFICATION_FAILED",
+      "message": "server evidence verification failed"
+    }
+  },
+  "tamperedQuote": {
+    "status": 403,
+    "body": {
+      "status": "EVIDENCE_VERIFICATION_FAILED",
+      "message": "server evidence verification failed"
+    }
+  },
+  "real_calls": 0
+}

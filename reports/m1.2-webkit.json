@@ -1,0 +1,37 @@
+{
+  "random": {
+    "navigated": true,
+    "title": "释读 · 秘仪",
+    "url": "/oracle.html",
+    "lang": "zh-CN",
+    "font": true,
+    "cards": [
+      "死神",
+      "权杖二",
+      "星币王后"
+    ],
+    "sw": 1280,
+    "iw": 1280,
+    "errors": []
+  },
+  "manual": {
+    "engine": "WebKit",
+    "friezeCards": 78,
+    "state": "SELECTING/spread",
+    "fontLoaded": true,
+    "errors": [],
+    "source": "reports/m1.2-webkit-manual.json"
+  },
+  "reduced": {
+    "navigated": true,
+    "url": "/oracle.html",
+    "errors": []
+  },
+  "reflow": {
+    "sw": 640,
+    "iw": 640,
+    "title": "秘仪 · 塔罗的注意力仪式",
+    "fonts": "loaded",
+    "errors": []
+  }
+}

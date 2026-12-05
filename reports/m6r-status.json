@@ -1,0 +1,15 @@
+{
+  "stage": "M6-R",
+  "status": "RULE_ENGINE_CANDIDATE",
+  "generator": "arcana-rule-reading",
+  "generator_version": "1.0.0",
+  "production_snapshot": "7c4fc15",
+  "model_dependency": "NONE",
+  "model_requests": 0,
+  "reports": 12,
+  "spreads_passed": 14,
+  "cards_covered": 78,
+  "human_uat": "PENDING",
+  "candidate_snapshot_published": false,
+  "defects": {"DEF-001": "paraphrase review; excluded from AI; page shows review notice"}
+}

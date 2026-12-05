@@ -1,0 +1,33 @@
+{
+  "stage": "M6-A3",
+  "status": "PARTIAL",
+  "arcana_commit": "93b6106",
+  "atlas_commit": "1dbf8b8",
+  "production_snapshot": "7c4fc15",
+  "candidate_snapshot": "atlas-1dbf8b8",
+  "candidate_published": false,
+  "p1_misattribution_confirmed": false,
+  "p1_retraction": "M6-A2 RWS-40 Part III MISATTRIBUTED rechecked; actual Part III Cups Five supports a paraphrase, not Part II misattribution. DEF-001 P2 PARAPHRASE_REVIEW.",
+  "claims": 197,
+  "semantic": {
+    "DIRECT_SUPPORT": 170,
+    "PARTIAL_SUPPORT": 11,
+    "INDIRECT_INFERENCE": 16,
+    "CONTRADICTED": 0
+  },
+  "eligibility": {
+    "base_meaning": 92,
+    "traditional_tarot": 102,
+    "source_study": 92,
+    "local_model": 196,
+    "cloud_model": 0,
+    "forbidden": 1
+  },
+  "human_reviewed": 0,
+  "real_ai": "BLOCKED",
+  "real_calls": 0,
+  "human_uat": "PENDING",
+  "m6b1_start_allowed": false,
+  "controlled_local_pilot_possible": true,
+  "reason": "No real provider configured; cloud eligibility 0; Human reviewed 0. A controlled local model pilot may be configured, but formal M6-B1 still needs eligible human-reviewed/semantic-supported evidence."
+}
