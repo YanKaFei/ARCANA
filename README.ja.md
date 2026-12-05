@@ -13,6 +13,12 @@
   </p>
 </div>
 
+<div align="center">
+  <img src="docs/readme/triptych.png" alt="ARCANA の三つの空間：儀礼、読解、手記" width="100%" />
+  <br />
+  <sub>儀礼 · 読解 · 手記 — 三つの空間、一つの机</sub>
+</div>
+
 ---
 
 > ARCANA は予言の機械ではありません。  
@@ -49,6 +55,12 @@ ARCANA は「注意」のためのタロット儀礼です。Rider–Waite–Smi
   <sub>結果ページ · カードが説明に先立ち、説明が結論に先立つ</sub>
 </div>
 
+<div align="center">
+  <img src="docs/readme/cards.png" alt="七十八枚の Rider–Waite–Smith カード" width="100%" />
+  <br />
+  <sub>七十八枚のカード、七十八の答えではない</sub>
+</div>
+
 ## 三つの読解層
 
 | 層 | 内容 |
@@ -59,6 +71,12 @@ ARCANA は「注意」のためのタロット儀礼です。Rider–Waite–Smi
 
 三層はすべて**同じセッション、同じスプレッド、同じ知識スナップショット**から生まれます。  
 レポートは規則エンジンの決定論的な出力であり、モデルの即興でも、人間による加筆でもありません。
+
+<div align="center">
+  <img src="docs/readme/anatomy.png" alt="ARCANA の三層の読解：簡潔、完全、原典" width="100%" />
+  <br />
+  <sub>一回の読解、三つの呼吸</sub>
+</div>
 
 ## 認識上の立場
 

@@ -13,6 +13,12 @@
   </p>
 </div>
 
+<div align="center">
+  <img src="docs/readme/triptych.png" alt="ARCANA 三个空间：仪式、释读、手记" width="100%" />
+  <br />
+  <sub>仪式 · 释读 · 手记 —— 三个空间，一张桌子</sub>
+</div>
+
 ---
 
 > 秘仪不是一台预测机器。  
@@ -49,6 +55,12 @@ ARCANA 是一场关于注意力的塔罗仪式。它把 Rider–Waite–Smith �
   <sub>结果页 · 牌先于解释，解释先于结论</sub>
 </div>
 
+<div align="center">
+  <img src="docs/readme/cards.png" alt="七十八张 Rider–Waite–Smith 卡牌" width="100%" />
+  <br />
+  <sub>七十八张牌，不是七十八个答案</sub>
+</div>
+
 ## 释读的三层
 
 | 层 | 内容 |
@@ -59,6 +71,12 @@ ARCANA 是一场关于注意力的塔罗仪式。它把 Rider–Waite–Smith �
 
 三层来自**同一会话、同一牌阵、同一知识快照**。  
 报告是规则引擎的确定性输出，不是模型即兴生成，也不是人工补写。
+
+<div align="center">
+  <img src="docs/readme/anatomy.png" alt="ARCANA 三层释读结构：简明、完整、原典" width="100%" />
+  <br />
+  <sub>一次阅读，三层呼吸</sub>
+</div>
 
 ## 知识立场
 

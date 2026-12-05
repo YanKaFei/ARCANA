@@ -13,6 +13,12 @@
   </p>
 </div>
 
+<div align="center">
+  <img src="docs/readme/triptych.png" alt="ARCANA three spaces: ritual, reading, archive" width="100%" />
+  <br />
+  <sub>Ritual · Reading · Archive — three spaces, one table</sub>
+</div>
+
 ---
 
 > ARCANA is not a prediction machine.  
@@ -49,6 +55,12 @@ ARCANA is a tarot ritual of attention. It brings the 78 Rider–Waite–Smith ca
   <sub>The reading page · cards before explanation, explanation before conclusion</sub>
 </div>
 
+<div align="center">
+  <img src="docs/readme/cards.png" alt="The seventy-eight Rider–Waite–Smith cards" width="100%" />
+  <br />
+  <sub>Seventy-eight cards, not seventy-eight answers</sub>
+</div>
+
 ## Three Layers of Reading
 
 | Layer | Content |
@@ -59,6 +71,12 @@ ARCANA is a tarot ritual of attention. It brings the 78 Rider–Waite–Smith ca
 
 All three layers come from **the same session, the same spread and the same knowledge snapshot**.  
 The report is a deterministic output of the rule engine — not an improvised model response and not human retouching.
+
+<div align="center">
+  <img src="docs/readme/anatomy.png" alt="ARCANA three reading layers: concise, full, primary sources" width="100%" />
+  <br />
+  <sub>One reading, three breaths</sub>
+</div>
 
 ## Epistemic Position
 

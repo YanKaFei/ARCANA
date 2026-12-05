@@ -13,6 +13,12 @@
   </p>
 </div>
 
+<div align="center">
+  <img src="docs/readme/triptych.png" alt="ARCANA trois espaces : rituel, lecture, archive" width="100%" />
+  <br />
+  <sub>Rituel · Lecture · Archive — trois espaces, une table</sub>
+</div>
+
 ---
 
 > ARCANA n’est pas une machine à prédire.  
@@ -49,6 +55,12 @@ ARCANA est un rituel tarot de l’attention. Les 78 cartes Rider–Waite–Smith
   <sub>La page de lecture · les cartes avant l’explication, l’explication avant la conclusion</sub>
 </div>
 
+<div align="center">
+  <img src="docs/readme/cards.png" alt="Les soixante-dix-huit cartes Rider–Waite–Smith" width="100%" />
+  <br />
+  <sub>Soixante-dix-huit cartes, pas soixante-dix-huit réponses</sub>
+</div>
+
 ## Trois Niveaux de Lecture
 
 | Niveau | Contenu |
@@ -59,6 +71,12 @@ ARCANA est un rituel tarot de l’attention. Les 78 cartes Rider–Waite–Smith
 
 Les trois niveaux proviennent de **la même session, du même tirage et du même instantané de connaissances**.  
 Le rapport est une sortie déterministe du moteur de règles — ni réponse improvisée d’un modèle, ni retouche humaine.
+
+<div align="center">
+  <img src="docs/readme/anatomy.png" alt="ARCANA trois niveaux de lecture : concis, complet, sources" width="100%" />
+  <br />
+  <sub>Une lecture, trois respirations</sub>
+</div>
 
 ## Position Épistémique
 
