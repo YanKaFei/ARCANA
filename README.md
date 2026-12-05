@@ -14,9 +14,21 @@
 </div>
 
 <div align="center">
-  <img src="docs/readme/triptych.png" alt="ARCANA 三个空间：仪式、释读、手记" width="100%" />
+  <img src="docs/readme/space-ritual.png" alt="仪式 · RITUAL" width="100%" />
   <br />
-  <sub>仪式 · 释读 · 手记 —— 三个空间，一张桌子</sub>
+  <sub>仪式 · 星盘与唯一的入口</sub>
+</div>
+
+<div align="center">
+  <img src="docs/readme/space-reading.png" alt="释读 · READING" width="100%" />
+  <br />
+  <sub>释读 · 牌先于解释，解释先于结论</sub>
+</div>
+
+<div align="center">
+  <img src="docs/readme/space-archive.png" alt="手记 · ARCHIVE" width="100%" />
+  <br />
+  <sub>手记 · 让一次阅读留下来</sub>
 </div>
 
 ---
@@ -31,12 +43,6 @@ ARCANA 是一场关于注意力的塔罗仪式。它把 Rider–Waite–Smith �
 
 网站运行时**不调用任何大语言模型，不需要 API Key，不依赖外部模型服务**。神秘感来自构图、材质、文本与仪式，而不是来自“AI 很聪明”的错觉。
 
-<div align="center">
-  <img src="docs/readme/gate.png" alt="ARCANA 首页：星盘与唯一的入口" width="92%" />
-  <br />
-  <sub>首页 · 只有一道门</sub>
-</div>
-
 ## 七个空间
 
 | 空间 | 你能做什么 |
@@ -48,12 +54,6 @@ ARCANA 是一场关于注意力的塔罗仪式。它把 Rider–Waite–Smith �
 | **收藏室** | 收藏牌、释读、来源与个人关系 |
 | **象征星图** | 把你的牌、问题与知识条目放回同一张关系图 |
 | **时间之轮** | 以年度、月相与牌阵为象征性的时间阅读 |
-
-<div align="center">
-  <img src="docs/readme/reading.png" alt="ARCANA 完整释读：牌阵、位置与多维度解释" width="92%" />
-  <br />
-  <sub>结果页 · 牌先于解释，解释先于结论</sub>
-</div>
 
 <div align="center">
   <img src="docs/readme/cards.png" alt="七十八张 Rider–Waite–Smith 卡牌" width="100%" />

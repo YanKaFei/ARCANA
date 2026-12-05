@@ -14,9 +14,21 @@
 </div>
 
 <div align="center">
-  <img src="docs/readme/triptych.png" alt="ARCANA trois espaces : rituel, lecture, archive" width="100%" />
+  <img src="docs/readme/space-ritual.png" alt="Rituel · RITUAL" width="100%" />
   <br />
-  <sub>Rituel · Lecture · Archive — trois espaces, une table</sub>
+  <sub>Rituel · L’astrolabe et l’unique entrée</sub>
+</div>
+
+<div align="center">
+  <img src="docs/readme/space-reading.png" alt="Lecture · READING" width="100%" />
+  <br />
+  <sub>Lecture · Les cartes avant l’explication, l’explication avant la conclusion</sub>
+</div>
+
+<div align="center">
+  <img src="docs/readme/space-archive.png" alt="Archive · ARCHIVE" width="100%" />
+  <br />
+  <sub>Archive · Laisser une lecture demeurer</sub>
 </div>
 
 ---
@@ -31,12 +43,6 @@ ARCANA est un rituel tarot de l’attention. Les 78 cartes Rider–Waite–Smith
 
 **Aucun grand modèle de langage n’est appelé à l’exécution. Aucune clé API n’est requise. Aucun service de modèle externe n’intervient.** Le mystère vient de la composition, de la matière, de la langue et du rituel — non de l’illusion que « l’IA serait intelligente ».
 
-<div align="center">
-  <img src="docs/readme/gate.png" alt="Accueil ARCANA : l’astrolabe et l’unique entrée" width="92%" />
-  <br />
-  <sub>La page d’accueil · un seul seuil</sub>
-</div>
-
 ## Sept Espaces
 
 | Espace | Ce que vous pouvez faire |
@@ -48,12 +54,6 @@ ARCANA est un rituel tarot de l’attention. Les 78 cartes Rider–Waite–Smith
 | **Collection** | Garder cartes, lectures, sources et relations personnelles |
 | **Constellation** | Réunir cartes, questions et notices de savoir dans une même carte relationnelle |
 | **Roue du Temps** | Des lectures symboliques du temps par l’année, les phases lunaires et les tirages |
-
-<div align="center">
-  <img src="docs/readme/reading.png" alt="Lecture complète ARCANA : tirage, positions et interprétation multidimensionnelle" width="92%" />
-  <br />
-  <sub>La page de lecture · les cartes avant l’explication, l’explication avant la conclusion</sub>
-</div>
 
 <div align="center">
   <img src="docs/readme/cards.png" alt="Les soixante-dix-huit cartes Rider–Waite–Smith" width="100%" />

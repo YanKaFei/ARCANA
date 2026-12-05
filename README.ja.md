@@ -14,9 +14,21 @@
 </div>
 
 <div align="center">
-  <img src="docs/readme/triptych.png" alt="ARCANA の三つの空間：儀礼、読解、手記" width="100%" />
+  <img src="docs/readme/space-ritual.png" alt="儀礼 · RITUAL" width="100%" />
   <br />
-  <sub>儀礼 · 読解 · 手記 — 三つの空間、一つの机</sub>
+  <sub>儀礼 · 星盤と唯一の入口</sub>
+</div>
+
+<div align="center">
+  <img src="docs/readme/space-reading.png" alt="読解 · READING" width="100%" />
+  <br />
+  <sub>読解 · カードが説明に先立ち、説明が結論に先立つ</sub>
+</div>
+
+<div align="center">
+  <img src="docs/readme/space-archive.png" alt="手記 · ARCHIVE" width="100%" />
+  <br />
+  <sub>手記 · 一回の読解を残す</sub>
 </div>
 
 ---
@@ -31,12 +43,6 @@ ARCANA は「注意」のためのタロット儀礼です。Rider–Waite–Smi
 
 **実行時に大規模言語モデルを呼び出しません。API キーも外部モデルサービスも不要です。** 神秘性は、構図・素材・言葉・儀礼から生まれるものであり、「AI は賢い」という錯覚から生まれるものではありません。
 
-<div align="center">
-  <img src="docs/readme/gate.png" alt="ARCANA の入口：アストロラーベと唯一の扉" width="92%" />
-  <br />
-  <sub>ホーム · 扉はひとつだけ</sub>
-</div>
-
 ## 七つの空間
 
 | 空間 | できること |
@@ -48,12 +54,6 @@ ARCANA は「注意」のためのタロット儀礼です。Rider–Waite–Smi
 | **コレクション** | カード、読解、出典、個人的な関係を収める |
 | **象徴星図** | カード、問い、知識の記録を一つの関係図に置く |
 | **時の輪** | 一年、月相、スプレッドを通した象徴的な時間の読解 |
-
-<div align="center">
-  <img src="docs/readme/reading.png" alt="ARCANA の完全な読解：スプレッド、位置、多次元の解釈" width="92%" />
-  <br />
-  <sub>結果ページ · カードが説明に先立ち、説明が結論に先立つ</sub>
-</div>
 
 <div align="center">
   <img src="docs/readme/cards.png" alt="七十八枚の Rider–Waite–Smith カード" width="100%" />

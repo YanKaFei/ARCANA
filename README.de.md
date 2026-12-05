@@ -14,9 +14,21 @@
 </div>
 
 <div align="center">
-  <img src="docs/readme/triptych.png" alt="ARCANA drei Räume: Ritual, Lesung, Archiv" width="100%" />
+  <img src="docs/readme/space-ritual.png" alt="Ritual · RITUAL" width="100%" />
   <br />
-  <sub>Ritual · Lesung · Archiv — drei Räume, ein Tisch</sub>
+  <sub>Ritual · Astrolabium und der einzige Eingang</sub>
+</div>
+
+<div align="center">
+  <img src="docs/readme/space-reading.png" alt="Lesung · READING" width="100%" />
+  <br />
+  <sub>Lesung · Karten vor der Deutung, Deutung vor dem Schluss</sub>
+</div>
+
+<div align="center">
+  <img src="docs/readme/space-archive.png" alt="Archiv · ARCHIVE" width="100%" />
+  <br />
+  <sub>Archiv · Eine Lesung bewahren</sub>
 </div>
 
 ---
@@ -31,12 +43,6 @@ ARCANA ist ein Tarot-Ritual der Aufmerksamkeit. Die 78 Karten des Rider–Waite�
 
 **Zur Laufzeit wird kein großes Sprachmodell aufgerufen. Es gibt keinen API-Schlüssel und keinen externen Modelldienst.** Das Geheimnisvolle entsteht aus Komposition, Material, Sprache und Ritual — nicht aus der Illusion, „die KI sei klug“.
 
-<div align="center">
-  <img src="docs/readme/gate.png" alt="ARCANA Startseite: Astrolabium und der einzige Eingang" width="92%" />
-  <br />
-  <sub>Die Startseite · nur eine Schwelle</sub>
-</div>
-
 ## Sieben Räume
 
 | Raum | Was du tun kannst |
@@ -48,12 +54,6 @@ ARCANA ist ein Tarot-Ritual der Aufmerksamkeit. Die 78 Karten des Rider–Waite�
 | **Sammlung** | Karten, Lesungen, Quellen und persönliche Beziehungen sammeln |
 | **Konstellation** | Karten, Fragen und Wissenseinträge in einer Beziehungskarte zusammenführen |
 | **Rad der Zeit** | Symbolische Zeitlesungen durch Jahr, Mondphasen und Legesysteme |
-
-<div align="center">
-  <img src="docs/readme/reading.png" alt="ARCANA vollständige Lesung: Legung, Positionen und mehrdimensionale Deutung" width="92%" />
-  <br />
-  <sub>Die Leseseite · Karten vor der Deutung, Deutung vor dem Schluss</sub>
-</div>
 
 <div align="center">
   <img src="docs/readme/cards.png" alt="Die achtundsiebzig Rider–Waite–Smith-Karten" width="100%" />

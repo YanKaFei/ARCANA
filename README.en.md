@@ -14,9 +14,21 @@
 </div>
 
 <div align="center">
-  <img src="docs/readme/triptych.png" alt="ARCANA three spaces: ritual, reading, archive" width="100%" />
+  <img src="docs/readme/space-ritual.png" alt="Ritual · RITUAL" width="100%" />
   <br />
-  <sub>Ritual · Reading · Archive — three spaces, one table</sub>
+  <sub>Ritual · The astrolabe and the single entrance</sub>
+</div>
+
+<div align="center">
+  <img src="docs/readme/space-reading.png" alt="Reading · READING" width="100%" />
+  <br />
+  <sub>Reading · Cards before explanation, explanation before conclusion</sub>
+</div>
+
+<div align="center">
+  <img src="docs/readme/space-archive.png" alt="Archive · ARCHIVE" width="100%" />
+  <br />
+  <sub>Archive · Let a reading remain</sub>
 </div>
 
 ---
@@ -31,12 +43,6 @@ ARCANA is a tarot ritual of attention. It brings the 78 Rider–Waite–Smith ca
 
 **No large language model is called at runtime. No API key is required. No external model service is involved.** The mystery comes from composition, material, language and ritual — not from the illusion that “AI is clever”.
 
-<div align="center">
-  <img src="docs/readme/gate.png" alt="ARCANA home: the astrolabe and the single entrance" width="92%" />
-  <br />
-  <sub>The home page · one threshold only</sub>
-</div>
-
 ## Seven Spaces
 
 | Space | What you can do |
@@ -48,12 +54,6 @@ ARCANA is a tarot ritual of attention. It brings the 78 Rider–Waite–Smith ca
 | **Collection** | Keep cards, readings, sources and personal relations |
 | **Constellation** | Place your cards, questions and knowledge records into one relation map |
 | **Wheel of Time** | Symbolic time readings through the year, lunar phases and spreads |
-
-<div align="center">
-  <img src="docs/readme/reading.png" alt="ARCANA full reading: spread, positions and a multidimensional interpretation" width="92%" />
-  <br />
-  <sub>The reading page · cards before explanation, explanation before conclusion</sub>
-</div>
 
 <div align="center">
   <img src="docs/readme/cards.png" alt="The seventy-eight Rider–Waite–Smith cards" width="100%" />
